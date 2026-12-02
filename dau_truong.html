@@ -753,6 +753,9 @@
                                 </button>
                             </div>
                             <div class="flex flex-wrap items-center gap-2">
+                                <button id="bell-phoneq-btn" onclick="toggleBellPhoneQ()" class="px-4 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-200 font-extrabold text-xs sm:text-sm border shadow-sm" title="Mở khoá: điện thoại học sinh hiện đề bài và nội dung các phương án">
+                                    🔒 Đề trên điện thoại: KHOÁ
+                                </button>
                                 <button onclick="revealBellAnswer()" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-black text-xs sm:text-sm shadow-md">
                                     👁️ Mở Đáp Án & Chấm Sàn
                                 </button>
@@ -2057,8 +2060,29 @@
             const meta = { type: q.type, qNum: q.qNum, part: q.part, total: examQuestions.length };
             // Kéo co: gửi kèm đề và các phương án (KHÔNG gửi đáp án, lời giải) để HS đọc đề ngay trên điện thoại
             if (activeGameMode === 'tug') Object.assign(meta, { game: 'tug' }, raceQuestionForPhone(q));
+            // Rung chuông vàng: chỉ gửi đề xuống điện thoại khi GV bấm mở khoá "Đề trên điện thoại" (02/12/2026)
+            else if (activeGameMode === 'bell' && bellPhoneQ) Object.assign(meta, { game: 'bell', showQ: true }, raceQuestionForPhone(q));
             return meta;
         }
+
+        // GV mở khoá / khoá hiện đề Rung chuông vàng trên điện thoại HS (mặc định khoá: HS đọc đề trên Ti vi)
+        let bellPhoneQ = false;
+        try { bellPhoneQ = localStorage.getItem('dau_truong_bell_phoneq') === '1'; } catch (e) {}
+        function bellPhoneQButtonUI() {
+            const b = document.getElementById('bell-phoneq-btn');
+            if (!b) return;
+            b.innerHTML = bellPhoneQ ? '📱 Đề trên điện thoại: ĐANG HIỆN' : '🔒 Đề trên điện thoại: KHOÁ';
+            b.className = 'px-4 py-2.5 rounded-xl font-extrabold text-xs sm:text-sm shadow-sm border ' +
+                (bellPhoneQ ? 'bg-sky-600 hover:bg-sky-700 text-white border-sky-700' : 'bg-white dark:bg-slate-800 hover:bg-slate-200');
+        }
+        function toggleBellPhoneQ() {
+            bellPhoneQ = !bellPhoneQ;
+            try { localStorage.setItem('dau_truong_bell_phoneq', bellPhoneQ ? '1' : '0'); } catch (e) {}
+            bellPhoneQButtonUI();
+            if (isGameStarted) broadcastStageState();
+            showToast(bellPhoneQ ? '📱 Đã mở khoá: điện thoại HS hiện đề bài và các phương án' : '🔒 Đã khoá: HS đọc đề trên Ti vi, điện thoại chỉ còn nút A, B, C, D');
+        }
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bellPhoneQButtonUI); else setTimeout(bellPhoneQButtonUI, 0);
 
         function broadcastStageState(extra = {}) {
             broadcastRoomEvent({ type: 'STAGE_SYNC', isGameStarted, bellIndex, stageCommandState, timeLeft: bellTimeLeft, ...extra });
@@ -2351,10 +2375,10 @@
                     studentBanner.innerText = '🏛️ Đang ở Sảnh Chờ ĐẤU TRƯỜNG KIẾN THỨC — Chờ Giáo viên bắt đầu Câu 1!';
                 } else if (stageCommandState === 'waiting') {
                     studentBanner.className = 'px-3 py-2 rounded-xl bg-amber-100 text-amber-900 dark:bg-amber-950/70 dark:text-amber-200 text-xs font-extrabold text-center border border-amber-300';
-                    studentBanner.innerText = (stageQMeta && stageQMeta.game === 'tug') ? '👀 Đọc đề bên dưới (hoặc trên Ti vi). Chờ hiệu lệnh của Giáo viên để chọn đáp án.' : '👀 Hãy nhìn lên Ti vi để đọc đề bài! Chờ hiệu lệnh của Giáo viên để chọn đáp án.';
+                    studentBanner.innerText = (stageQMeta && stageQMeta.text) ? '👀 Đọc đề bên dưới (hoặc trên Ti vi). Chờ hiệu lệnh của Giáo viên để chọn đáp án.' : '👀 Hãy nhìn lên Ti vi để đọc đề bài! Chờ hiệu lệnh của Giáo viên để chọn đáp án.';
                 } else if (stageCommandState === 'open') {
                     studentBanner.className = 'px-3 py-2 rounded-xl bg-emerald-100 text-emerald-900 dark:bg-emerald-950/70 dark:text-emerald-200 text-xs font-extrabold text-center border border-emerald-400';
-                    studentBanner.innerText = (stageQMeta && stageQMeta.game === 'tug') ? `🟢 ĐANG MỞ! Đọc đề và chọn đáp án bên dưới (Còn ${bellTimeLeft}s)` : `🟢 ĐANG MỞ! Quan sát đề trên Ti vi và chọn đáp án bên dưới (Còn ${bellTimeLeft}s)`;
+                    studentBanner.innerText = (stageQMeta && stageQMeta.text) ? `🟢 ĐANG MỞ! Đọc đề và chọn đáp án bên dưới (Còn ${bellTimeLeft}s)` : `🟢 ĐANG MỞ! Quan sát đề trên Ti vi và chọn đáp án bên dưới (Còn ${bellTimeLeft}s)`;
                 } else {
                     studentBanner.className = 'px-3 py-2 rounded-xl bg-rose-100 text-rose-900 dark:bg-rose-950/70 dark:text-rose-200 text-xs font-extrabold text-center border border-rose-300';
                     studentBanner.innerText = '🔒 Đã hết giờ hoặc Giáo viên đã khóa nhận đáp án câu này!';
@@ -2683,8 +2707,8 @@
 
             updateCommandBadgesUI();
 
-            // Kéo co: hiện đề (và hình, bảng) ngay trên điện thoại HS – máy GV gửi kèm trong qMeta
-            const showQ = !!(IS_STUDENT_MODE && q.game === 'tug' && q.text);
+            // Kéo co, và Rung chuông vàng khi GV mở khoá: hiện đề (và hình, bảng) ngay trên điện thoại HS – máy GV gửi kèm trong qMeta
+            const showQ = !!(IS_STUDENT_MODE && (q.game === 'tug' || q.showQ) && q.text);
             const qPrev = document.getElementById('student-q-preview');
             const vPrev = document.getElementById('student-visual-preview');
             if (qPrev) {
