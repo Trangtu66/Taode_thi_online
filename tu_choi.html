@@ -282,7 +282,7 @@
         <li>Trả lời <b>đúng</b> mới sang câu tiếp theo. Sai thì chọn lại (chờ 2 giây; thoát hiểm 3 giây; đua xe trượt bánh 5 giây).</li>
         <li>Điểm mỗi câu: đúng ngay lần 1 được trọn điểm, lần 2 được ½, lần 3 được ¼, từ lần 4 không có điểm.</li>
         <li>Câu trả lời ngắn sai 3 lần sẽ hiện 4 đáp số để em chọn.</li>
-        <li>Thời lượng mỗi câu theo mức độ: <b>Biết 20 giây · Hiểu 40 giây · Vận dụng 60 giây</b> (Thi theo nhịp độ: hết giờ vẫn phải trả lời đúng mới qua câu; xe Máy chạy đúng thời lượng này).</li>
+        <li>Thời lượng mỗi câu theo mức độ: <b>Biết 15 giây · Hiểu 20 giây · Vận dụng 30 giây · Vận dụng cao 40 giây</b> (Thi theo nhịp độ: hết giờ vẫn phải trả lời đúng mới qua câu; xe Máy chạy đúng thời lượng này).</li>
       </ul>
     </div>
 
@@ -427,7 +427,7 @@ const TEN_GAME = { bell:'🔔 Rung chuông vàng', tug:'🪢 Kéo co với Máy'
   may:'☁️ Bậc thang lên mây', khoe:'🏅 Hội khoẻ tri thức', mua:'💃 Vũ điệu tri thức' };
 const HP_ANH_HUNG = 5;   // Đấu trường: máu của em; sai bị quái đánh mất 1, hết máu thì gục ngã rồi hồi sinh đầy máu
 const NHIP = { mcq:40, tf:60, short:60 };      // câu chưa ghi mức độ: thời lượng theo dạng câu
-// Thời lượng câu theo mức độ (GV quy định 23/11/2026): Biết 20 giây · Hiểu 40 giây · Vận dụng, Vận dụng cao 60 giây.
+// Thời lượng câu theo mức độ (GV quy định 02/12/2026): Biết 15 giây · Hiểu 20 giây · Vận dụng 30 giây · Vận dụng cao 40 giây.
 // Mức độ lấy ở trường level của đề, hoặc chữ "(Biết)", "(Hiểu)"… đầu câu; trả về null khi đề không ghi mức độ.
 function mucCua(level, noiDung) {   // 1 Biết · 2 Hiểu · 3 Vận dụng, Vận dụng cao · null: đề không ghi mức độ
     const m = String(noiDung || '').replace(/<[^>]*>/g, '').match(/^\s*(?:Câu\s*\d+\s*[.:]?\s*)?\(\s*(Nhận biết|Thông hiểu|Vận dụng cao|Vận dụng|Biết|Hiểu)\s*\)/i);
@@ -437,7 +437,10 @@ function mucCua(level, noiDung) {   // 1 Biết · 2 Hiểu · 3 Vận dụng, V
     if (/biết/i.test(s)) return 1;
     return null;
 }
-function giayTheoMucDo(level, noiDung) { return [null, 20, 40, 60][mucCua(level, noiDung) || 0]; }
+function giayTheoMucDo(level, noiDung) {   // Vận dụng cao tách khỏi Vận dụng (mucCua gộp chung để chia 3 mức chơi)
+    if (/^\s*(?:Câu\s*\d+\s*[.:]?\s*)?\(\s*Vận dụng cao\s*\)/i.test(String(noiDung || '').replace(/<[^>]*>/g, '')) || /vận\s*dụng\s*cao|\bVDC\b/i.test(level || '')) return 40;
+    return [null, 15, 20, 30][mucCua(level, noiDung) || 0];
+}
 function chiaMuc(ds){   // [câu Biết, câu Hiểu, câu Vận dụng] – null nếu đề thiếu mức nào hoặc có câu không ghi mức độ
   const m = [[], [], []];
   for (const c of ds){ const k = mucCua(c.mucDo, c.nd); if (!k) return null; m[k - 1].push(c); }
@@ -509,15 +512,15 @@ const HD = {
     buoc:['Chọn xe ở mục <b>Chọn xe đua của em</b> trước khi bấm Bắt đầu.', 'Đếm ngược 3 – 2 – 1 – XUẤT PHÁT! rồi câu hỏi mới mở.',
           'Trả lời đúng: xe lao đi 6 giây vượt chướng ngại vật, tới chướng ngại tiếp theo thì câu sau mới mở. Đúng ngay lần đầu nhiều câu liên tiếp, xe phụt lửa tăng tốc 🔥.',
           'Trả lời sai: xe trượt bánh, chờ 5 giây rồi trả lời lại câu đó.',
-          'Xe Máy chạy đều theo thời gian chuẩn của từng câu (Biết 20 giây, Hiểu 40 giây, Vận dụng 60 giây) cộng 6 giây chạy mỗi chặng như xe em; góc sân ghi số chướng ngại em và Máy đã vượt.',
+          'Xe Máy chạy đều theo thời gian chuẩn của từng câu (Biết 15 giây, Hiểu 20 giây, Vận dụng 30 giây, Vận dụng cao 40 giây) cộng 6 giây chạy mỗi chặng như xe em; góc sân ghi số chướng ngại em và Máy đã vượt.',
           '<b>Đua 3 mức</b> (đề có ghi mức độ, ví dụ đề “🏁 Đề 3 mức”): <b>Mức 1</b> 12 câu Nhận biết → <b>Mức 2</b> 12 câu Thông hiểu → <b>Mức 3</b> 6 câu Vận dụng (4 câu Vận dụng, 2 câu Vận dụng cao). Mỗi mức đạt từ <b>5 điểm</b> trở lên thì máy tự chuyển sang mức sau; chưa đạt thì dừng ở mức đó để em chơi lại.'],
     thang:'🏆 Về đích trước xe Máy: em HẠNG NHẤT! Đua 3 mức: vượt qua cả 3 mức là em hoàn thành đường đua.', meo:'Mẹo: vừa nhanh vừa chính xác – mỗi lần sai mất 5 giây.' },
   nhip: { ic:'⏱️', ten:'Thi theo nhịp độ', muc:'Trả lời đúng trong thời gian của từng câu để giữ chuỗi nhịp dài nhất.',
-    buoc:['Đồng hồ vòng ở góc sân đếm ngược: câu Biết 20 giây, Hiểu 40 giây, Vận dụng 60 giây.',
+    buoc:['Đồng hồ vòng ở góc sân đếm ngược: câu Biết 15 giây, Hiểu 20 giây, Vận dụng 30 giây, Vận dụng cao 40 giây.',
           'Đúng trong giờ: chuỗi nhịp +1 (từ ×3 trở lên có 🔥).', 'Trả lời sai hoặc hết giờ: mất chuỗi nhịp. Em vẫn phải trả lời đúng câu đó mới được sang câu tiếp.'],
     thang:'🏆 Đúng trong giờ từ 70% số câu và đạt từ 6,5 điểm: giữ nhịp tốt; từ 90% và 8 điểm: xuất sắc!', meo:'Mẹo: câu Biết làm thật nhanh để dành thời gian cho câu Vận dụng.' },
   bom: { ic:'💣', ten:'Gỡ bom', muc:'Mỗi câu hỏi là một quả bom hẹn giờ. Trả lời đúng trước khi ngòi nổ cháy hết để gỡ bom.',
-    buoc:['Ngòi nổ cháy theo mức độ câu: câu Biết 20 giây, Hiểu 40 giây, Vận dụng 60 giây. Màn hình trên quả bom đếm ngược.',
+    buoc:['Ngòi nổ cháy theo mức độ câu: câu Biết 15 giây, Hiểu 20 giây, Vận dụng 30 giây, Vận dụng cao 40 giây. Màn hình trên quả bom đếm ngược.',
           'Trả lời đúng khi bom chưa nổ: cắt dây, <b>gỡ bom thành công</b> ✔.', 'Trả lời sai: chờ 2 giây rồi trả lời lại – ngòi vẫn tiếp tục cháy!',
           'Hết giờ: bom <b>nổ</b> 💥. Em vẫn phải trả lời đúng câu đó mới sang quả bom tiếp theo.', 'Bảng bên cạnh ghi các quả bom đã gỡ (✔) và đã nổ (💥).'],
     thang:'🏆 Gỡ được từ 70% số bom: em là chuyên gia gỡ bom! Gỡ hết bom: xuất sắc!', meo:'Mẹo: ngòi còn ít (bom rung, viền đỏ) thì chọn phương án chắc chắn nhất.' },
@@ -532,7 +535,7 @@ const HD = {
     thang:'🏆 Hạ được Trùm Rồng lửa: CHIẾN THẮNG! Không gục ngã lần nào: anh hùng đấu trường!', meo:'Mẹo: muốn hạ quái thì phải đúng ngay lần đầu nhiều câu.' },
   thoat: { ic:'🚪', ten:'Đồng đội thoát hiểm', muc:'Em và 2 bạn bị nhốt trong toà nhà nhiều phòng. Mỗi cửa có 3 ổ khoá, mỗi ổ khoá là một câu hỏi.',
     buoc:['Trả lời đúng: mở một ổ khoá 🔓. Mở hết ổ khoá thì cửa mở, cả đội sang phòng tiếp theo.', 'Trả lời sai: còi báo động 🚨, chờ 3 giây rồi trả lời lại câu đó.',
-          'Thanh <b>thời gian thoát hiểm</b> ở trên cùng bằng tổng thời gian chuẩn của các câu (Biết 20 giây, Hiểu 40 giây, Vận dụng 60 giây).', 'Bản đồ trên cùng cho biết em đang ở phòng nào và còn bao nhiêu phòng tới Lối thoát.'],
+          'Thanh <b>thời gian thoát hiểm</b> ở trên cùng bằng tổng thời gian chuẩn của các câu (Biết 15 giây, Hiểu 20 giây, Vận dụng 30 giây, Vận dụng cao 40 giây).', 'Bản đồ trên cùng cho biết em đang ở phòng nào và còn bao nhiêu phòng tới Lối thoát.'],
     thang:'🏆 Ra tới Lối thoát trước khi hết thời gian: THOÁT HIỂM THÀNH CÔNG!', meo:'Mẹo: mỗi lần sai mất 3 giây – bình tĩnh, chắc tay.' },
   may: { ic:'☁️', ten:'Bậc thang lên mây', muc:'Leo cầu thang mây lên tới đỉnh trời, nơi có cầu vồng và mặt trời.',
     buoc:['Mỗi câu đúng: em leo lên một bậc mây.', 'Đúng <b>ngay lần đầu</b>: nhặt được ngôi sao ⭐ trên bậc mây đó.',

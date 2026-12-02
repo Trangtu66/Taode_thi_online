@@ -1928,14 +1928,15 @@
         }
 
         // 5. HÀM XÁC ĐỊNH THỜI GIAN TỪNG PHẦN (PHẦN I KHỞI ĐỘNG: 20s, PHẦN II TĂNG TỐC: 30s, PHẦN III VỀ ĐÍCH: 40s)
-        // Thời lượng câu theo mức độ (GV quy định 23/11/2026): Biết 20 giây · Hiểu 40 giây · Vận dụng, Vận dụng cao 60 giây.
+        // Thời lượng câu theo mức độ (GV quy định 02/12/2026): Biết 15 giây · Hiểu 20 giây · Vận dụng 30 giây · Vận dụng cao 40 giây.
         // Mức độ lấy ở trường level của đề, hoặc chữ "(Biết)", "(Hiểu)"… đầu câu; trả về null khi đề không ghi mức độ.
         function giayTheoMucDo(level, noiDung) {
             const m = String(noiDung || '').replace(/<[^>]*>/g, '').match(/^\s*(?:Câu\s*\d+\s*[.:]?\s*)?\(\s*(Nhận biết|Thông hiểu|Vận dụng cao|Vận dụng|Biết|Hiểu)\s*\)/i);
             const s = (level || '') + ' ' + (m ? m[1] : '');
-            if (/vận\s*dụng/i.test(s)) return 60;
-            if (/hiểu/i.test(s)) return 40;
-            if (/biết/i.test(s)) return 20;
+            if (/vận\s*dụng\s*cao|\bVDC\b/i.test(s)) return 40;
+            if (/vận\s*dụng/i.test(s)) return 30;
+            if (/hiểu/i.test(s)) return 20;
+            if (/biết/i.test(s)) return 15;
             return null;
         }
         function getQuestionDuration(q) {
@@ -1974,7 +1975,7 @@
         let stageCommandState = 'waiting';
         const IS_STUDENT_MODE = new URLSearchParams(window.location.search).get('mode') === 'student';
         // Phiên bản trang: máy GV gửi kèm STAGE_SYNC; điện thoại HS cũ hơn (trình duyệt giữ bản cũ) tự tải bản mới (02/12/2026)
-        const DT_PHIEN_BAN = 20261202;
+        const DT_PHIEN_BAN = 2026120202;
         function kiemTraPhienBan(v) {
             if (!IS_STUDENT_MODE || !v || +v <= DT_PHIEN_BAN) return;
             try { if (sessionStorage.getItem('dt_da_tai_lai') === String(v)) return; sessionStorage.setItem('dt_da_tai_lai', String(v)); sessionStorage.setItem('dt_tu_vao_lai', '1'); } catch (e) {}
@@ -5607,7 +5608,7 @@
         // đạt từ 5 điểm thì tự sang mức sau, chưa đạt thì dừng ở mức đó, HS bấm "Chơi lại mức" trên điện thoại.
         let raceMuc = null;   // [vị trí cuối mức 1, cuối mức 2, cuối mức 3] khi đua 3 mức
         const RACE_TEN_MUC = ['Nhận biết', 'Thông hiểu', 'Vận dụng'], RACE_DIEM_LAN = [1, .5, .25], RACE_QUA_MUC = 5;
-        function raceMucCau(q) { const g = giayTheoMucDo(q && q.level, q && q.text); return g === 20 ? 0 : g === 40 ? 1 : g === 60 ? 2 : -1; }
+        function raceMucCau(q) { const g = giayTheoMucDo(q && q.level, q && q.text); return g === 15 ? 0 : g === 20 ? 1 : (g === 30 || g === 40) ? 2 : -1; }   // Vận dụng, Vận dụng cao chung mức 3
         function raceChiaMuc() {   // [[chỉ số câu Biết], [Hiểu], [Vận dụng]] – null nếu đề thiếu mức hoặc có câu không ghi mức độ
             const m = [[], [], []];
             for (let i = 0; i < examQuestions.length; i++) { const k = raceMucCau(examQuestions[i]); if (k < 0) return null; m[k].push(i); }

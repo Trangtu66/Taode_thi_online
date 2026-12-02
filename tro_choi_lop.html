@@ -228,7 +228,7 @@ function nhac(bat){ if (window.GameAudio) GameAudio.music(bat && AM_ON ? NHAC[GA
 function moKhoaAm(){ try { if (window.GameAudio) GameAudio.unlock(); G_.am.mo(); } catch (e) {} }
 
 // ======================= THỜI LƯỢNG CÂU (giống các game khác) =======================
-// Biết 20 giây · Hiểu 40 giây · Vận dụng, Vận dụng cao 60 giây; câu không ghi mức độ: 4 lựa chọn 40 giây, Đ/S – trả lời ngắn 60 giây
+// Biết 15 giây · Hiểu 20 giây · Vận dụng 30 giây · Vận dụng cao 40 giây (GV quy định 02/12/2026); câu không ghi mức độ: 4 lựa chọn 40 giây, Đ/S – trả lời ngắn 60 giây
 function mucCua(level, noiDung){
   const m = String(noiDung || '').replace(/<[^>]*>/g, '').match(/^\s*(?:Câu\s*\d+\s*[.:]?\s*)?\(\s*(Nhận biết|Thông hiểu|Vận dụng cao|Vận dụng|Biết|Hiểu)\s*\)/i);
   const s = (level || '') + ' ' + (m ? m[1] : '');
@@ -241,7 +241,8 @@ const TEN_MUC = ['Nhận biết', 'Thông hiểu', 'Vận dụng'], QUA_MUC = 5;
 const la3Muc = () => !!(DE && ((DE.meta && (DE.meta.de3Muc || DE.meta.duaXe3Muc)) || /(Đề|Đua xe) 3 mức/.test(DE_TEN)));
 const co3Muc = () => { if (!la3Muc()) return false; const m = CAU.map(c => mucCua(c.mucDo, c.nd)); return !m.includes(null) && [1, 2, 3].every(k => m.includes(k)); };
 const mucCau = i => !V || !V.muc3 ? -1 : (k => k < 0 ? 2 : k)(V.muc3.findIndex(e => i < e));
-const giayCau = c => [null, 20, 40, 60][mucCua(c.mucDo, c.nd) || 0] || NHIP[c.type];
+const giayCau = c => ((/^\s*(?:Câu\s*\d+\s*[.:]?\s*)?\(\s*Vận dụng cao\s*\)/i.test(String(c.nd || '').replace(/<[^>]*>/g, '')) || /vận\s*dụng\s*cao|\bVDC\b/i.test(c.mucDo || '')) ? 40 : 0)
+  || [null, 15, 20, 30][mucCua(c.mucDo, c.nd) || 0] || NHIP[c.type];
 const HE_SO_THOAT = 1.5, PHAT_BAO_DONG = 20, HP_DOI = 5;   // Thoát hiểm: tổng giờ = 1,5 × thời lượng chuẩn (cả lớp cần thời gian bàn); báo động trừ 20 giây
 
 // ======================= CHUẨN BỊ =======================
@@ -250,7 +251,7 @@ let DE = null, DE_TEN = '', CAU = [];
 let SO_DOI = Math.min(4, Math.max(1, +lay('tcl_so_doi') || 2));
 let TEN_DOI = (() => { try { const t = JSON.parse(lay('tcl_ten_doi') || 'null'); if (Array.isArray(t)) return t; } catch (e) {} return G_.DOI.map(d => d.ten); })();
 const HD = {
-  bom: { ten:'Gỡ bom', buoc:['Mỗi câu là một quả bom, ngòi nổ cháy theo mức độ câu (Biết 20 giây, Hiểu 40 giây, Vận dụng 60 giây).', 'Các đội thảo luận rồi giơ đáp án. Thầy cô bấm ✔ cho đội đúng, ✖ cho đội sai rồi bấm <b>Chốt</b>.', 'Đội đúng và chốt <b>trước khi bom nổ</b>: gỡ được bom (+1). Bom nổ trước khi chốt: không đội nào được điểm câu đó.'], thang:'🏆 Đội gỡ được nhiều bom nhất thắng.' },
+  bom: { ten:'Gỡ bom', buoc:['Mỗi câu là một quả bom, ngòi nổ cháy theo mức độ câu (Biết 15 giây, Hiểu 20 giây, Vận dụng 30 giây, Vận dụng cao 40 giây).', 'Các đội thảo luận rồi giơ đáp án. Thầy cô bấm ✔ cho đội đúng, ✖ cho đội sai rồi bấm <b>Chốt</b>.', 'Đội đúng và chốt <b>trước khi bom nổ</b>: gỡ được bom (+1). Bom nổ trước khi chốt: không đội nào được điểm câu đó.'], thang:'🏆 Đội gỡ được nhiều bom nhất thắng.' },
   farm: { ten:'Nông trại', buoc:['Mỗi đội một mảnh ruộng, mỗi câu là một luống đất.', 'Đội trả lời đúng: luống cây lớn và ra trái (+3 nông sản). Đội sai: luống héo 🍂.', 'Đồng hồ câu chỉ để nhắc nhịp, hết giờ thầy cô chốt.'], thang:'🏆 Đội có kho nông sản đầy nhất thắng.' },
   rpg: { ten:'Đấu trường nhập vai', buoc:['Các đội là hiệp sĩ cùng vượt các ải; ải cuối là Trùm Rồng lửa 🐉.', 'Mỗi đội đúng chém quái 1 nhát (−1 máu quái); cả lớp đều đúng là đòn chí mạng ⚡.', 'Mỗi đội sai: quái đánh trả, cả lớp mất 1 ❤️ (có 5 ❤️, hết thì gục ngã rồi hồi sinh).', 'Hết câu của ải mà quái còn máu thì quái bỏ chạy.'], thang:'🏆 Hạ Trùm là cả lớp thắng; đội gây nhiều sát thương nhất là đội xuất sắc.' },
   thoat: { ten:'Đồng đội thoát hiểm', buoc:['Cả lớp bị nhốt trong toà nhà; mỗi cửa có 3 ổ khoá, mỗi ổ khoá một câu.', 'Chốt câu nào là ổ khoá đó mở. Nếu <b>quá nửa số đội trả lời sai</b>: còi báo động, đồng hồ thoát hiểm bị trừ 20 giây.', 'Đồng hồ thoát hiểm chỉ chạy khi câu hỏi đang mở (tổng bằng 1,5 lần thời lượng chuẩn của các câu).'], thang:'🏆 Ra tới Lối thoát khi đồng hồ còn giờ: cả lớp thắng! Đội đúng nhiều câu nhất là đội dẫn đường.' },

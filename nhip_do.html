@@ -224,7 +224,7 @@ th{background:#f8fafc;position:sticky;top:0}
         <div class="row">
           <label for="tSel">Thời gian mỗi câu:</label>
           <select id="tSel">
-            <option value="auto" selected>Theo mức độ câu (Biết 20s · Hiểu 40s · Vận dụng 60s)</option>
+            <option value="auto" selected>Theo mức độ câu (Biết 15s · Hiểu 20s · VD 30s · VDC 40s)</option>
             <option value="0">Không đếm giờ – GV bấm mở đáp án</option>
             <option value="15">15 giây</option><option value="20">20 giây</option><option value="30">30 giây</option>
             <option value="45">45 giây</option><option value="60">60 giây</option><option value="90">90 giây</option>
@@ -336,19 +336,20 @@ th{background:#f8fafc;position:sticky;top:0}
 
 <script>
 'use strict';
-// Thời lượng câu theo mức độ (GV quy định 23/11/2026): Biết 20 giây · Hiểu 40 giây · Vận dụng, Vận dụng cao 60 giây.
+// Thời lượng câu theo mức độ (GV quy định 02/12/2026): Biết 15 giây · Hiểu 20 giây · Vận dụng 30 giây · Vận dụng cao 40 giây.
 // Mức độ lấy ở trường level của đề, hoặc chữ "(Biết)", "(Hiểu)"… đầu câu; trả về null khi đề không ghi mức độ.
 function giayTheoMucDo(level, noiDung) {
     const m = String(noiDung || '').replace(/<[^>]*>/g, '').match(/^\s*(?:Câu\s*\d+\s*[.:]?\s*)?\(\s*(Nhận biết|Thông hiểu|Vận dụng cao|Vận dụng|Biết|Hiểu)\s*\)/i);
     const s = (level || '') + ' ' + (m ? m[1] : '');
-    if (/vận\s*dụng/i.test(s)) return 60;
-    if (/hiểu/i.test(s)) return 40;
-    if (/biết/i.test(s)) return 20;
+    if (/vận\s*dụng\s*cao|\bVDC\b/i.test(s)) return 40;
+    if (/vận\s*dụng/i.test(s)) return 30;
+    if (/hiểu/i.test(s)) return 20;
+    if (/biết/i.test(s)) return 15;
     return null;
 }
 // ====================== DÙNG CHUNG ======================
 // Chơi 3 mức (GV yêu cầu 25/11/2026) với đề “🏁 Đề 3 mức”: 0 Biết · 1 Hiểu · 2 Vận dụng, Vận dụng cao; -1: câu không ghi mức độ
-const mucNd = q => ({ 20: 0, 40: 1, 60: 2 })[giayTheoMucDo(q.level, q.text)] ?? -1;
+const mucNd = q => ({ 15: 0, 20: 1, 30: 2, 40: 2 })[giayTheoMucDo(q.level, q.text)] ?? -1;   // Vận dụng, Vận dụng cao chung mức 3
 const TEN_MUC = ['Nhận biết', 'Thông hiểu', 'Vận dụng'], QUA_MUC = 5;
 const TOPIC = 'thptvt/nhipdo/v1/';
 const BROKERS = ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt'];
