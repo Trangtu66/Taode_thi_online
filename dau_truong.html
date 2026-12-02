@@ -1973,6 +1973,14 @@
         // Trạng thái hiệu lệnh của Giáo viên ('waiting' = chờ hiệu lệnh, 'open' = mở cho HS trả lời, 'locked' = đã khóa)
         let stageCommandState = 'waiting';
         const IS_STUDENT_MODE = new URLSearchParams(window.location.search).get('mode') === 'student';
+        // Phiên bản trang: máy GV gửi kèm STAGE_SYNC; điện thoại HS cũ hơn (trình duyệt giữ bản cũ) tự tải bản mới (02/12/2026)
+        const DT_PHIEN_BAN = 20261202;
+        function kiemTraPhienBan(v) {
+            if (!IS_STUDENT_MODE || !v || +v <= DT_PHIEN_BAN) return;
+            try { if (sessionStorage.getItem('dt_da_tai_lai') === String(v)) return; sessionStorage.setItem('dt_da_tai_lai', String(v)); sessionStorage.setItem('dt_tu_vao_lai', '1'); } catch (e) {}
+            const u = new URL(location.href); u.searchParams.set('v', v);
+            location.replace(u.href);   // đổi tham số ?v= để trình duyệt không dùng bản đã lưu
+        }
         // Mỗi máy GV một mã phòng ngẫu nhiên (lưu lại) để không lẫn với lớp khác cùng dùng máy chủ MQTT công cộng
         let currentRoomPin = (() => {
             const randomPin = () => String(Math.floor(100000 + Math.random() * 900000));
@@ -2085,7 +2093,7 @@
         if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bellPhoneQButtonUI); else setTimeout(bellPhoneQButtonUI, 0);
 
         function broadcastStageState(extra = {}) {
-            broadcastRoomEvent({ type: 'STAGE_SYNC', isGameStarted, bellIndex, stageCommandState, timeLeft: bellTimeLeft, ...extra });
+            broadcastRoomEvent({ type: 'STAGE_SYNC', isGameStarted, bellIndex, stageCommandState, timeLeft: bellTimeLeft, v: DT_PHIEN_BAN, ...extra });
         }
 
         // GV gửi lại toàn bộ trạng thái cho HS mới vào/vừa tải lại trang (gom nhiều yêu cầu trong 400ms)
@@ -2149,6 +2157,7 @@
             } else if (data.type === 'STUDENT_SUBMIT') {
                 handleIncomingStudentSubmission(data.payload, false);
             } else if (data.type === 'STAGE_SYNC') {
+                kiemTraPhienBan(data.v);
                 const prevIndex = bellIndex;
                 if (data.isGameStarted !== undefined) isGameStarted = data.isGameStarted;
                 bellIndex = data.bellIndex !== undefined ? data.bellIndex : bellIndex;
@@ -6674,6 +6683,11 @@
                     const profile = JSON.parse(localStorage.getItem('mathlab_2025_my_student_profile') || 'null');
                     const nameInp = document.getElementById('student-join-name-inp');
                     if (profile && profile.name && nameInp && !nameInp.value) nameInp.value = profile.name;
+                    // vừa tự tải bản mới: báo danh lại ngay bằng tên cũ
+                    if (profile && profile.name && sessionStorage.getItem('dt_tu_vao_lai') === '1') {
+                        sessionStorage.removeItem('dt_tu_vao_lai');
+                        setTimeout(registerStudentFromPhone, 1200);
+                    }
                 } catch (e) {}
                 switchTab('student');
                 showToast('📲 Chào mừng đến với ĐẤU TRƯỜNG KIẾN THỨC! Em hãy nhập Họ Tên để báo danh.');
