@@ -40,4 +40,5 @@ function ve(){const laCD=k.startsWith('CD');
  <a class="xem" href="${r.xem}" target="_blank" rel="noopener">👁 Xem thử</a><a class="tai" href="${r.url}" download>⬇ Tải về</a>
  ${r.video?`<a class="vid" href="${r.video}" target="_blank" rel="noopener">▶ Video mở đầu</a>`:''}${r.cc?`<a class="cc" href="${r.cc}" target="_blank" rel="noopener">✎ Củng cố</a>`:''}</div></div>`).join('')||'<p>Không tìm thấy bài phù hợp.</p>';}
 tabs.onclick=tabs2.onclick=e=>{if(e.target.dataset.k){k=e.target.dataset.k;try{localStorage.setItem('bgdt_k',k)}catch(_){}ve();}};tim.oninput=ve;ve();
-</script></body></html>
+</script><script src="dem_truy_cap.js"></script>
+</body></html>
