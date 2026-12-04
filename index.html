@@ -412,21 +412,19 @@ main.wrap { padding-top:0; }
   .role-bar { gap:10px; margin-top:-148px; padding:0; } .who { padding:14px 8px; } .ggb3d b { display:none; }
   .star4 { display:none; }
 }
-/* Ô nhỏ thống kê lượt truy cập – ngang hàng hai ô vai trò */
-.role-bar { grid-template-columns:1fr 1fr .78fr; }
-.tk-mini { background:linear-gradient(180deg,#fff,#F1F5F9); border:1px solid #E2E8F0; border-radius:16px; padding:9px 12px 8px;
-  box-shadow:0 1px 0 #fff inset, 0 6px 0 #CBD5E1, 0 18px 36px rgba(15,23,42,.18); display:flex; flex-direction:column; justify-content:center; min-width:0; }
-.tk-mini p { margin:0; }
-.tk-mini-tt { display:flex; align-items:center; gap:5px; font-size:11.5px; font-weight:700; color:#475569; text-transform:uppercase; letter-spacing:.03em; }
-.tk-mini-tt svg { width:13px; height:13px; color:#2563EB; }
-.tk-mini-so { display:flex; gap:10px; margin-top:3px !important; font-size:10.5px; color:var(--muted); white-space:nowrap; }
-.tk-mini-so b { display:block; font-size:15px; line-height:1.15; color:#1E40AF; font-variant-numeric:tabular-nums; }
-.tk-mini-cot { display:flex; align-items:flex-end; gap:1px; height:16px; margin-top:4px; }
-.tk-mini-cot i { flex:1; background:#93C5FD; border-radius:1px; min-height:1px; }
-.tk-mini-cot i.hn { background:#2563EB; }
-@media (min-width:1181px){ .role-bar { width:min(800px, calc((min(100vw, 1240px) - 92px) * .62)); } }
-@media (max-width:640px){ .role-bar { grid-template-columns:1fr 1fr; } .tk-mini { grid-column:1 / -1; flex-direction:row; align-items:center; gap:10px; }
-  .tk-mini-cot { flex:1; margin:0; } .tk-mini-so { margin:0 !important; } }
+/* Ô thống kê lượt truy cập – cùng kiểu hai ô vai trò, ngang hàng */
+.role-bar { grid-template-columns:1fr 1fr .9fr; }
+.tk-mini { display:flex; align-items:center; gap:10px; padding:12px 14px; border-radius:16px; min-width:0; color:var(--ink);
+  background:linear-gradient(180deg,#fff,#F1F5F9); border:1px solid #E2E8F0; box-shadow:0 1px 0 #fff inset, 0 6px 0 #CBD5E1, 0 18px 36px rgba(15,23,42,.18); cursor:help; }
+.tk-mini .ic { flex:none; width:36px; height:36px; padding:8px; border-radius:11px; background:#DCFCE7; color:#15803D; }
+.tk-mini > span { display:flex; flex-direction:column; min-width:0; }
+.tk-mini b { font-size:15px; color:#1E293B; white-space:nowrap; }
+.tk-mini b em { font-style:normal; color:#15803D; font-variant-numeric:tabular-nums; }
+.tk-sub { display:flex; align-items:center; gap:5px; font-size:12.5px; color:var(--muted); line-height:1.35; white-space:nowrap; }
+.tk-sub em { font-style:normal; font-weight:700; color:#334155; font-variant-numeric:tabular-nums; }
+.tk-cham { flex:none; display:inline-block; width:7px; height:7px; border-radius:50%; background:#22C55E; box-shadow:0 0 0 3px rgba(34,197,94,.2); }
+@media (min-width:1181px){ .role-bar { width:min(800px, calc((min(100vw, 1240px) - 92px) * .64)); } }
+@media (max-width:640px){ .role-bar { grid-template-columns:1fr 1fr; } .tk-mini { grid-column:1 / -1; justify-content:center; padding:10px 12px; } }
 @media (prefers-reduced-motion:reduce){ .st3d *, .ring3d, .spk, .star4, .atom svg, .chart b { animation:none !important; } .st3d, .hero-form { transition:none; } }
 </style>
 </head>
@@ -501,10 +499,9 @@ main.wrap { padding-top:0; }
     <button class="who" data-v="gv" role="tab" id="tab-gv" aria-controls="v-gv" aria-selected="false">
       <i class="ic" data-lucide="presentation" aria-hidden="true"></i><span><b>Dành cho Giáo viên</b><span>Giao bài, soạn đề, quản lý kết quả</span></span>
     </button>
-    <div class="tk-mini" role="none" title="Thống kê lượt truy cập hệ thống">
-      <p class="tk-mini-tt"><i data-lucide="chart-column" aria-hidden="true"></i>Lượt truy cập</p>
-      <p class="tk-mini-so"><span><b id="tk-homnay">–</b>hôm nay</span><span><b id="tk-7">–</b>7 ngày</span><span><b id="tk-tong">–</b>tổng</span></p>
-      <div class="tk-mini-cot" id="tk-cot" aria-hidden="true"></div>
+    <div class="tk-mini" role="none">
+      <i class="ic" data-lucide="chart-column" aria-hidden="true"></i>
+      <span><b><em id="tk-tong">–</em> lượt truy cập</b><span class="tk-sub"><span class="tk-cham" aria-hidden="true"></span>Hôm nay <em id="tk-homnay">–</em> · 7 ngày <em id="tk-7">–</em></span></span>
     </div>
   </div>
 
@@ -1068,8 +1065,6 @@ document.addEventListener('DOMContentLoaded', function() {
     if(!d || !d.ok){ loi("Chưa có số liệu thống kê."); return; }
     const $ = id => document.getElementById(id);
     $("tk-homnay").textContent = so(d.homNay); $("tk-7").textContent = so(d.bayNgay); $("tk-tong").textContent = so(d.tong);
-    const ds = d.ngay30 || [], max = Math.max(1, ...ds.map(x=>x.luot));
-    $("tk-cot").innerHTML = ds.map((x,i)=>`<i class="${i===ds.length-1?'hn':''}" style="height:${Math.max(1, Math.round(x.luot/max*100))}%"></i>`).join("");
     const box = document.querySelector(".tk-mini");
     if(box) box.title = `Lượt truy cập – hôm nay ${so(d.homNay)} lượt xem, ${so(d.nguoiHomNay)} người; hôm qua ${so(d.homQua)}; 30 ngày ${so(d.baMuoiNgay)}; tổng ${so(d.tong)}`
       + (d.batDau ? ` (từ ${d.batDau.split("-").reverse().join("/")})` : "") + ". Mỗi thiết bị tính 1 người/ngày.";
