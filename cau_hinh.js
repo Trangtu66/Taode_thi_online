@@ -521,6 +521,7 @@ window.DANH_SACH_BAI = [
   { khoi: 11, nhom: "Toán 11 · Ngân hàng đề game", ten: "Bài tập cuối chương IX. Đạo hàm – Đề 2", ma: "Game – Bài tập cuối chương IX. Đạo hàm – Đề 2 (Toán 11)", link: "game_btcc9_de2_t11.html" },
   { khoi: 11, nhom: "Toán 11 · Ngân hàng đề game", ten: "Bài tập cuối chương IX. Đạo hàm – Đề 3 mức", ma: "Game – Bài tập cuối chương IX. Đạo hàm – Đề 3 mức (Toán 11)", link: "game_btcc9_dx_t11.html" },
   { khoi: 11, nhom: "Toán 11 · Ngân hàng đề game", ten: "Bài tập cuối chương IX. Đạo hàm – Đề 3 mức (Đề 2)", ma: "Game – Bài tập cuối chương IX. Đạo hàm – Đề 3 mức (Đề 2) (Toán 11)", link: "game_btcc9_dx2_t11.html" },
+  { khoi: 11, nhom: "Toán 11", ten: "Bài 18. Luỹ thừa với số mũ thực", ma: "Củng cố – Bài 18. Luỹ thừa với số mũ thực (Toán 11)", link: "cc_bai18_t11.html" },
   { khoi: 12, nhom: "Toán 12", ten: "Bài 1. Tính đơn điệu và cực trị của hàm số", ma: "Củng cố – Bài 1. Tính đơn điệu và cực trị của hàm số (Toán 12)", link: "cc_bai1_t12.html" },
   { khoi: 12, nhom: "Toán 12", ten: "Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số", ma: "Củng cố – Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số (Toán 12)", link: "cc_bai2_t12.html" },
   { khoi: 12, nhom: "Toán 12", ten: "Bài 3. Đường tiệm cận của đồ thị hàm số", ma: "Củng cố – Bài 3. Đường tiệm cận của đồ thị hàm số (Toán 12)", link: "cc_bai3_t12.html" },

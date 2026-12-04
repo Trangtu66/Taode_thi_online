@@ -6622,6 +6622,20 @@ window.HOC_LIEU = [
 "tenMon": "Toán",
 "loai": "khbd",
 "khoi": 11,
+"ten": "Bài 18. Luỹ thừa với số mũ thực",
+"file": "KHBD_TOAN11_Bai18_LuyThuaSoMuThuc_T55-56.docx",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_Bai18_LuyThuaSoMuThuc_T55-56.docx",
+"kb": 728,
+"ngay": "2026-12-04",
+"nhom": "toan|11|bai|18",
+"bai": "Bài 18. Luỹ thừa với số mũ thực",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
 "ten": "Bài 1. Giá trị lượng giác của góc lượng giác",
 "file": "KHBD_TOAN11_Bai1_GTLG_GocLuongGiac_T1-3.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_Bai1_GTLG_GocLuongGiac_T1-3.docx",
@@ -7161,6 +7175,20 @@ window.HOC_LIEU = [
 "ngay": "2026-10-29",
 "nhom": "toan|11|bai|17",
 "bai": "Bài 17. Hàm số liên tục",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
+"ten": "Sơ đồ tư duy – Bài 18. Luỹ thừa với số mũ thực",
+"file": "SoDoTuDuy_TOAN11_Bai18_LuyThuaSoMuThuc_T55-56.png",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_Bai18_LuyThuaSoMuThuc_T55-56.png",
+"kb": 328,
+"ngay": "2026-12-04",
+"nhom": "toan|11|bai|18",
+"bai": "Bài 18. Luỹ thừa với số mũ thực",
 "nhan": ""
 },
 {
