@@ -1059,7 +1059,7 @@ function initStudentFlow(examObj){
   EXAM.parts.forEach(part=>{
     let desc = "";
     if(part.type==="mcq") desc = `${part.questions.length} câu trắc nghiệm (${part.pointsPerQuestion}đ/câu)`;
-    else if(part.type==="tf") desc = `${part.questions.length} câu Đúng/Sai (tối đa ${part.maxPoints}đ/câu)`;
+    else if(part.type==="tf") desc = part.pointsPerStatement ? `${part.questions.length} câu Đúng/Sai (mỗi ý đúng ${part.pointsPerStatement}đ)` : `${part.questions.length} câu Đúng/Sai (tối đa ${part.maxPoints}đ/câu)`;
     else if(part.type==="short") desc = `${part.questions.length} câu trả lời ngắn (${part.pointsPerQuestion}đ/câu)`;
     briefHtml += `<tr><td>${escHtml(part.title||"")}</td><td>${desc}</td></tr>`;
   });
@@ -1079,7 +1079,7 @@ function computeMaxPoints(examObj){
   let total = 0;
   examObj.parts.forEach(part=>{
     if(part.type==="mcq") total += part.questions.length * part.pointsPerQuestion;
-    else if(part.type==="tf") total += part.questions.length * part.maxPoints;
+    else if(part.type==="tf") total += part.pointsPerStatement ? part.questions.reduce((s,q)=>s+q.statements.length*part.pointsPerStatement,0) : part.questions.length * part.maxPoints;
     else if(part.type==="short") total += part.questions.length * part.pointsPerQuestion;
   });
   return total;
@@ -1454,7 +1454,8 @@ function submitExam(auto){
       } else if(part.type==="tf"){
         let cnt=0;
         q.statements.forEach((_st,si)=>{ if(_ans.stmtOk(pi,qi,si,studentAnswers[pi][qi][si])) cnt++; });
-        const pts = ratioForCount(cnt) * part.maxPoints;
+        /* pointsPerStatement: chấm theo từng ý (mỗi ý đúng được số điểm cố định – cơ cấu của tổ); không có thì chấm theo bậc của Bộ */
+        const pts = part.pointsPerStatement ? cnt * part.pointsPerStatement : ratioForCount(cnt) * part.maxPoints;
         score += pts;
         details.push({q, userAns: studentAnswers[pi][qi], correctCount:cnt, pts});
       } else if(part.type==="short"){
