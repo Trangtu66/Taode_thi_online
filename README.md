@@ -3285,6 +3285,53 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_lucang_t11.html>
 
+### Toán 11 – Bài 18. Luỹ thừa với số mũ thực *(Tiết 55–56)*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>BÀI 18<br/>Luỹ thừa với<br/>số mũ thực"]:::root
+    G --> A["① Số mũ nguyên"]:::n1
+    G --> B["② Căn bậc n"]:::n2
+    G --> C["③ Số mũ hữu tỉ, thực"]:::n3
+    G --> D["④ Thực tiễn"]:::n4
+
+    A --> A1["★ a⁰ = 1; a⁻ⁿ = 1/aⁿ (a ≠ 0)"]:::l1
+    A --> A2["aᵐ·aⁿ = aᵐ⁺ⁿ; (aᵐ)ⁿ = aᵐⁿ"]:::l1
+    A --> A3["a > 1: aᵐ > aⁿ ⇔ m > n"]:::l1
+    A --> A4["0 < a < 1: aᵐ > aⁿ ⇔ m < n"]:::l1
+
+    B --> B1["bⁿ = a ⇒ b là căn bậc n của a"]:::l2
+    B --> B2["n lẻ: một căn ⁿ√a"]:::l2
+    B --> B3["n chẵn, a > 0: ± ⁿ√a"]:::l2
+    B --> B4["★ ⁿ√(aⁿ) = |a| khi n chẵn"]:::l2
+
+    C --> C1["★ a^(m/n) = ⁿ√(aᵐ), a > 0"]:::l3
+    C --> C2["a^α = lim a^(rₙ)"]:::l3
+    C --> C3["Đủ tính chất như số mũ nguyên"]:::l3
+    C --> C4["So sánh: đưa về cùng cơ số"]:::l3
+
+    D --> D1["Lãi kép A = P(1 + r)ᴺ"]:::l4
+    D --> D2["Kí hiệu khoa học a·10ᵐ"]:::l4
+    D --> D3["Dân số A = 19·2^(t/30)"]:::l4
+    D --> D4["Máy tính cầm tay"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai18_t11.html>
+
+
 ### Toán 11 – Chuyên đề 1, Bài 5. Phép dời hình *(Tiết 9 (chuyên đề))*
 
 ```mermaid
