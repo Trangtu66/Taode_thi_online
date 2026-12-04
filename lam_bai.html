@@ -1433,6 +1433,17 @@ document.getElementById("submit-btn").addEventListener("click", ()=>{
 
 /* ============== CHẤM ĐIỂM ============== */
 function diemMoiY(part, q){ return part.pointsPerStatement || (part.maxPoints / ((q && q.statements && q.statements.length) || 4)); }
+function soVN(v){ return String(+(+v).toFixed(2)).replace(".", ","); }
+function diemToiDaPhan(part){
+  if(part.type==="mcq" || part.type==="short") return part.questions.length * part.pointsPerQuestion;
+  if(part.type==="tf") return part.chamBo ? part.questions.length * part.maxPoints : part.questions.reduce((s,q)=>s+(q.statements||[]).length*diemMoiY(part, q),0);
+  return part.questions.reduce((s,q)=>s+essayPts(q),0);
+}
+/* Điểm từng phần kèm điểm tối đa của phần (vd "Phần 1: 2,25/3 đ"); phần tự luận: chờ giáo viên chấm */
+function bangDiemPhan(parts){
+  return parts.map((r,i)=> r.part.type==="essay" ? `<span>Phần ${i+1}: chờ chấm (${soVN(diemToiDaPhan(r.part))} đ)</span>`
+    : `<span>Phần ${i+1}: ${soVN(r.score)}/${soVN(diemToiDaPhan(r.part))} đ</span>`).join("");
+}
 function essayPts(q){ return +(q && q.points) || 1; }  // điểm tối đa của một câu tự luận (GV chấm)
 function ratioForCount(n){
   if(n===4) return 1.0; if(n===3) return 0.5; if(n===2) return 0.25; if(n===1) return 0.1; return 0;
@@ -1490,20 +1501,20 @@ function submitExam(auto){
 
   const total = partResults.reduce((s,r)=>s+r.score,0);
   const maxPoints = computeMaxPoints(EXAM);
-  // MỚI: tự động quy điểm về thang 10, bất kể tổng điểm cấu hình (pointsPerQuestion/maxPoints) cộng lại bằng bao nhiêu
-  const scaledTotal = maxPoints > 0 ? (total / maxPoints) * 10 : 0;
+  /* Đề không có tự luận: quy điểm về thang 10. Đề có tự luận (GV chấm): giữ nguyên thang điểm phần trắc nghiệm
+     (vd 7 điểm = Phần I 3 + Phần II 2 + Phần III 2), không quy đổi – GV cộng điểm tự luận sau. */
+  const diemTL = EXAM.parts.filter(p=>p.type==="essay").reduce((s,p)=>s+p.questions.reduce((t,q)=>t+essayPts(q),0),0);
+  const maxTN = maxPoints - diemTL;
+  const scaledTotal = diemTL ? total : (maxPoints > 0 ? (total / maxPoints) * 10 : 0);
 
   document.getElementById("screen-quiz").classList.add("hidden");
   document.getElementById("screen-results").classList.remove("hidden");
   document.getElementById("score-total").textContent = scaledTotal.toFixed(2);
-  document.getElementById("score-max").textContent = "/10";
+  document.getElementById("score-max").textContent = "/" + soVN(diemTL ? maxTN : 10);
   document.getElementById("score-name").textContent = studentName;
-  document.getElementById("score-breakdown").innerHTML = partResults.map((r,i)=>
-    r.part.type==="essay" ? `<span>Phần ${i+1}: chờ chấm</span>` : `<span>Phần ${i+1}: ${r.score.toFixed(2)}đ</span>`
-  ).join("");
-  const diemTL = EXAM.parts.filter(p=>p.type==="essay").reduce((s,p)=>s+p.questions.reduce((t,q)=>t+essayPts(q),0),0);
+  document.getElementById("score-breakdown").innerHTML = bangDiemPhan(partResults);
   document.getElementById("score-sub").textContent = (auto ? "Hết giờ — bài tự động nộp" : "Đã nộp bài thành công")
-    + (diemTL ? ` · Điểm trên chưa tính phần tự luận (${String(diemTL).replace(".", ",")} điểm) – giáo viên chấm và cộng sau.` : "");
+    + (diemTL ? ` · Điểm phần trắc nghiệm (thang ${soVN(maxTN)} điểm), chưa tính phần tự luận (${soVN(diemTL)} điểm) – giáo viên chấm và cộng sau.` : "");
 
   // MỚI: gửi kết quả về Google Sheet của GV (địa chỉ đặt trong cau_hinh.js) và mở bảng xếp hạng
   if(ketQuaApi()){
@@ -1597,7 +1608,9 @@ function hienKetQuaDaLuu(bl, cheDo){
   document.getElementById("dapan-khoa").classList.add("hidden");
   document.getElementById("score-total").textContent = bl ? Number(bl.diem).toFixed(2) : "—";
   document.getElementById("score-name").textContent = bl ? bl.ten + (bl.lop ? " – " + bl.lop : "") : "Đáp án, lời giải";
-  document.getElementById("score-breakdown").innerHTML = bl ? bl.parts.map((r,i)=> r.part.type==="essay" ? `<span>Phần ${i+1}: chờ chấm</span>` : `<span>Phần ${i+1}: ${r.score.toFixed(2)}đ</span>`).join("") : "";
+  document.getElementById("score-breakdown").innerHTML = bl ? bangDiemPhan(bl.parts) : "";
+  { const tl = EXAM.parts.filter(p=>p.type==="essay").reduce((s,p)=>s+p.questions.reduce((t,q)=>t+essayPts(q),0),0);
+    document.getElementById("score-max").textContent = "/" + soVN(tl ? computeMaxPoints(EXAM) - tl : 10); }
   document.getElementById("score-sub").textContent = cheDo;
   renderReview(bl ? bl.parts : EXAM.parts.map(part=>({part, score:0, details: part.questions.map(q=>(
     part.type==="mcq" ? {q, userAns:null, ok:false, pts:0} : part.type==="tf" ? {q, userAns:[null,null,null,null], correctCount:0, pts:0} : {q, userAns:"", ok:false, pts:0}))})), _ans);
