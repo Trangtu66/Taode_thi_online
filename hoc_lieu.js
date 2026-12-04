@@ -4170,6 +4170,28 @@ window.HOC_LIEU = [
 "tenMon": "Toán",
 "loai": "de_cuong",
 "khoi": 12,
+"ten": "Đề cương ôn tập cuối kì I – Toán 12",
+"file": "DeCuong_TOAN12_CK1.docx",
+"url": "mon/toan/de_cuong/lop12/DeCuong_TOAN12_CK1.docx",
+"kb": 239,
+"ngay": "2026-12-04"
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "de_cuong",
+"khoi": 12,
+"ten": "Đề cương ôn tập cuối kì I – Toán 12 (PDF)",
+"file": "DeCuong_TOAN12_CK1.pdf",
+"url": "mon/toan/de_cuong/lop12/DeCuong_TOAN12_CK1.pdf",
+"kb": 679,
+"ngay": "2026-12-04"
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "de_cuong",
+"khoi": 12,
 "ten": "Đề cương ôn tập giữa kì I – Toán 12",
 "file": "DeCuong_TOAN12_GK1.docx",
 "url": "mon/toan/de_cuong/lop12/DeCuong_TOAN12_GK1.docx",
