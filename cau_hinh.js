@@ -8,6 +8,11 @@ window.KQ_API = "https://script.google.com/macros/s/AKfycbz-yf2unZA961vY5ACGaedB
 // vẫn cần mã giáo viên. Khi muốn CHỐT LẠI (bắt buộc mã giáo viên), đổi true thành false.
 window.CONG_KHAI_KET_QUA = true;
 
+// ẢNH BÀI LÀM TỰ LUẬN: true = câu tự luận có nút "📷 Chụp / chọn ảnh bài làm" (tối đa 2 ảnh/câu), ảnh gửi kèm kết quả và lưu vào
+// Google Drive của tài khoản chạy Apps Script (thư mục "Taode_thi_online – Bài làm tự luận"). CHỈ BẬT SAU KHI đã dán Code.gs mới
+// (có luuAnh_) và Triển khai phiên bản mới, cấp quyền Google Drive – nếu không ảnh sẽ không được lưu.
+window.ANH_TU_LUAN = false;
+
 // MỞ ĐÁP ÁN KHI CHỮA BÀI: cách chính là trang Quản lý → "🔓 Mở / khoá đáp án" (cần mã GV, có hiệu lực ngay).
 // Danh sách dưới đây chỉ là cách dự phòng ("*" = mở tất cả). Để trống = theo trang Quản lý (trang Quản lý TỰ KHOÁ sau 45 phút/thời hạn chọn).
 // NÊN ghi kèm hạn tự khoá: "Tên đề|2026-10-24 10:30" – quá giờ đó đáp án tự khoá, lớp sau không xem được.

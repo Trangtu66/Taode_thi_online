@@ -232,6 +232,25 @@ let KHOI = doc("ql_khoi") || "";
 const CONG_KHAI = window.CONG_KHAI_KET_QUA === true;
 let MA = doc("ql_ma_gv"), BAI = [], CHON = "", VIEW = "xephang", LOP = "", ROWS = [], LIST = [];
 let NGUON = "";   // "" = học kỳ hiện tại; "LichSu_…" = kết quả học kỳ đã lưu trữ (trang admin.html)
+/* Ảnh bài làm tự luận: tải qua máy chủ (action=anh, cần mã GV) – tệp ảnh trên Drive để riêng tư */
+const ANH_CACHE = {};
+function taiAnhBaiLam(root){
+  if(!root) return;
+  root.querySelectorAll(".anh-ql[data-ids]").forEach(box=>{
+    const ids = box.dataset.ids.split(",").filter(Boolean); box.innerHTML = "";
+    ids.forEach((id,k)=>{
+      const fig = document.createElement("a"); fig.target = "_blank"; fig.title = "Bấm để xem ảnh lớn";
+      fig.innerHTML = `<span class="msg">Ảnh ${k+1}…</span>`; box.appendChild(fig);
+      const ve = u=>{ fig.href = u; fig.innerHTML = `<img src="${u}" alt="Ảnh bài làm ${k+1}" style="height:140px;border:1px solid #ccc;border-radius:6px">`; };
+      if(ANH_CACHE[id]) return ve(ANH_CACHE[id]);
+      jsonp({action:"anh", key:MA, id}).then(d=>{
+        if(!d.ok) throw new Error(d.loi||"lỗi");
+        const bin = atob(d.b64), arr = new Uint8Array(bin.length); for(let i=0;i<bin.length;i++) arr[i] = bin.charCodeAt(i);
+        ANH_CACHE[id] = URL.createObjectURL(new Blob([arr], {type: d.mime||"image/jpeg"})); ve(ANH_CACHE[id]);
+      }).catch(e=>{ fig.innerHTML = `<span class="msg">⚠ Không tải được ảnh ${k+1} (${esc(String(e.message||e))})</span>`; });
+    });
+  });
+}
 function jsonp(params){
   if(NGUON && ["all","quizzes","rank"].includes(params.action) && params.quiz!=="__kiem_tra__") params = {...params, nguon: NGUON};
   return new Promise((res, rej)=>{
@@ -442,8 +461,9 @@ function ve(){
       const nx = tr.nextElementSibling;
       if(nx && nx.classList.contains("ct")){ nx.remove(); return; }
       const r = LIST[+tr.dataset.i];
-      const html = (r.answers||[]).slice().sort((x,y)=>x.p-y.p||(x.c||0)-(y.c||0)).map(a=> a.tl ? `<div>Phần ${a.p}${a.c?' – Câu '+a.c:''} <span class="msg">(tự luận${a.max?', '+a.max+' đ':''} – giáo viên chấm)</span> ${esc(a.q)}<div style="white-space:pre-wrap;margin:4px 0 0 12px;padding:6px 10px;background:#f7f7f2;border-left:3px solid #c9b36b;border-radius:6px">${esc(a.chon||'(bỏ trống)')}</div></div>` : `<div>Phần ${a.p}${a.c?' – Câu '+a.c:''} <span class="${a.ok?'ok':'no'}">${a.ok?'✓':'✕'}</span> ${esc(a.q)}<br>&nbsp;&nbsp;Chọn: <b>${esc(a.chon||'(bỏ trống)')}</b>${a.ok?'':' · Đáp án: '+esc(a.dung)} · ${a.pts} đ</div>`).join("<hr style='border:0;border-top:1px dashed #ddd'>");
+      const html = (r.answers||[]).slice().sort((x,y)=>x.p-y.p||(x.c||0)-(y.c||0)).map(a=> a.tl ? `<div>Phần ${a.p}${a.c?' – Câu '+a.c:''} <span class="msg">(tự luận${a.max?', '+a.max+' đ':''} – giáo viên chấm)</span> ${esc(a.q)}<div style="white-space:pre-wrap;margin:4px 0 0 12px;padding:6px 10px;background:#f7f7f2;border-left:3px solid #c9b36b;border-radius:6px">${esc(a.chon||(a.anh&&a.anh.length?'(làm trên giấy – xem ảnh)':'(bỏ trống)'))}</div>${(a.anh||[]).length?`<div class="anh-ql" data-ids="${esc(a.anh.join(','))}" style="display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 0 12px"><span class="msg">Đang tải ${a.anh.length} ảnh bài làm…</span></div>`:''}</div>` : `<div>Phần ${a.p}${a.c?' – Câu '+a.c:''} <span class="${a.ok?'ok':'no'}">${a.ok?'✓':'✕'}</span> ${esc(a.q)}<br>&nbsp;&nbsp;Chọn: <b>${esc(a.chon||'(bỏ trống)')}</b>${a.ok?'':' · Đáp án: '+esc(a.dung)} · ${a.pts} đ</div>`).join("<hr style='border:0;border-top:1px dashed #ddd'>");
       tr.insertAdjacentHTML("afterend", `<tr class="ct"><td colspan="8">${html || '<span class="msg">Không có chi tiết.</span>'}</td></tr>`);
+      taiAnhBaiLam(tr.nextElementSibling);
       toan(tr.nextElementSibling);
     });
   } else if(VIEW==="cau"){

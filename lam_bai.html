@@ -175,6 +175,12 @@
   .short-answer .sa-row{display:flex;gap:8px;align-items:center;}
   .essay-answer textarea{width:100%;min-height:160px;padding:10px 12px;border:1.5px solid var(--paper-line);border-radius:8px;font:inherit;font-size:15px;line-height:1.6;resize:vertical;box-sizing:border-box;}
   .essay-answer .hint{font-size:12.5px;color:var(--ink-soft);margin-top:4px;}
+  .anh-tl{margin-top:8px;}
+  .anh-tl .btn-anh{display:inline-block;padding:8px 14px;border:1.5px dashed var(--celadon-deep,#4a7);border-radius:8px;cursor:pointer;font-size:14px;background:#f8fbf8;}
+  .anh-xem{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;}
+  .anh-xem figure{position:relative;margin:0;}
+  .anh-xem img{height:110px;border:1px solid var(--paper-line);border-radius:6px;}
+  .anh-xem button{position:absolute;top:2px;right:2px;border:0;border-radius:50%;width:24px;height:24px;background:#c0392b;color:#fff;cursor:pointer;}
   .essay-pts{display:inline-block;margin-left:8px;font-size:12.5px;color:var(--ink-soft);}
   .short-answer .sa-sign{padding:9px 12px;border:1.5px solid var(--paper-line);border-radius:8px;background:#fff;font-size:15px;font-weight:700;cursor:pointer;}
   .short-answer .sa-warn{font-size:12px;color:#B91C1C;margin-top:5px;font-weight:600;}
@@ -1193,6 +1199,7 @@ function startExam(tam){
     if(part.type==="tf") return part.questions.map(()=>[null,null,null,null]);
     if(part.type==="short" || part.type==="essay") return part.questions.map(()=>"");
   });
+  anhTL = EXAM.parts.map(part=> part.questions.map(()=>[]));   // ảnh bài làm tự luận (không lưu tạm vì dung lượng lớn)
   timeLeft = Math.round((EXAM.meta.timeMinutes||60) * 60) - (tam ? Math.floor((Date.now()-tam.ts)/1000) : 0);
   if(tam) TAM_THU_TU = tam.thuTu; else { TAM_THU_TU = layThuTu(EXAM); luuTam(); }
   document.getElementById("screen-landing").classList.add("hidden");
@@ -1295,7 +1302,7 @@ function updateProgress(){
       total++;
       if(part.type==="mcq" && studentAnswers[pi][qi]!==null) done++;
       if(part.type==="tf" && studentAnswers[pi][qi].every(a=>a!==null)) done++;
-      if((part.type==="short" || part.type==="essay") && String(studentAnswers[pi][qi]||"").trim()!=="") done++;
+      if((part.type==="short" || part.type==="essay") && (String(studentAnswers[pi][qi]||"").trim()!=="" || (part.type==="essay" && anhTL[pi] && anhTL[pi][qi] && anhTL[pi][qi].length))) done++;
     });
   });
   document.getElementById("progress-text").textContent = `${done}/${total} đã trả lời`;
@@ -1353,7 +1360,8 @@ function renderQuizBody(){
       else if(part.type==="essay"){
         html += `<div class="essay-answer">
           <textarea data-p="${pi}" data-q="${qi}" data-tl="1" maxlength="4000" placeholder="Trình bày lời giải (gõ công thức đơn giản, ví dụ: x^2 + 3x - 4 = 0; căn(5); 1/2)...">${escHtml(studentAnswers[pi][qi]||"")}</textarea>
-          <div class="hint">Câu tự luận ${essayPts(q)} điểm – giáo viên chấm sau khi em nộp bài. Có thể làm ra giấy rồi tóm tắt các bước chính vào đây.</div>
+          <div class="hint">Câu tự luận ${essayPts(q)} điểm – giáo viên chấm sau khi em nộp bài. ${choAnh() ? "Em có thể làm ra giấy rồi chụp ảnh gửi lên (tối đa " + ANH_MOI_CAU + " ảnh), hoặc gõ lời giải vào ô trên." : "Có thể làm ra giấy rồi tóm tắt các bước chính vào đây."}</div>
+          ${choAnh() ? `<div class="anh-tl"><label class="btn-anh">📷 Chụp / chọn ảnh bài làm<input type="file" accept="image/*" multiple hidden data-p="${pi}" data-q="${qi}" data-anh="1"></label><div class="anh-xem" id="anh-xem-${pi}-${qi}"></div></div>` : ""}
         </div>`;
       }
       html += `</div>`;
@@ -1361,6 +1369,12 @@ function renderQuizBody(){
   });
   body.innerHTML = html;
   body.querySelectorAll("textarea[data-tl]").forEach(t=> t.addEventListener("input", ()=>{ studentAnswers[+t.dataset.p][+t.dataset.q] = t.value; updateProgress(); }));
+  body.querySelectorAll("input[data-anh]").forEach(inp=> inp.addEventListener("change", async ()=>{
+    const pi=+inp.dataset.p, qi=+inp.dataset.q, ds=anhTL[pi][qi];
+    for(const f of [...inp.files]){ if(ds.length>=ANH_MOI_CAU) break; try{ ds.push(await nenAnh(f)); }catch(e){} }
+    inp.value = ""; veAnh(pi,qi); updateProgress();
+  }));
+  body.querySelectorAll("input[data-anh]").forEach(inp=> veAnh(+inp.dataset.p, +inp.dataset.q));
   renderMath(body);
 
   body.querySelectorAll(".mc-option").forEach(el=>{
@@ -1422,7 +1436,7 @@ document.getElementById("submit-btn").addEventListener("click", ()=>{
       total++;
       if(part.type==="mcq" && studentAnswers[pi][qi]!==null) done++;
       if(part.type==="tf" && studentAnswers[pi][qi].every(a=>a!==null)) done++;
-      if((part.type==="short" || part.type==="essay") && String(studentAnswers[pi][qi]||"").trim()!=="") done++;
+      if((part.type==="short" || part.type==="essay") && (String(studentAnswers[pi][qi]||"").trim()!=="" || (part.type==="essay" && anhTL[pi] && anhTL[pi][qi] && anhTL[pi][qi].length))) done++;
     });
   });
   const unanswered = total-done;
@@ -1443,6 +1457,25 @@ function diemToiDaPhan(part){
 function bangDiemPhan(parts){
   return parts.map((r,i)=> r.part.type==="essay" ? `<span>Phần ${i+1}: chờ chấm (${soVN(diemToiDaPhan(r.part))} đ)</span>`
     : `<span>Phần ${i+1}: ${soVN(r.score)}/${soVN(diemToiDaPhan(r.part))} đ</span>`).join("");
+}
+/* ===== Ảnh bài làm tự luận (bật bằng window.ANH_TU_LUAN = true trong cau_hinh.js sau khi cập nhật Code.gs) ===== */
+let anhTL = [];
+const ANH_MOI_CAU = 2, ANH_CANH_MAX = 1600;
+function choAnh(){ return !!window.ANH_TU_LUAN && !!ketQuaApi(); }
+function nenAnh(file){   // thu nhỏ ảnh (cạnh dài ≤ 1600 px), nén JPEG ~ 150–300 KB
+  return new Promise((ok, loi)=>{
+    const url = URL.createObjectURL(file), img = new Image();
+    img.onload = ()=>{ const k = Math.min(1, ANH_CANH_MAX/Math.max(img.width, img.height)), c = document.createElement("canvas");
+      c.width = Math.round(img.width*k); c.height = Math.round(img.height*k); c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+      URL.revokeObjectURL(url); ok(c.toDataURL("image/jpeg", 0.72)); };
+    img.onerror = ()=>{ URL.revokeObjectURL(url); loi(new Error("Không đọc được ảnh")); };
+    img.src = url;
+  });
+}
+function veAnh(pi, qi){
+  const box = document.getElementById(`anh-xem-${pi}-${qi}`); if(!box) return;
+  box.innerHTML = (anhTL[pi][qi]||[]).map((u,k)=>`<figure><img src="${u}" alt="Ảnh bài làm ${k+1}"><button type="button" data-xoa="${k}" title="Xoá ảnh">✕</button></figure>`).join("");
+  box.querySelectorAll("button[data-xoa]").forEach(b=> b.onclick = ()=>{ anhTL[pi][qi].splice(+b.dataset.xoa, 1); veAnh(pi, qi); updateProgress(); });
 }
 function essayPts(q){ return +(q && q.points) || 1; }  // điểm tối đa của một câu tự luận (GV chấm)
 function ratioForCount(n){
@@ -1488,7 +1521,7 @@ function submitExam(auto){
         score += pts;
         details.push({q, userAns: studentAnswers[pi][qi], correctCount:cnt, pts});
       } else if(part.type==="essay"){
-        details.push({q, userAns: studentAnswers[pi][qi] || "", ok:false, pts:0, choCham:true});
+        details.push({q, userAns: studentAnswers[pi][qi] || "", ok:false, pts:0, choCham:true, soAnh: (anhTL[pi]&&anhTL[pi][qi]||[]).length});
       } else if(part.type==="short"){
         const userVal = parseNum(studentAnswers[pi][qi]);
         const ok = userVal!==null && Math.abs(userVal - _ans.getAnswer(pi,qi)) <= 0.006 + 1e-9;
@@ -1669,6 +1702,14 @@ function guiKetQua(score10, total, maxPoints, partResults, auto){
     timeUsed: Math.round((Date.now()-examStartTs)/1000), auto: !!auto,
     answers, clientId: maThietBi()
   };
+  /* Ảnh bài làm tự luận: gửi kèm, máy chủ lưu vào Drive rồi ghi mã ảnh vào chi tiết câu (a.anh) */
+  if(choAnh()){
+    const anh = [];
+    EXAM.parts.forEach((part,pi)=>{ if(part.type!=="essay") return; part.questions.forEach((q,qi)=>{
+      const ds = (anhTL[pi]&&anhTL[pi][qi])||[]; if(ds.length) anh.push({p:pi+1, c:(q._i===undefined?qi:q._i)+1, data: ds.map(u=>u.split(",")[1])});
+    }); });
+    if(anh.length){ payload.anh = anh; statusEl.textContent = "Đang gửi kết quả và " + anh.reduce((s,x)=>s+x.data.length,0) + " ảnh bài làm cho giáo viên..."; }
+  }
   const rankUrl = "xep_hang.html?q=" + encodeURIComponent(maBai()) + (studentLop ? "&lop=" + encodeURIComponent(studentLop) : "");
   const gui = (lan)=> fetch(api, {method:"POST", mode:"no-cors", headers:{"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify(payload)})
     .then(()=>{
@@ -1735,7 +1776,7 @@ function renderReview(partResults, ansGetter){
           <div class="review-head"><span class="q-tag" style="margin-bottom:0;">Câu ${qNo(r.part,qi)}</span>
           <span class="qscore">${essayPts(q)} đ · giáo viên chấm</span></div>
           <div class="q-content">${rich(q.content)}</div>${imgHtml(q)}
-          <div class="meta" style="white-space:pre-wrap;">Bài làm của em: ${(""+(d.userAns||"")).trim()===""?"<b>chưa làm</b>":escHtml(d.userAns)}</div>
+          <div class="meta" style="white-space:pre-wrap;">Bài làm của em: ${(""+(d.userAns||"")).trim()===""?(d.soAnh?"(làm trên giấy)":"<b>chưa làm</b>"):escHtml(d.userAns)}${d.soAnh?` · đã gửi ${d.soAnh} ảnh bài làm`:""}</div>
           ${expl?`<div class="expl" style="margin-top:8px;white-space:pre-wrap;"><b>Lời giải – hướng dẫn chấm:</b>
 ${escHtml(expl)}</div>`:""}
         </div>`;
