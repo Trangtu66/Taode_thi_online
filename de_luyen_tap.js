@@ -506,6 +506,76 @@ window.DE_LUYEN_TAP = [
   "word": "mon/toan/trac_nghiem/lop12/ck1t12_de9.docx"
  },
  {
+  "khu": "dinhky",
+  "khoi": 10,
+  "ten": "Ôn luyện kiểm tra cuối học kì I (Chương I – V)",
+  "tieu_de": "Ôn luyện cuối kì I – Đề số 1 (Phần I – III) – Toán 10",
+  "phut": 65,
+  "cau": [
+   12,
+   2,
+   4
+  ],
+  "link": "ck1t10_de1.html",
+  "word": "mon/toan/trac_nghiem/lop10/ck1t10_de1.docx"
+ },
+ {
+  "khu": "dinhky",
+  "khoi": 10,
+  "ten": "Ôn luyện kiểm tra cuối học kì I (Chương I – V)",
+  "tieu_de": "Ôn luyện cuối kì I – Đề số 2 (Phần I – III) – Toán 10",
+  "phut": 65,
+  "cau": [
+   12,
+   2,
+   4
+  ],
+  "link": "ck1t10_de2.html",
+  "word": "mon/toan/trac_nghiem/lop10/ck1t10_de2.docx"
+ },
+ {
+  "khu": "dinhky",
+  "khoi": 10,
+  "ten": "Ôn luyện kiểm tra cuối học kì I (Chương I – V)",
+  "tieu_de": "Ôn luyện cuối kì I – Đề số 3 (Phần I – III) – Toán 10",
+  "phut": 65,
+  "cau": [
+   12,
+   2,
+   4
+  ],
+  "link": "ck1t10_de3.html",
+  "word": "mon/toan/trac_nghiem/lop10/ck1t10_de3.docx"
+ },
+ {
+  "khu": "dinhky",
+  "khoi": 10,
+  "ten": "Ôn luyện kiểm tra cuối học kì I (Chương I – V)",
+  "tieu_de": "Ôn luyện cuối kì I – Đề số 4 (Phần I – III) – Toán 10",
+  "phut": 65,
+  "cau": [
+   12,
+   2,
+   4
+  ],
+  "link": "ck1t10_de4.html",
+  "word": "mon/toan/trac_nghiem/lop10/ck1t10_de4.docx"
+ },
+ {
+  "khu": "dinhky",
+  "khoi": 10,
+  "ten": "Ôn luyện kiểm tra cuối học kì I (Chương I – V)",
+  "tieu_de": "Ôn luyện cuối kì I – Đề số 5 (Phần I – III) – Toán 10",
+  "phut": 65,
+  "cau": [
+   12,
+   2,
+   4
+  ],
+  "link": "ck1t10_de5.html",
+  "word": "mon/toan/trac_nghiem/lop10/ck1t10_de5.docx"
+ },
+ {
   "khu": "chuong",
   "khoi": 12,
   "ten": "Chương II. Vectơ và hệ trục toạ độ trong không gian",

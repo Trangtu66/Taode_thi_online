@@ -4126,6 +4126,28 @@ window.HOC_LIEU = [
 "tenMon": "Toán",
 "loai": "de_cuong",
 "khoi": 10,
+"ten": "Đề cương ôn tập cuối kì I – Toán 10",
+"file": "DeCuong_TOAN10_CK1.docx",
+"url": "mon/toan/de_cuong/lop10/DeCuong_TOAN10_CK1.docx",
+"kb": 50,
+"ngay": "2026-12-04"
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "de_cuong",
+"khoi": 10,
+"ten": "Đề cương ôn tập cuối kì I – Toán 10 (PDF)",
+"file": "DeCuong_TOAN10_CK1.pdf",
+"url": "mon/toan/de_cuong/lop10/DeCuong_TOAN10_CK1.pdf",
+"kb": 582,
+"ngay": "2026-12-04"
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "de_cuong",
+"khoi": 10,
 "ten": "Đề cương ôn tập giữa kì I – Toán 10",
 "file": "DeCuong_TOAN10_GK1.docx",
 "url": "mon/toan/de_cuong/lop10/DeCuong_TOAN10_GK1.docx",
@@ -4217,8 +4239,8 @@ window.HOC_LIEU = [
 "ten": "Đề cương ôn tập giữa kì II – Toán 12",
 "file": "DeCuong_TOAN12_GK2.docx",
 "url": "mon/toan/de_cuong/lop12/DeCuong_TOAN12_GK2.docx",
-"kb": 47,
-"ngay": "2026-11-20"
+"kb": 48,
+"ngay": "2026-12-04"
 },
 {
 "mon": "toan",
@@ -4228,8 +4250,8 @@ window.HOC_LIEU = [
 "ten": "Đề cương ôn tập giữa kì II – Toán 12 (PDF)",
 "file": "DeCuong_TOAN12_GK2.pdf",
 "url": "mon/toan/de_cuong/lop12/DeCuong_TOAN12_GK2.pdf",
-"kb": 574,
-"ngay": "2026-11-20"
+"kb": 577,
+"ngay": "2026-12-04"
 },
 {
 "mon": "vat_li",
