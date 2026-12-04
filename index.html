@@ -131,23 +131,6 @@
 @media(max-width:500px){#gate-modal{padding:28px 18px 22px;border-radius:20px;}
   .gate-email-wrap input{font-size:16px;padding:14px;}
   .gate-code-box span{font-size:16px;}}
-/* Thống kê lượt truy cập */
-.tk-o{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
-.tk-so{background:#F8FAFC;border:1px solid var(--line);border-radius:12px;padding:12px 10px;text-align:center}
-.tk-so b{display:block;font-size:24px;line-height:1.2;color:var(--blue);font-variant-numeric:tabular-nums}
-.tk-so span{font-size:12.5px;color:var(--muted)}
-.tk-so.tk-tong b{color:#0F766E}
-.tk-nho{margin:14px 0 6px;font-size:13px;color:var(--muted);font-weight:600}
-.tk-bieu-do{display:flex;align-items:flex-end;gap:3px;height:120px;border-bottom:1px solid var(--line);padding-top:6px}
-.tk-bieu-do div{flex:1;background:#93C5FD;border-radius:3px 3px 0 0;min-height:2px;position:relative}
-.tk-bieu-do div.hn{background:var(--blue)}
-.tk-bieu-do div:hover{background:#2563EB}
-.tk-truc{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);margin-top:4px}
-.tk-trang{margin:0;padding-left:20px;columns:2;column-gap:28px;font-size:14px}
-.tk-trang li{margin:3px 0;break-inside:avoid}
-.tk-trang li b{float:right;font-variant-numeric:tabular-nums;color:var(--blue)}
-@media (max-width:820px){.tk-o{grid-template-columns:repeat(3,1fr)}.tk-trang{columns:1}}
-@media (max-width:480px){.tk-o{grid-template-columns:repeat(2,1fr)}.tk-so b{font-size:20px}}
 </style>
 <link rel="stylesheet" href="menu_tro_choi.css">
 <style>
@@ -429,6 +412,21 @@ main.wrap { padding-top:0; }
   .role-bar { gap:10px; margin-top:-148px; padding:0; } .who { padding:14px 8px; } .ggb3d b { display:none; }
   .star4 { display:none; }
 }
+/* Ô nhỏ thống kê lượt truy cập – ngang hàng hai ô vai trò */
+.role-bar { grid-template-columns:1fr 1fr .78fr; }
+.tk-mini { background:linear-gradient(180deg,#fff,#F1F5F9); border:1px solid #E2E8F0; border-radius:16px; padding:9px 12px 8px;
+  box-shadow:0 1px 0 #fff inset, 0 6px 0 #CBD5E1, 0 18px 36px rgba(15,23,42,.18); display:flex; flex-direction:column; justify-content:center; min-width:0; }
+.tk-mini p { margin:0; }
+.tk-mini-tt { display:flex; align-items:center; gap:5px; font-size:11.5px; font-weight:700; color:#475569; text-transform:uppercase; letter-spacing:.03em; }
+.tk-mini-tt svg { width:13px; height:13px; color:#2563EB; }
+.tk-mini-so { display:flex; gap:10px; margin-top:3px !important; font-size:10.5px; color:var(--muted); white-space:nowrap; }
+.tk-mini-so b { display:block; font-size:15px; line-height:1.15; color:#1E40AF; font-variant-numeric:tabular-nums; }
+.tk-mini-cot { display:flex; align-items:flex-end; gap:1px; height:16px; margin-top:4px; }
+.tk-mini-cot i { flex:1; background:#93C5FD; border-radius:1px; min-height:1px; }
+.tk-mini-cot i.hn { background:#2563EB; }
+@media (min-width:1181px){ .role-bar { width:min(800px, calc((min(100vw, 1240px) - 92px) * .62)); } }
+@media (max-width:640px){ .role-bar { grid-template-columns:1fr 1fr; } .tk-mini { grid-column:1 / -1; flex-direction:row; align-items:center; gap:10px; }
+  .tk-mini-cot { flex:1; margin:0; } .tk-mini-so { margin:0 !important; } }
 @media (prefers-reduced-motion:reduce){ .st3d *, .ring3d, .spk, .star4, .atom svg, .chart b { animation:none !important; } .st3d, .hero-form { transition:none; } }
 </style>
 </head>
@@ -503,6 +501,11 @@ main.wrap { padding-top:0; }
     <button class="who" data-v="gv" role="tab" id="tab-gv" aria-controls="v-gv" aria-selected="false">
       <i class="ic" data-lucide="presentation" aria-hidden="true"></i><span><b>Dành cho Giáo viên</b><span>Giao bài, soạn đề, quản lý kết quả</span></span>
     </button>
+    <div class="tk-mini" role="none" title="Thống kê lượt truy cập hệ thống">
+      <p class="tk-mini-tt"><i data-lucide="chart-column" aria-hidden="true"></i>Lượt truy cập</p>
+      <p class="tk-mini-so"><span><b id="tk-homnay">–</b>hôm nay</span><span><b id="tk-7">–</b>7 ngày</span><span><b id="tk-tong">–</b>tổng</span></p>
+      <div class="tk-mini-cot" id="tk-cot" aria-hidden="true"></div>
+    </div>
   </div>
 
   <!-- ===================== HỌC SINH (4 thẻ) ===================== -->
@@ -611,29 +614,6 @@ main.wrap { padding-top:0; }
   <!-- DANH MỤC MÔN HỌC (4-column grid) -->
   <div class="sec-head"><div><p class="eb">Ôn luyện theo môn</p><h2>Danh mục môn học</h2></div></div>
   <div class="mon-grid" id="ds-mon"></div>
-
-  <!-- THỐNG KÊ LƯỢT TRUY CẬP (dem_truy_cap.js ghi; Code.gs action=thongKe đọc từ trang tính LuotTruyCap) -->
-  <section id="thong-ke-tc" class="card" style="margin:22px 0" aria-labelledby="tk-tieu-de">
-    <div class="sec-head" style="margin:0 0 14px"><div><p class="eb">Số liệu hệ thống</p><h2 id="tk-tieu-de">Thống kê lượt truy cập</h2>
-      <p class="muted" id="tk-ghi-chu">Đang tải số liệu…</p></div></div>
-    <div class="tk-o">
-      <div class="tk-so"><b id="tk-homnay">–</b><span>Lượt xem hôm nay</span></div>
-      <div class="tk-so"><b id="tk-nguoi">–</b><span>Người truy cập hôm nay</span></div>
-      <div class="tk-so"><b id="tk-homqua">–</b><span>Hôm qua</span></div>
-      <div class="tk-so"><b id="tk-7">–</b><span>7 ngày qua</span></div>
-      <div class="tk-so"><b id="tk-30">–</b><span>30 ngày qua</span></div>
-      <div class="tk-so tk-tong"><b id="tk-tong">–</b><span>Tổng lượt xem</span></div>
-    </div>
-    <div class="tk-bieu-do-khung">
-      <p class="tk-nho">Lượt xem 30 ngày gần nhất</p>
-      <div class="tk-bieu-do" id="tk-cot" role="img" aria-label="Biểu đồ lượt xem 30 ngày gần nhất"></div>
-      <div class="tk-truc"><span id="tk-tu"></span><span id="tk-den"></span></div>
-    </div>
-    <div id="tk-trang-khung" hidden>
-      <p class="tk-nho" style="margin-top:14px">Trang được xem nhiều nhất (30 ngày)</p>
-      <ol class="tk-trang" id="tk-trang"></ol>
-    </div>
-  </section>
 </main>
 
 <!-- ═══════════════════════════════ GATE MODAL HTML ══════════════════════════════ -->
@@ -1082,20 +1062,17 @@ document.addEventListener('DOMContentLoaded', function() {
   const ngay = s => { const p = String(s).split("-"); return p.length===3 ? p[2]+"/"+p[1] : s; };
   const cb = "tk_" + Math.random().toString(36).slice(2), sc = document.createElement("script");
   const het = setTimeout(()=>{ loi("Chưa tải được số liệu (kiểm tra kết nối mạng)."); }, 20000);
-  function loi(t){ document.getElementById("tk-ghi-chu").textContent = t; }
+  function loi(t){ const b = document.querySelector(".tk-mini"); if(b) b.title = t; }
   window[cb] = d => {
     clearTimeout(het); delete window[cb]; sc.remove();
     if(!d || !d.ok){ loi("Chưa có số liệu thống kê."); return; }
     const $ = id => document.getElementById(id);
-    $("tk-homnay").textContent = so(d.homNay); $("tk-nguoi").textContent = so(d.nguoiHomNay); $("tk-homqua").textContent = so(d.homQua);
-    $("tk-7").textContent = so(d.bayNgay); $("tk-30").textContent = so(d.baMuoiNgay); $("tk-tong").textContent = so(d.tong);
-    $("tk-ghi-chu").textContent = d.batDau ? `Thống kê từ ngày ${d.batDau.split("-").reverse().join("/")} · ${so(d.tongNguoi)} lượt người truy cập (mỗi thiết bị tính một lần mỗi ngày). Số liệu cập nhật vài phút một lần.`
-      : "Hệ thống bắt đầu thống kê từ hôm nay.";
+    $("tk-homnay").textContent = so(d.homNay); $("tk-7").textContent = so(d.bayNgay); $("tk-tong").textContent = so(d.tong);
     const ds = d.ngay30 || [], max = Math.max(1, ...ds.map(x=>x.luot));
-    $("tk-cot").innerHTML = ds.map((x,i)=>`<div class="${i===ds.length-1?'hn':''}" style="height:${Math.max(2, Math.round(x.luot/max*100))}%" title="${ngay(x.ngay)}: ${so(x.luot)} lượt xem, ${so(x.nguoi)} người truy cập"></div>`).join("");
-    if(ds.length){ $("tk-tu").textContent = ngay(ds[0].ngay); $("tk-den").textContent = "Hôm nay"; }
-    if((d.trang||[]).length){ $("tk-trang-khung").hidden = false;
-      $("tk-trang").innerHTML = d.trang.map(t=>`<li>${TEN[t.trang] || t.trang} <b>${so(t.luot)}</b></li>`).join(""); }
+    $("tk-cot").innerHTML = ds.map((x,i)=>`<i class="${i===ds.length-1?'hn':''}" style="height:${Math.max(1, Math.round(x.luot/max*100))}%"></i>`).join("");
+    const box = document.querySelector(".tk-mini");
+    if(box) box.title = `Lượt truy cập – hôm nay ${so(d.homNay)} lượt xem, ${so(d.nguoiHomNay)} người; hôm qua ${so(d.homQua)}; 30 ngày ${so(d.baMuoiNgay)}; tổng ${so(d.tong)}`
+      + (d.batDau ? ` (từ ${d.batDau.split("-").reverse().join("/")})` : "") + ". Mỗi thiết bị tính 1 người/ngày.";
   };
   sc.onerror = ()=>{ clearTimeout(het); loi("Chưa tải được số liệu (kiểm tra kết nối mạng)."); };
   sc.src = API + "?action=thongKe&callback=" + cb;
