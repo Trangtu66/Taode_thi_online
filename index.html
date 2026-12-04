@@ -413,7 +413,6 @@ main.wrap { padding-top:0; }
   .star4 { display:none; }
 }
 /* Ô thống kê lượt truy cập – cùng kiểu hai ô vai trò, ngang hàng */
-.role-bar { grid-template-columns:1fr 1fr .9fr; }
 .tk-mini { display:flex; align-items:center; gap:10px; padding:12px 14px; border-radius:16px; min-width:0; color:var(--ink);
   background:linear-gradient(180deg,#fff,#F1F5F9); border:1px solid #E2E8F0; box-shadow:0 1px 0 #fff inset, 0 6px 0 #CBD5E1, 0 18px 36px rgba(15,23,42,.18); cursor:help; }
 .tk-mini .ic { flex:none; width:36px; height:36px; padding:8px; border-radius:11px; background:#DCFCE7; color:#15803D; }
@@ -423,8 +422,11 @@ main.wrap { padding-top:0; }
 .tk-sub { display:flex; align-items:center; gap:5px; font-size:12.5px; color:var(--muted); line-height:1.35; white-space:nowrap; }
 .tk-sub em { font-style:normal; font-weight:700; color:#334155; font-variant-numeric:tabular-nums; }
 .tk-cham { flex:none; display:inline-block; width:7px; height:7px; border-radius:50%; background:#22C55E; box-shadow:0 0 0 3px rgba(34,197,94,.2); }
-@media (min-width:1181px){ .role-bar { width:min(800px, calc((min(100vw, 1240px) - 92px) * .64)); } }
-@media (max-width:640px){ .role-bar { grid-template-columns:1fr 1fr; } .tk-mini { grid-column:1 / -1; justify-content:center; padding:10px 12px; } }
+/* mặc định (màn hình hẹp hơn 1181px): ô thống kê xuống dòng, rộng hết hàng */
+.tk-mini { grid-column:1 / -1; }
+/* máy tính: hai ô vai trò giữ đúng bề ngang khối 4 nút; ô thống kê cùng hàng, thẳng cột với khung "Nhập mã bài tập" (JS canh theo .hero-form) */
+@media (min-width:1181px){ .tk-mini { position:absolute; top:0; bottom:0; left:calc(100% + 44px); width:380px; } }
+@media (max-width:640px){ .tk-mini { justify-content:center; padding:10px 12px; } }
 @media (prefers-reduced-motion:reduce){ .st3d *, .ring3d, .spk, .star4, .atom svg, .chart b { animation:none !important; } .st3d, .hero-form { transition:none; } }
 </style>
 </head>
@@ -1049,6 +1051,17 @@ document.addEventListener('DOMContentLoaded', function() {
 </script>
 <script src="dem_truy_cap.js"></script>
 <script>
+/* Ô lượt truy cập: trên máy tính canh thẳng mép trái/phải với khung "Nhập mã bài tập" */
+(function(){
+  const o = document.querySelector(".tk-mini"), bar = document.querySelector(".role-bar"), f = document.querySelector(".hero-form");
+  if(!o || !bar || !f) return;
+  const canh = ()=>{
+    if(innerWidth < 1181){ o.style.left = o.style.width = ""; return; }
+    const rb = bar.getBoundingClientRect(), rf = f.getBoundingClientRect();
+    if(rf.width > 0){ o.style.left = Math.round(rf.left - rb.left) + "px"; o.style.width = Math.round(rf.width) + "px"; }
+  };
+  canh(); addEventListener("resize", canh); addEventListener("load", canh); setTimeout(canh, 800);
+})();
 /* Thống kê lượt truy cập: đọc qua JSONP (Code.gs action=thongKe, máy chủ lưu tạm 2 phút) */
 (function(){
   const API = window.KQ_API || "https://script.google.com/macros/s/AKfycbz-yf2unZA961vY5ACGaedBrZh7BkROcrI489Vz209eOfyIQufdPtwGRtQZkpuvDVFklw/exec";
