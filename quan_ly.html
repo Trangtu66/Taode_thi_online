@@ -442,13 +442,14 @@ function ve(){
       const nx = tr.nextElementSibling;
       if(nx && nx.classList.contains("ct")){ nx.remove(); return; }
       const r = LIST[+tr.dataset.i];
-      const html = (r.answers||[]).slice().sort((x,y)=>x.p-y.p||(x.c||0)-(y.c||0)).map(a=>`<div>Phần ${a.p}${a.c?' – Câu '+a.c:''} <span class="${a.ok?'ok':'no'}">${a.ok?'✓':'✕'}</span> ${esc(a.q)}<br>&nbsp;&nbsp;Chọn: <b>${esc(a.chon||'(bỏ trống)')}</b>${a.ok?'':' · Đáp án: '+esc(a.dung)} · ${a.pts} đ</div>`).join("<hr style='border:0;border-top:1px dashed #ddd'>");
+      const html = (r.answers||[]).slice().sort((x,y)=>x.p-y.p||(x.c||0)-(y.c||0)).map(a=> a.tl ? `<div>Phần ${a.p}${a.c?' – Câu '+a.c:''} <span class="msg">(tự luận${a.max?', '+a.max+' đ':''} – giáo viên chấm)</span> ${esc(a.q)}<div style="white-space:pre-wrap;margin:4px 0 0 12px;padding:6px 10px;background:#f7f7f2;border-left:3px solid #c9b36b;border-radius:6px">${esc(a.chon||'(bỏ trống)')}</div></div>` : `<div>Phần ${a.p}${a.c?' – Câu '+a.c:''} <span class="${a.ok?'ok':'no'}">${a.ok?'✓':'✕'}</span> ${esc(a.q)}<br>&nbsp;&nbsp;Chọn: <b>${esc(a.chon||'(bỏ trống)')}</b>${a.ok?'':' · Đáp án: '+esc(a.dung)} · ${a.pts} đ</div>`).join("<hr style='border:0;border-top:1px dashed #ddd'>");
       tr.insertAdjacentHTML("afterend", `<tr class="ct"><td colspan="8">${html || '<span class="msg">Không có chi tiết.</span>'}</td></tr>`);
       toan(tr.nextElementSibling);
     });
   } else if(VIEW==="cau"){
     const st = {};
     LIST.forEach(r=> (r.answers||[]).forEach(a=>{
+      if(a.tl) return;   // câu tự luận: giáo viên chấm, không thống kê đúng/sai
       const k = a.p + "|" + a.q; const o = st[k] = st[k] || {p:a.p, c:a.c, q:a.q, dung:a.dung, n:0, ok:0, sai:{}};
       o.n++; if(a.ok) o.ok++; else { const c = a.chon || "(bỏ trống)"; o.sai[c] = (o.sai[c]||0)+1; }
     }));
@@ -645,7 +646,7 @@ function xuatCSV(){
   const head = ["Hạng","Họ tên","Lớp","Điểm","Thời gian (giây)","Nộp lúc","Lần làm","Điểm từng phần"].concat(mau.map(a=>"Phần " + a.p + " – Câu " + (a.c||"") + " (Đ/S)"));
   const q = v => '"' + String(v==null?"":v).replace(/"/g,'""') + '"';
   const lines = [head.map(q).join(",")].concat(LIST.map(r=>[r.hang, r.name, r.lop, r.score.toFixed(2).replace(".",","), r.timeUsed, new Date(r.t).toLocaleString("vi-VN"), r.lan+"/"+r.soLan, r.parts]
-    .concat((r.answers||[]).slice().sort((x,y)=>x.p-y.p||(x.c||0)-(y.c||0)).map(a=> a.ok ? "Đ" : "S")).map(q).join(",")));
+    .concat((r.answers||[]).slice().sort((x,y)=>x.p-y.p||(x.c||0)-(y.c||0)).map(a=> a.tl ? (a.chon ? "TL" : "") : a.ok ? "Đ" : "S")).map(q).join(",")));
   const blob = new Blob(["﻿" + lines.join("\r\n")], {type:"text/csv;charset=utf-8"});
   const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
   a.download = "KetQua_" + baiHienTai().ten.replace(/[^\p{L}\p{N}]+/gu,"_").slice(0,50) + (LOP ? "_" + LOP : "") + ".csv";

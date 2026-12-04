@@ -173,6 +173,9 @@
   .short-answer input{width:180px;padding:10px 12px;border:1.5px solid var(--paper-line);border-radius:8px;font-size:15px;font-family:'Be Vietnam Pro',sans-serif;background:#F7FAFF;}
   .short-answer .hint{font-size:12px;color:var(--ink-soft);margin-top:6px;}
   .short-answer .sa-row{display:flex;gap:8px;align-items:center;}
+  .essay-answer textarea{width:100%;min-height:160px;padding:10px 12px;border:1.5px solid var(--paper-line);border-radius:8px;font:inherit;font-size:15px;line-height:1.6;resize:vertical;box-sizing:border-box;}
+  .essay-answer .hint{font-size:12.5px;color:var(--ink-soft);margin-top:4px;}
+  .essay-pts{display:inline-block;margin-left:8px;font-size:12.5px;color:var(--ink-soft);}
   .short-answer .sa-sign{padding:9px 12px;border:1.5px solid var(--paper-line);border-radius:8px;background:#fff;font-size:15px;font-weight:700;cursor:pointer;}
   .short-answer .sa-warn{font-size:12px;color:#B91C1C;margin-top:5px;font-weight:600;}
 
@@ -1064,6 +1067,7 @@ function initStudentFlow(examObj){
     if(part.type==="mcq") desc = `${part.questions.length} câu trắc nghiệm (${part.pointsPerQuestion}đ/câu)`;
     else if(part.type==="tf") desc = part.chamBo ? `${part.questions.length} câu Đúng/Sai (tối đa ${part.maxPoints}đ/câu, chấm theo bậc của Bộ)` : `${part.questions.length} câu Đúng/Sai (mỗi ý đúng ${+(diemMoiY(part, part.questions[0]||{statements:[1,2,3,4]})).toFixed(3)}đ)`;
     else if(part.type==="short") desc = `${part.questions.length} câu trả lời ngắn (${part.pointsPerQuestion}đ/câu)`;
+    else if(part.type==="essay") desc = `${part.questions.length} câu tự luận (${part.questions.reduce((s,q)=>s+essayPts(q),0)}đ – giáo viên chấm)`;
     briefHtml += `<tr><td>${escHtml(part.title||"")}</td><td>${desc}</td></tr>`;
   });
   briefHtml += `<tr><td>Thời gian làm bài</td><td>${EXAM.meta.timeMinutes} phút</td></tr>`;
@@ -1084,6 +1088,7 @@ function computeMaxPoints(examObj){
     if(part.type==="mcq") total += part.questions.length * part.pointsPerQuestion;
     else if(part.type==="tf") total += part.chamBo ? part.questions.length * part.maxPoints : part.questions.reduce((s,q)=>s+(q.statements||[]).length*diemMoiY(part, q),0);
     else if(part.type==="short") total += part.questions.length * part.pointsPerQuestion;
+    else if(part.type==="essay") total += part.questions.reduce((s,q)=>s+essayPts(q),0);
   });
   return total;
 }
@@ -1160,7 +1165,7 @@ function shuffleMcqOptions(examObj){
   /* MỚI (đề luyện tập 3 dạng): meta.shuffleAllParts = true thì đảo cả thứ tự câu Phần II, Phần III
      (giữ nguyên thứ tự các ý a, b, c, d trong câu đúng sai như đề của Bộ) */
   if(examObj.meta.shuffleAllParts){
-    examObj.parts.forEach(part=>{ if(part.type!=="mcq") shuffleArr(part.questions); });
+    examObj.parts.forEach(part=>{ if(part.type!=="mcq" && part.type!=="essay") shuffleArr(part.questions); });
   }
   if(!examObj.meta.shuffleOptions) return;
   const L = ["A","B","C","D"];
@@ -1186,7 +1191,7 @@ function startExam(tam){
   studentAnswers = tam ? tam.tl : EXAM.parts.map(part=>{
     if(part.type==="mcq") return part.questions.map(()=>null);
     if(part.type==="tf") return part.questions.map(()=>[null,null,null,null]);
-    if(part.type==="short") return part.questions.map(()=>"");
+    if(part.type==="short" || part.type==="essay") return part.questions.map(()=>"");
   });
   timeLeft = Math.round((EXAM.meta.timeMinutes||60) * 60) - (tam ? Math.floor((Date.now()-tam.ts)/1000) : 0);
   if(tam) TAM_THU_TU = tam.thuTu; else { TAM_THU_TU = layThuTu(EXAM); luuTam(); }
@@ -1290,7 +1295,7 @@ function updateProgress(){
       total++;
       if(part.type==="mcq" && studentAnswers[pi][qi]!==null) done++;
       if(part.type==="tf" && studentAnswers[pi][qi].every(a=>a!==null)) done++;
-      if(part.type==="short" && studentAnswers[pi][qi].trim()!=="") done++;
+      if((part.type==="short" || part.type==="essay") && String(studentAnswers[pi][qi]||"").trim()!=="") done++;
     });
   });
   document.getElementById("progress-text").textContent = `${done}/${total} đã trả lời`;
@@ -1345,10 +1350,17 @@ function renderQuizBody(){
           <div class="sa-warn" id="sa-warn-${pi}-${qi}" hidden>⚠️ Quy chế Bộ GD&amp;ĐT: Đáp án dạng thức III không được vượt quá 4 ký tự bao gồm cả dấu (-) và (,)</div>
         </div>`;
       }
+      else if(part.type==="essay"){
+        html += `<div class="essay-answer">
+          <textarea data-p="${pi}" data-q="${qi}" data-tl="1" maxlength="4000" placeholder="Trình bày lời giải (gõ công thức đơn giản, ví dụ: x^2 + 3x - 4 = 0; căn(5); 1/2)...">${escHtml(studentAnswers[pi][qi]||"")}</textarea>
+          <div class="hint">Câu tự luận ${essayPts(q)} điểm – giáo viên chấm sau khi em nộp bài. Có thể làm ra giấy rồi tóm tắt các bước chính vào đây.</div>
+        </div>`;
+      }
       html += `</div>`;
     });
   });
   body.innerHTML = html;
+  body.querySelectorAll("textarea[data-tl]").forEach(t=> t.addEventListener("input", ()=>{ studentAnswers[+t.dataset.p][+t.dataset.q] = t.value; updateProgress(); }));
   renderMath(body);
 
   body.querySelectorAll(".mc-option").forEach(el=>{
@@ -1410,7 +1422,7 @@ document.getElementById("submit-btn").addEventListener("click", ()=>{
       total++;
       if(part.type==="mcq" && studentAnswers[pi][qi]!==null) done++;
       if(part.type==="tf" && studentAnswers[pi][qi].every(a=>a!==null)) done++;
-      if(part.type==="short" && studentAnswers[pi][qi].trim()!=="") done++;
+      if((part.type==="short" || part.type==="essay") && String(studentAnswers[pi][qi]||"").trim()!=="") done++;
     });
   });
   const unanswered = total-done;
@@ -1421,6 +1433,7 @@ document.getElementById("submit-btn").addEventListener("click", ()=>{
 
 /* ============== CHẤM ĐIỂM ============== */
 function diemMoiY(part, q){ return part.pointsPerStatement || (part.maxPoints / ((q && q.statements && q.statements.length) || 4)); }
+function essayPts(q){ return +(q && q.points) || 1; }  // điểm tối đa của một câu tự luận (GV chấm)
 function ratioForCount(n){
   if(n===4) return 1.0; if(n===3) return 0.5; if(n===2) return 0.25; if(n===1) return 0.1; return 0;
 }
@@ -1463,6 +1476,8 @@ function submitExam(auto){
         const pts = part.chamBo ? ratioForCount(cnt) * part.maxPoints : cnt * diemMoiY(part, q);
         score += pts;
         details.push({q, userAns: studentAnswers[pi][qi], correctCount:cnt, pts});
+      } else if(part.type==="essay"){
+        details.push({q, userAns: studentAnswers[pi][qi] || "", ok:false, pts:0, choCham:true});
       } else if(part.type==="short"){
         const userVal = parseNum(studentAnswers[pi][qi]);
         const ok = userVal!==null && Math.abs(userVal - _ans.getAnswer(pi,qi)) <= 0.006 + 1e-9;
@@ -1484,9 +1499,11 @@ function submitExam(auto){
   document.getElementById("score-max").textContent = "/10";
   document.getElementById("score-name").textContent = studentName;
   document.getElementById("score-breakdown").innerHTML = partResults.map((r,i)=>
-    `<span>Phần ${i+1}: ${r.score.toFixed(2)}đ</span>`
+    r.part.type==="essay" ? `<span>Phần ${i+1}: chờ chấm</span>` : `<span>Phần ${i+1}: ${r.score.toFixed(2)}đ</span>`
   ).join("");
-  document.getElementById("score-sub").textContent = auto ? "Hết giờ — bài tự động nộp" : "Đã nộp bài thành công";
+  const diemTL = EXAM.parts.filter(p=>p.type==="essay").reduce((s,p)=>s+p.questions.reduce((t,q)=>t+essayPts(q),0),0);
+  document.getElementById("score-sub").textContent = (auto ? "Hết giờ — bài tự động nộp" : "Đã nộp bài thành công")
+    + (diemTL ? ` · Điểm trên chưa tính phần tự luận (${String(diemTL).replace(".", ",")} điểm) – giáo viên chấm và cộng sau.` : "");
 
   // MỚI: gửi kết quả về Google Sheet của GV (địa chỉ đặt trong cau_hinh.js) và mở bảng xếp hạng
   if(ketQuaApi()){
@@ -1580,7 +1597,7 @@ function hienKetQuaDaLuu(bl, cheDo){
   document.getElementById("dapan-khoa").classList.add("hidden");
   document.getElementById("score-total").textContent = bl ? Number(bl.diem).toFixed(2) : "—";
   document.getElementById("score-name").textContent = bl ? bl.ten + (bl.lop ? " – " + bl.lop : "") : "Đáp án, lời giải";
-  document.getElementById("score-breakdown").innerHTML = bl ? bl.parts.map((r,i)=>`<span>Phần ${i+1}: ${r.score.toFixed(2)}đ</span>`).join("") : "";
+  document.getElementById("score-breakdown").innerHTML = bl ? bl.parts.map((r,i)=> r.part.type==="essay" ? `<span>Phần ${i+1}: chờ chấm</span>` : `<span>Phần ${i+1}: ${r.score.toFixed(2)}đ</span>`).join("") : "";
   document.getElementById("score-sub").textContent = cheDo;
   renderReview(bl ? bl.parts : EXAM.parts.map(part=>({part, score:0, details: part.questions.map(q=>(
     part.type==="mcq" ? {q, userAns:null, ok:false, pts:0} : part.type==="tf" ? {q, userAns:[null,null,null,null], correctCount:0, pts:0} : {q, userAns:"", ok:false, pts:0}))})), _ans);
@@ -1619,6 +1636,8 @@ function guiKetQua(score10, total, maxPoints, partResults, auto){
         a.chon = (d.userAns||[]).map(v=> v===null?"-":(v?"Đ":"S")).join("");
         a.dung = q.statements.map((_st,si)=> _ans.stmtCorrect(pi,qi,si)?"Đ":"S").join("");
         a.soYDung = d.correctCount; a.ok = d.correctCount===4;
+      } else if(r.part.type==="essay"){
+        a.tl = 1; a.chon = String(d.userAns||"").trim().slice(0,4000); a.dung = "(giáo viên chấm)"; a.ok = false; a.max = essayPts(q);
       } else {
         a.chon = rutGon(d.userAns); a.dung = String(_ans.getAnswer(pi,qi)); a.ok = !!d.ok;
       }
@@ -1697,6 +1716,16 @@ function renderReview(partResults, ansGetter){
             </div></div>`;
         });
         html += `</div>`;
+      } else if(r.part.type==="essay"){
+        const expl = ansGetter ? ansGetter.getExpl(pi,qi) : "";
+        html += `<div class="card review-q">
+          <div class="review-head"><span class="q-tag" style="margin-bottom:0;">Câu ${qNo(r.part,qi)}</span>
+          <span class="qscore">${essayPts(q)} đ · giáo viên chấm</span></div>
+          <div class="q-content">${rich(q.content)}</div>${imgHtml(q)}
+          <div class="meta" style="white-space:pre-wrap;">Bài làm của em: ${(""+(d.userAns||"")).trim()===""?"<b>chưa làm</b>":escHtml(d.userAns)}</div>
+          ${expl?`<div class="expl" style="margin-top:8px;white-space:pre-wrap;"><b>Lời giải – hướng dẫn chấm:</b>
+${escHtml(expl)}</div>`:""}
+        </div>`;
       } else if(r.part.type==="short"){
         const correctAns = ansGetter ? ansGetter.getAnswer(pi,qi) : null;
         const expl = ansGetter ? ansGetter.getExpl(pi,qi) : "";
