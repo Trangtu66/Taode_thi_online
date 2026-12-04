@@ -370,7 +370,8 @@
           <input type="number" id="p2-points" value="1.0" step="0.1" min="0">
         </div>
       </div>
-      <p class="size-note" style="text-align:left;margin-bottom:10px;">Thang điểm theo chuẩn THPT: 1 ý đúng = 10%, 2 ý = 25%, 3 ý = 50%, 4 ý = 100% của điểm tối đa mỗi câu.</p>
+      <p class="size-note" style="text-align:left;margin-bottom:10px;">Mặc định chấm theo từng ý: mỗi ý đúng được ¼ điểm tối đa mỗi câu (điểm tối đa 1,0 → mỗi ý 0,25 điểm).</p>
+      <label class="size-note" style="display:flex;gap:6px;align-items:center;text-align:left;margin-bottom:10px;cursor:pointer;"><input type="checkbox" id="p2-cham-bo" style="width:auto;"> Đề ôn thi tốt nghiệp THPT – chấm theo bậc của Bộ GD&amp;ĐT (1 ý đúng = 10%, 2 ý = 25%, 3 ý = 50%, 4 ý = 100% điểm tối đa mỗi câu)</label>
       <div id="p2-list"></div>
       <button class="btn-add" id="p2-add-btn">+ Thêm câu Đúng/Sai</button>
     </div>
@@ -699,6 +700,7 @@ function collectExamFromForm(){
       type:"tf",
       title: document.getElementById("p2-title").value.trim(),
       maxPoints: parseFloat(document.getElementById("p2-points").value) || 1.0,
+      chamBo: document.getElementById("p2-cham-bo").checked,
       questions
     });
   }
@@ -753,6 +755,7 @@ function populateFormFromExam(examObj){
     } else if(part.type==="tf"){
       document.getElementById("p2-title").value = part.title || "";
       document.getElementById("p2-points").value = part.maxPoints ?? 1.0;
+      document.getElementById("p2-cham-bo").checked = !!part.chamBo;
       (part.questions||[]).forEach(q=> addP2Question(q));
     } else if(part.type==="short"){
       document.getElementById("p3-title").value = part.title || "";
@@ -1059,7 +1062,7 @@ function initStudentFlow(examObj){
   EXAM.parts.forEach(part=>{
     let desc = "";
     if(part.type==="mcq") desc = `${part.questions.length} câu trắc nghiệm (${part.pointsPerQuestion}đ/câu)`;
-    else if(part.type==="tf") desc = part.pointsPerStatement ? `${part.questions.length} câu Đúng/Sai (mỗi ý đúng ${part.pointsPerStatement}đ)` : `${part.questions.length} câu Đúng/Sai (tối đa ${part.maxPoints}đ/câu)`;
+    else if(part.type==="tf") desc = part.chamBo ? `${part.questions.length} câu Đúng/Sai (tối đa ${part.maxPoints}đ/câu, chấm theo bậc của Bộ)` : `${part.questions.length} câu Đúng/Sai (mỗi ý đúng ${+(diemMoiY(part, part.questions[0]||{statements:[1,2,3,4]})).toFixed(3)}đ)`;
     else if(part.type==="short") desc = `${part.questions.length} câu trả lời ngắn (${part.pointsPerQuestion}đ/câu)`;
     briefHtml += `<tr><td>${escHtml(part.title||"")}</td><td>${desc}</td></tr>`;
   });
@@ -1079,7 +1082,7 @@ function computeMaxPoints(examObj){
   let total = 0;
   examObj.parts.forEach(part=>{
     if(part.type==="mcq") total += part.questions.length * part.pointsPerQuestion;
-    else if(part.type==="tf") total += part.pointsPerStatement ? part.questions.reduce((s,q)=>s+q.statements.length*part.pointsPerStatement,0) : part.questions.length * part.maxPoints;
+    else if(part.type==="tf") total += part.chamBo ? part.questions.length * part.maxPoints : part.questions.reduce((s,q)=>s+(q.statements||[]).length*diemMoiY(part, q),0);
     else if(part.type==="short") total += part.questions.length * part.pointsPerQuestion;
   });
   return total;
@@ -1417,6 +1420,7 @@ document.getElementById("submit-btn").addEventListener("click", ()=>{
 });
 
 /* ============== CHẤM ĐIỂM ============== */
+function diemMoiY(part, q){ return part.pointsPerStatement || (part.maxPoints / ((q && q.statements && q.statements.length) || 4)); }
 function ratioForCount(n){
   if(n===4) return 1.0; if(n===3) return 0.5; if(n===2) return 0.25; if(n===1) return 0.1; return 0;
 }
@@ -1454,8 +1458,9 @@ function submitExam(auto){
       } else if(part.type==="tf"){
         let cnt=0;
         q.statements.forEach((_st,si)=>{ if(_ans.stmtOk(pi,qi,si,studentAnswers[pi][qi][si])) cnt++; });
-        /* pointsPerStatement: chấm theo từng ý (mỗi ý đúng được số điểm cố định – cơ cấu của tổ); không có thì chấm theo bậc của Bộ */
-        const pts = part.pointsPerStatement ? cnt * part.pointsPerStatement : ratioForCount(cnt) * part.maxPoints;
+        /* Mặc định (cơ cấu của tổ): chấm theo từng ý, mỗi ý đúng = điểm tối đa câu ÷ số ý (1,0 đ/câu → 0,25 đ/ý).
+           chamBo: chỉ đề ôn thi tốt nghiệp THPT – chấm theo bậc của Bộ (1 ý 10%, 2 ý 25%, 3 ý 50%, 4 ý 100%). */
+        const pts = part.chamBo ? ratioForCount(cnt) * part.maxPoints : cnt * diemMoiY(part, q);
         score += pts;
         details.push({q, userAns: studentAnswers[pi][qi], correctCount:cnt, pts});
       } else if(part.type==="short"){
