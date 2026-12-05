@@ -231,6 +231,7 @@ th{background:#f8fafc;position:sticky;top:0}
             <option value="120">2 phút</option>
           </select>
           <label><input type="checkbox" id="shuf" checked> Đảo thứ tự câu</label>
+          <label title="Câu 4 lựa chọn: điện thoại khoá nút trả lời vài giây đầu (Biết 3 s, Hiểu 4 s, Vận dụng 5 s) để HS phải đọc đề, không bấm đại lấy điểm tốc độ. Điểm tốc độ tính từ lúc mở khoá."><input type="checkbox" id="lockRead" checked> Khoá trả lời vài giây đầu (đọc đề)</label>
           <label title="Mỗi trận đảo vị trí A–D của từng câu, HS không thể nhớ đáp án theo chữ cái khi đã luyện đề ở Tự chơi."><input type="checkbox" id="shufOpt" checked> Đảo phương án A–D</label>
           <label id="m3Lbl" class="hidden" title="Mức 1 câu Biết → Mức 2 câu Hiểu → Mức 3 câu Vận dụng. Hết mỗi mức máy tổng kết điểm mức của từng HS (đạt từ 5 điểm) rồi GV bấm sang mức sau. Đảo thứ tự câu chỉ đảo trong từng mức."><input type="checkbox" id="m3" checked> 🏁 Chơi 3 mức (Biết → Hiểu → Vận dụng)</label>
           <label><input type="checkbox" id="autoClose"> Tự mở đáp án khi cả lớp đã trả lời</label>
@@ -641,7 +642,9 @@ const GV = {
       if (this.answers[d.id]) { this.soon(); return; }
       const a = Array.isArray(d.a) ? d.a.slice(0, 4).map(x => x === true ? true : x === false ? false : null)
         : typeof d.a === 'number' ? Math.floor(d.a) : String(d.a ?? '').slice(0, 20);
-      this.answers[d.id] = { a, ms: Date.now() - this.qStart - this.pausedMs() };
+      const el = this.elapsed();
+      if (this.lock && el < this.lock - 400) { this.soon(); return; }   // gửi trước khi hết khoá đọc đề: bỏ qua
+      this.answers[d.id] = { a, ms: Math.max(0, el - (this.lock || 0)) };
       this.renderLive(); this.soon(); this.save();
       if ($('autoClose').checked && Object.keys(this.answers).length >= Object.keys(this.players).length) {
         clearTimeout(this.autoCloseTimer); this.autoCloseTimer = setTimeout(() => this.phase === 'q' && this.closeQ(), 1200);
@@ -666,6 +669,7 @@ const GV = {
       st.q = this.pubQ(this.qs[this.idx]);
       st.left = this.dur ? Math.max(0, this.paused ? this.left : this.deadline - Date.now()) : -1;
       st.paused = this.paused;
+      st.lk = this.lock ? Math.max(0, this.lock - this.elapsed()) : 0;
       st.got = Object.keys(this.answers);
     }
     if (this.phase === 'reveal' || this.phase === 'end') {
@@ -757,6 +761,7 @@ const GV = {
     this.idx++; this.phase = 'q'; this.answers = {}; this.paused = false; this.pauseAt = 0; this.pauseTotal = 0;
     const q = this.qs[this.idx];
     this.dur = this.durOf(q); this.qStart = Date.now(); this.deadline = this.qStart + this.dur; this.lastTick = -1;
+    this.lock = this.lockOf(q);
     this.prevRank = Object.fromEntries(this.ranking().map((p, r) => [p.id, r + 1]));
     show(['v-setup', 'v-play', 'v-end'], 'v-play');
     this.renderQ(false);
@@ -764,6 +769,12 @@ const GV = {
     clearInterval(this.timerId); this.timerId = setInterval(() => this.tick(), 200);
     this.tick(); this.broadcast(); this.save();
   },
+  lockOf(q) {   // khoá đọc đề (GV yêu cầu 05/12/2026): chỉ câu 4 lựa chọn; không quá 1/3 thời gian câu
+    if (!$('lockRead').checked || q.type !== 'mcq') return 0;
+    const ms = ({ 0: 3000, 1: 4000, 2: 5000 })[mucNd(q)] ?? 4000;
+    return this.dur ? Math.min(ms, Math.floor(this.dur / 3)) : ms;
+  },
+  elapsed() { return Date.now() - this.qStart - this.pausedMs(); },
   pausedMs() { return this.pauseTotal + (this.paused ? Date.now() - this.pauseAt : 0); },
   togglePause() {
     if (this.phase !== 'q') return;
@@ -852,7 +863,7 @@ const GV = {
     if (this.phase !== 'q') return;
     clearTimeout(this.autoCloseTimer);
     if (this.paused) { this.pauseTotal += Date.now() - this.pauseAt; this.paused = false; }
-    const q = this.qs[this.idx], base = this.dur || 60000;
+    const q = this.qs[this.idx], base = Math.max(1000, (this.dur || 60000) - (this.lock || 0));
     const st = { n: 0, full: 0, sum: 0, dist: [0, 0, 0, 0], stOk: [0, 0, 0, 0], top: [] }, freq = {};
     Object.values(this.players).forEach(p => {
       const ans = this.answers[p.id];
@@ -1070,6 +1081,7 @@ const HS = {
       const key = st.i + '|q';
       if (st.left >= 0) this.deadline = Date.now() + st.left; else this.deadline = 0;
       this.paused = st.paused;
+      this.lockUntil = st.lk > 0 ? Date.now() + st.lk : (st.i + '|q' === this.key ? this.lockUntil : 0);
       const got = (st.got || []).includes(this.me.id);
       if (key !== this.key) { this.key = key; this.myAns = null; clearInterval(this.sendTimer); this.renderQ(st); if (window.PhoneSound) PhoneSound.bell(); }
       if (got) { clearInterval(this.sendTimer); $('sAck').textContent = '✔ Thầy cô đã nhận. Chờ thầy cô mở đáp án…'; if (this.view === 's-q') this.go('s-sent'); }
@@ -1142,6 +1154,9 @@ const HS = {
     this.go('s-q');
     clearInterval(this.timerId);
     const tick = () => {
+      const khoa = this.lockUntil && Date.now() < this.lockUntil;
+      $('sBody').querySelectorAll('.pbtn').forEach(b => { b.disabled = !!khoa; b.style.opacity = khoa ? '.45' : ''; });
+      if (khoa) { $('sTime').textContent = '📖 Đọc đề… ' + Math.ceil((this.lockUntil - Date.now()) / 1000) + 's'; return; }
       if (this.paused) { $('sTime').textContent = '⏸ Tạm dừng'; return; }
       $('sTime').textContent = this.deadline ? '⏱ ' + Math.max(0, Math.ceil((this.deadline - Date.now()) / 1000)) + 's' : 'Trả lời càng nhanh điểm càng cao';
     };
@@ -1149,6 +1164,7 @@ const HS = {
   },
   answer(a, label) {
     if (this.myAns != null) return;
+    if (this.lockUntil && Date.now() < this.lockUntil) return;   // còn khoá đọc đề
     this.myAns = a;
     if (window.PhoneSound) { PhoneSound.tap(); PhoneSound.send(); }
     $('sSentWhat').textContent = 'Em chọn: ' + label;
