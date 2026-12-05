@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Trò chơi cả lớp – Học sinh</title>
+<!-- Trang ĐIỆN THOẠI HỌC SINH cho "Trò chơi cả lớp theo đội" (tro_choi_lop.html) – GV yêu cầu 05/12/2026: các trò Nông trại, Gỡ bom… có QR đăng nhập.
+     HS quét QR (doi_hs.html?pin=…), nhập tên, lớp, chọn đội rồi trả lời trên điện thoại. Kết nối MQTT giống Nhịp độ.
+     Câu hỏi nhận từ máy GV không có đáp án; đáp án và kết quả của em chỉ đến sau khi GV chốt câu. -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="https://unpkg.com/mqtt@5.3.4/dist/mqtt.min.js"></script>
+<script src="giong_noi.js?v=20261125b"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{--blue:#1E40AF;--ink:#0F172A;--muted:#64748B;--line:#E2E8F0;--ok:#16A34A;--bad:#DC2626}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:'Be Vietnam Pro',system-ui,sans-serif;background:linear-gradient(160deg,#1E3A8A,#0F766E);color:var(--ink);min-height:100vh}
+  .wrap{max-width:520px;margin:0 auto;padding:14px}
+  .top{display:flex;align-items:center;gap:8px;color:#fff;font-weight:800;margin-bottom:10px;flex-wrap:wrap}
+  .top .pill{background:rgba(255,255,255,.18);border-radius:999px;padding:5px 11px;font-size:14px}
+  .top .r{margin-left:auto}
+  .card{background:#fff;border-radius:18px;padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+  .an{display:none!important}
+  h2{margin:0 0 8px;font-size:22px}
+  label.t{display:block;font-weight:700;margin:10px 0 4px}
+  input[type=text]{width:100%;font:inherit;font-size:18px;padding:11px 12px;border:2px solid var(--line);border-radius:12px}
+  .btn{display:block;width:100%;border:0;border-radius:14px;padding:14px;font:inherit;font-weight:900;font-size:18px;background:var(--blue);color:#fff;cursor:pointer;margin-top:14px}
+  .btn:disabled{opacity:.45}
+  .doi{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+  .doi button{border:3px solid transparent;border-radius:14px;padding:14px 8px;font:inherit;font-weight:900;font-size:17px;color:#fff;cursor:pointer}
+  .doi button.on{border-color:#0F172A;box-shadow:0 0 0 3px #fff inset}
+  .nd{font-size:18px;line-height:1.5}
+  .nd img{max-width:100%;border-radius:10px;margin-top:8px}
+  .doan{background:#F8FAFC;border-radius:10px;padding:8px 10px;font-size:15px;margin-bottom:8px}
+  .opts{display:grid;gap:10px;margin-top:12px}
+  .opt{display:flex;gap:10px;align-items:center;border:0;border-radius:14px;padding:14px;font:inherit;font-size:17px;font-weight:700;color:#fff;text-align:left;cursor:pointer;min-height:58px}
+  .opt .L{flex:none;width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,.25);display:grid;place-items:center;font-weight:900;font-size:20px}
+  .oA{background:#DC2626}.oB{background:#2563EB}.oC{background:#D97706}.oD{background:#16A34A}
+  .tf{display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--line);padding:9px 0;font-size:16px}
+  .tf .t{flex:1}
+  .tf button{width:48px;height:42px;border-radius:10px;border:2px solid var(--line);background:#fff;font:inherit;font-weight:900;font-size:17px;cursor:pointer}
+  .tf button.onD{background:var(--ok);color:#fff;border-color:var(--ok)} .tf button.onS{background:var(--bad);color:#fff;border-color:var(--bad)}
+  .gio{font-weight:900;color:#fff}
+  .to{font-size:58px;text-align:center;line-height:1.1}
+  .giua{text-align:center}
+  .kq{border-radius:16px;padding:16px;text-align:center;color:#fff;font-weight:900}
+  .kq.ok{background:var(--ok)} .kq.bad{background:var(--bad)} .kq.none{background:#64748B}
+  .kq .l{font-size:28px} .kq .s{font-size:16px;font-weight:700;margin-top:6px}
+  .xh{width:100%;border-collapse:collapse;margin-top:10px;font-weight:800}
+  .xh td{padding:8px;border-bottom:1px solid var(--line)}
+  .nho{font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span>🧩 Trò chơi cả lớp</span><span class="pill" id="t-doi"></span><span class="r gio" id="t-gio"></span></div>
+
+  <!-- Nhập mã phòng (khi mở trang không có ?pin) -->
+  <section id="s-pin" class="card an">
+    <h2>Nhập mã phòng</h2><p class="nho">Mã phòng 6 chữ số hiện trên màn chiếu của thầy cô.</p>
+    <input type="text" id="i-pin" inputmode="numeric" maxlength="6" placeholder="Mã phòng" autocomplete="off">
+    <button class="btn" id="b-pin" type="button">Vào phòng</button>
+  </section>
+
+  <!-- Đăng nhập: tên, lớp, đội -->
+  <section id="s-ten" class="card an">
+    <h2>👋 Vào sàn chơi</h2>
+    <label class="t" for="i-ten">Họ và tên</label><input type="text" id="i-ten" maxlength="40" placeholder="Ví dụ: Nguyễn Văn An" autocomplete="name">
+    <label class="t" for="i-lop">Lớp</label><input type="text" id="i-lop" maxlength="10" placeholder="Ví dụ: 11A2">
+    <div id="k-doi"><label class="t">Chọn đội của em</label><div class="doi" id="ds-doi"><span class="nho">Đang lấy danh sách đội từ máy thầy cô…</span></div></div>
+    <button class="btn" id="b-vao" type="button" disabled>Vào sàn</button>
+    <p class="nho" id="tt-ket">⏳ Đang kết nối…</p>
+  </section>
+
+  <section id="s-cho" class="card giua an">
+    <div class="to">⏳</div><h2 id="cho-t">Đang vào sàn…</h2><p id="cho-m">Nhìn lên màn chiếu, chờ thầy cô bắt đầu.</p>
+    <button class="btn" id="b-doi-doi" type="button" style="background:#64748B">Đổi tên / đổi đội</button>
+  </section>
+
+  <section id="s-cau" class="card an">
+    <div class="nho" id="cau-so"></div>
+    <div id="cau-doan"></div><div class="nd" id="cau-nd"></div>
+    <div id="cau-tl"></div>
+  </section>
+
+  <section id="s-gui" class="card giua an">
+    <div class="to">📨</div><h2 id="gui-t"></h2><p id="gui-m">Đang chuyển tới máy thầy cô…</p><p class="nho">Chờ thầy cô chốt câu để biết kết quả.</p>
+  </section>
+
+  <section id="s-kq" class="card an">
+    <div class="kq" id="kq-hop"><div class="l" id="kq-l"></div><div class="s" id="kq-s"></div></div>
+    <p class="giua" style="font-weight:800;margin:12px 0 0" id="kq-doi"></p>
+    <p class="giua nho">Nhìn lên màn chiếu xem sân chơi nhé!</p>
+  </section>
+
+  <section id="s-het" class="card an">
+    <div class="to giua">🏁</div><h2 class="giua">Kết thúc trận!</h2>
+    <table class="xh" id="het-xh"></table>
+  </section>
+</div>
+<script>
+(function(){
+'use strict';
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rich = t => esc(t).replace(/⟪([^⟫]+)⟫/g, '<u>$1</u>').replace(/\n/g, '<br>');
+const lay = k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
+const ghi = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+function toan(el){ if (window.renderMathInElement) try { renderMathInElement(el, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false},{left:'\\(',right:'\\)',display:false}], throwOnError:false}); } catch (e) {} }
+const noi = ma => { if (window.GiongNoi) GiongNoi.noi(ma); };
+const MAN = ['s-pin', 's-ten', 's-cho', 's-cau', 's-gui', 's-kq', 's-het'];
+const di = id => MAN.forEach(m => $(m).classList.toggle('an', m !== id));
+const TOPIC = 'thptvt/doilop/v1/', BROKERS = ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt'];
+
+let PIN = (new URLSearchParams(location.search).get('pin') || '').replace(/\D/g, '').slice(0, 6);
+let ME = null, ST = null, KEY = '', TL = null, TF = [], doiChon = null, henGui = null, henGio = null, conDen = 0;
+const cl = [], seen = new Set();
+
+function ket(){
+  if (!window.mqtt){ $('tt-ket').textContent = '⚠ Không tải được thư viện kết nối – kiểm tra mạng rồi tải lại trang.'; return; }
+  BROKERS.forEach(url => { try {
+    const c = mqtt.connect(url, { clientId: 'hs_' + Math.random().toString(16).slice(2, 10), clean: true, connectTimeout: 6000, reconnectPeriod: 3000 });
+    c.on('connect', () => { c.subscribe(TOPIC + PIN); $('tt-ket').textContent = '✅ Đã kết nối với máy thầy cô.'; if (ME) vao(); gui({ t: 'REQ' }); });
+    c.on('message', (t, m) => { let d; try { d = JSON.parse(m.toString()); } catch (e) { return; } if (!d || !d._m || seen.has(d._m)) return; seen.add(d._m); if (d.t === 'ST') nhan(d); });
+    cl.push(c);
+  } catch (e) {} });
+  setInterval(() => { if (ME && !ST) { vao(); gui({ t: 'REQ' }); } }, 4000);
+}
+function gui(o){ o._m = Date.now().toString(36) + Math.random().toString(36).slice(2, 8); seen.add(o._m); const s = JSON.stringify(o); cl.forEach(c => { if (c.connected) try { c.publish(TOPIC + PIN, s); } catch (e) {} }); }
+function vao(){ if (ME) gui({ t: 'JOIN', id: ME.id, n: ME.n, lop: ME.lop, doi: ME.doi }); }
+
+// ---------- Đăng nhập ----------
+function veDoi(doi){
+  if (!doi || !doi.length) return;
+  $('k-doi').classList.toggle('an', doi.length === 1);
+  if (doi.length === 1) doiChon = 0;
+  const cu = $('ds-doi').dataset.k, k = JSON.stringify(doi);
+  if (cu !== k){ $('ds-doi').dataset.k = k;
+    $('ds-doi').innerHTML = doi.map(([ten, mau], j) => `<button type="button" data-j="${j}" style="background:${esc(mau)}" class="${doiChon === j ? 'on' : ''}">${esc(ten)}</button>`).join(''); }
+  kiemTen();
+}
+$('ds-doi').onclick = e => { const b = e.target.closest('button[data-j]'); if (!b) return; doiChon = +b.dataset.j; $('ds-doi').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); kiemTen(); };
+function kiemTen(){ $('b-vao').disabled = !($('i-ten').value.trim() && doiChon !== null && ST); }
+$('i-ten').oninput = kiemTen;
+$('b-vao').onclick = () => {
+  const n = $('i-ten').value.trim().slice(0, 40), lop = $('i-lop').value.trim().slice(0, 10); if (!n || doiChon === null) return;
+  ME = { id: (ME && ME.id) || ('h' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7)), n, lop, doi: doiChon };
+  ghi('tcl_hs_' + PIN, ME); ghi('tcl_hs_ten', { n, lop });
+  vao(); KEY = ''; $('cho-t').textContent = '⏳ Đang vào sàn…'; di('s-cho'); if (ST) nhan(ST);
+};
+$('b-doi-doi').onclick = () => { $('i-ten').value = ME ? ME.n : ''; $('i-lop').value = ME ? ME.lop : ''; doiChon = ME ? ME.doi : null; if (ST) veDoi(ST.doi); di('s-ten'); };
+
+// ---------- Nhận trạng thái từ máy GV ----------
+function nhan(st){
+  ST = st;
+  if (!ME || !$('s-ten').classList.contains('an')) { veDoi(st.doi); if (!ME) return; if (!$('s-ten').classList.contains('an')) return; }
+  const doi = (st.doi || [])[ME.doi]; $('t-doi').textContent = doi ? '● ' + doi[0] : ''; $('t-doi').style.color = doi ? '#fff' : '';
+  const trong = (st.pl || []).includes(ME.id);
+  if (!trong) vao();
+  if (st.ph === 'lobby'){
+    $('cho-t').textContent = trong ? '✅ Đã vào sàn!' : '⏳ Đang vào sàn…';
+    $('cho-m').textContent = trong ? `Em ở ${doi ? doi[0] : 'đội'}. Nhìn lên màn chiếu, chờ thầy cô bắt đầu…` : 'Đang gửi tên tới máy thầy cô…';
+    $('b-doi-doi').classList.remove('an'); KEY = 'lobby'; di('s-cho'); return;
+  }
+  if (st.ph === 'q'){
+    const k = st.i + '|q';
+    conDen = Date.now() + (st.con || 0) * 1000; dongHo();
+    if (k !== KEY){ KEY = k; TL = null; clearInterval(henGui); veCau(st); }
+    if ((st.got || []).includes(ME.id)){ clearInterval(henGui); $('gui-m').textContent = '✔ Thầy cô đã nhận câu trả lời.'; if (!$('s-cau').classList.contains('an')) di('s-gui'); }
+    else if (TL !== null){ guiTL(); di('s-gui'); }
+    return;
+  }
+  clearInterval(henGui); clearInterval(henGio); $('t-gio').textContent = '';
+  if (st.ph === 'chot'){
+    const k = st.i + '|c'; if (k === KEY) return; KEY = k;
+    const f = st.res ? st.res[ME.id] : undefined, doiOk = st.cham && st.cham[ME.doi];
+    const hop = $('kq-hop'); hop.className = 'kq ' + (f === 1 ? 'ok' : f === 0 ? 'bad' : 'none');
+    $('kq-l').textContent = f === 1 ? '🎉 Chính xác!' : f === 0 ? '😢 Chưa đúng' : '⌛ Em chưa trả lời';
+    $('kq-s').innerHTML = 'Đáp án: <b>' + esc(st.ca) + '</b>';
+    $('kq-doi').textContent = doi ? (doiOk ? `✅ ${doi[0]} được tính ĐÚNG câu này` : `❌ ${doi[0]} chưa được tính đúng câu này`) : '';
+    if (navigator.vibrate) try { navigator.vibrate(f === 1 ? 80 : [60, 60, 60]); } catch (e) {}
+    noi(f === 1 ? 'dung1' : f === 0 ? 'sai_het' : 'nd_cham');   // giọng nói kết quả của em
+    di('s-kq'); return;
+  }
+  if (st.ph === 'end'){
+    if (KEY === 'end') return; KEY = 'end';
+    $('het-xh').innerHTML = (st.xh || []).map(([ten, diem, mau], i) => `<tr${doi && ten === doi[0] ? ' style="background:#FEF3C7"' : ''}><td>${['🥇', '🥈', '🥉'][i] || i + 1}</td><td><span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:${esc(mau)};margin-right:6px"></span>${esc(ten)}</td><td style="text-align:right">${diem} ${esc(st.dv || '')}</td></tr>`).join('');
+    noi('xong'); di('s-het');
+  }
+}
+function dongHo(){ clearInterval(henGio); const t = () => { const c = Math.max(0, Math.ceil((conDen - Date.now()) / 1000)); $('t-gio').textContent = '⏱ ' + c + 's'; }; t(); henGio = setInterval(t, 500); }
+function veCau(st){
+  const q = st.q;
+  $('cau-so').textContent = (st.game || '') + ' · Câu ' + (st.i + 1) + '/' + st.n;
+  $('cau-doan').innerHTML = q.doan ? `<div class="doan">${rich(q.doan)}</div>` : '';
+  $('cau-nd').innerHTML = rich(q.nd) + (q.anh ? `<img src="${esc(q.anh)}" alt="Hình minh hoạ" onerror="this.remove()">` : '');
+  let h = '';
+  if (q.type === 'mcq') h = '<div class="opts">' + q.opts.map(([l, t]) => `<button type="button" class="opt o${esc(l)}" data-a="${esc(l)}"><span class="L">${esc(l)}</span><span>${rich(t)}</span></button>`).join('') + '</div>';
+  else if (q.type === 'tf'){ TF = q.sts.map(() => null);
+    h = q.sts.map((s, i) => `<div class="tf"><span class="t"><b>${'abcd'[i]})</b> ${rich(s)}</span><button type="button" data-s="${i}" data-v="1">Đ</button><button type="button" data-s="${i}" data-v="0">S</button></div>`).join('') + '<button class="btn" id="b-tf" type="button" disabled>Gửi đáp án</button>'; }
+  else h = '<input type="text" id="i-so" inputmode="decimal" placeholder="Nhập đáp số" style="margin-top:12px;text-align:center"><button class="btn" id="b-so" type="button">Gửi đáp án</button>';
+  $('cau-tl').innerHTML = h; toan($('s-cau')); di('s-cau');
+  $('cau-tl').onclick = e => {
+    if (q.type === 'mcq'){ const b = e.target.closest('.opt'); if (b) traLoi(b.dataset.a, b.dataset.a); return; }
+    if (q.type === 'tf'){ const b = e.target.closest('button[data-s]');
+      if (b){ const i = +b.dataset.s; TF[i] = b.dataset.v === '1'; b.parentNode.querySelectorAll('button').forEach(x => x.className = ''); b.className = TF[i] ? 'onD' : 'onS'; $('b-tf').disabled = TF.some(x => x === null); }
+      if (e.target.id === 'b-tf') traLoi(TF.slice(), TF.map((x, i) => 'abcd'[i] + ') ' + (x ? 'Đ' : 'S')).join('  ')); return; }
+    if (e.target.id === 'b-so'){ const v = $('i-so').value.trim(); if (v) traLoi(v.slice(0, 20), v.slice(0, 20)); }
+  };
+}
+function guiTL(){ if (ST && TL !== null) gui({ t: 'ANS', id: ME.id, i: ST.i, a: TL }); }
+function traLoi(a, nhan){
+  if (TL !== null) return; TL = a;
+  $('gui-t').textContent = 'Em chọn: ' + nhan; $('gui-m').textContent = 'Đang chuyển tới máy thầy cô…'; di('s-gui');
+  guiTL(); clearInterval(henGui); henGui = setInterval(guiTL, 2000);
+}
+
+// ---------- Khởi động ----------
+function batDau(){
+  const cu = lay('tcl_hs_' + PIN), ten = lay('tcl_hs_ten');
+  if (cu && cu.id){ ME = cu; di('s-cho'); }
+  else { if (ten){ $('i-ten').value = ten.n || ''; $('i-lop').value = ten.lop || ''; } di('s-ten'); }
+  ket();
+}
+$('b-pin').onclick = () => { const p = $('i-pin').value.replace(/\D/g, ''); if (p.length !== 6) return; PIN = p; history.replaceState(null, '', '?pin=' + p); batDau(); };
+if (PIN.length === 6) batDau(); else di('s-pin');
+})();
+</script>
+</body>
+</html>

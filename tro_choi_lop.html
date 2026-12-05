@@ -12,6 +12,8 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://unpkg.com/mqtt@5.3.4/dist/mqtt.min.js"></script>
 <script src="chon_de.js?v=20261126b"></script>
 <script src="game3d_chung.js?v=20261126a"></script>
 <script src="game_moi.js?v=20261126a"></script>
@@ -141,6 +143,21 @@
   @keyframes roi{to{transform:translateY(110vh) rotate(720deg)}}
   .an{display:none!important}
   @media (prefers-reduced-motion: reduce){ .phao i{animation:none} .tien-do i{transition:none} }
+  /* HS vào bằng điện thoại (QR) – 05/12/2026 */
+  .dt-khung{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap;margin-top:10px}
+  .dt-khung.an{display:none}
+  .dt-qr{background:#fff;padding:8px;border:1px solid var(--line);border-radius:12px;line-height:0}
+  .dt-pin{font-size:18px;font-weight:800} .dt-pin b{font-size:28px;letter-spacing:4px;color:var(--blue)}
+  .dt-url{font-size:13px;color:var(--muted);word-break:break-all;margin:4px 0}
+  .dt-tt{font-size:14px;font-weight:700;color:var(--muted)} .dt-tt.ok{color:var(--ok)}
+  .dt-ds{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+  .dt-ds .nhom{border:1px solid var(--line);border-radius:12px;padding:6px 10px;font-size:14px;max-width:100%}
+  .dt-ds .nhom b{display:block} .dt-ds .nhom span{color:var(--muted)}
+  .dt-dem{display:block;font-size:13px;font-weight:700;color:var(--muted);margin-left:auto}
+  #dt-phu{position:fixed;inset:0;z-index:9995;background:rgba(2,6,23,.82);display:flex;align-items:center;justify-content:center;padding:14px}
+  #dt-phu.an{display:none}
+  #dt-phu .hop{background:#fff;border-radius:22px;padding:22px;text-align:center;max-width:94vw}
+  #dt-phu .hop .dt-qr{display:inline-block}
 </style>
 <link rel="stylesheet" href="menu_tro_choi.css?v=20261204c">
 </head>
@@ -157,7 +174,7 @@
   <section id="man-chuan-bi" class="stack">
     <div>
       <h1>🧩 Trò chơi cả lớp theo đội</h1>
-      <p class="sub">Thầy cô chiếu trang này lên màn hình. Chọn trò chơi, chọn đề, chia đội rồi bấm Bắt đầu. Mỗi câu các đội trả lời (giơ bảng con, thẻ A B C D…), thầy cô bấm đội nào đúng rồi <b>Chốt</b> – sân chơi tự diễn hoạt cảnh.</p>
+      <p class="sub">Thầy cô chiếu trang này lên màn hình. Chọn trò chơi, chọn đề, chia đội rồi bấm Bắt đầu. Mỗi câu các đội trả lời bằng <b>điện thoại</b> (quét mã QR ở bước 4) hoặc giơ bảng con, thẻ A B C D; thầy cô bấm <b>Chốt</b> – sân chơi tự diễn hoạt cảnh.</p>
     </div>
     <div class="card">
       <div class="buoc"><span class="so" id="so-1">1</span>Chọn trò chơi</div>
@@ -181,6 +198,11 @@
       <div class="so-doi" role="radiogroup" aria-label="Số đội" id="so-doi"></div>
       <div class="ten-doi" id="ten-doi"></div>
     </div>
+    <div class="card">
+      <div class="buoc"><span class="so xong">4</span>Học sinh vào bằng điện thoại <label style="margin-left:auto;font-size:14px;font-weight:700;cursor:pointer"><input type="checkbox" id="dt-bat"> Bật</label></div>
+      <p class="sub" style="margin:4px 0 0;font-size:14px">HS quét mã QR, nhập tên, chọn đội và trả lời trên điện thoại. Khi chốt, đội nào thầy cô chưa chấm tay thì máy tự chấm: <b>đội đúng khi ít nhất một nửa thành viên đã vào sàn trả lời đúng</b>. Tắt mục này nếu các đội giơ bảng con.</p>
+      <div class="dt-khung an" id="dt-khung"><div class="dt-qr" id="dt-qr"></div><div style="flex:1;min-width:220px"><div class="dt-pin">Mã phòng: <b id="dt-pin"></b></div><div class="dt-url" id="dt-url"></div><div class="dt-tt" id="dt-tt">Đang kết nối…</div><div class="dt-ds" id="dt-ds"></div></div></div>
+    </div>
     <button id="bat-dau" class="btn gold lon" type="button" disabled>▶ Bắt đầu</button>
     <div id="bd-goi-y" class="goi-y"></div>
   </section>
@@ -189,7 +211,7 @@
   <section id="man-choi" class="an">
     <div class="thanh">
       <span class="chip blue" id="c-game"></span><span class="chip" id="c-cau"></span><span class="chip dh" id="c-dh">⏱ 0:00</span>
-      <span class="phai"><button class="nut-nho an" id="nut-3d" type="button" title="Đổi sân 3D / hình 2D (máy yếu dùng 2D)">2D</button><button class="nut-nho" id="nut-fs" type="button" title="Toàn màn hình (Esc để thoát)" aria-label="Toàn màn hình">⛶</button><button class="nut-nho" id="nut-giong" type="button" title="Bật/tắt giọng nói tiếng Việt" aria-label="Bật/tắt giọng nói">🗣️</button><button class="nut-nho" id="nut-am" type="button" aria-label="Bật/tắt âm thanh">🔊</button><button class="nut-nho" id="nut-thoat" type="button">✕ Dừng</button></span>
+      <span class="chip an" id="c-dt">📱 0 HS</span><span class="phai"><button class="nut-nho an" id="nut-qr" type="button" title="Hiện mã QR cho HS vào muộn">📱 QR</button><button class="nut-nho an" id="nut-3d" type="button" title="Đổi sân 3D / hình 2D (máy yếu dùng 2D)">2D</button><button class="nut-nho" id="nut-fs" type="button" title="Toàn màn hình (Esc để thoát)" aria-label="Toàn màn hình">⛶</button><button class="nut-nho" id="nut-giong" type="button" title="Bật/tắt giọng nói tiếng Việt" aria-label="Bật/tắt giọng nói">🗣️</button><button class="nut-nho" id="nut-am" type="button" aria-label="Bật/tắt âm thanh">🔊</button><button class="nut-nho" id="nut-thoat" type="button">✕ Dừng</button></span>
     </div>
     <div class="san-wrap"><div class="san" id="san"></div><div class="san3d an" id="s3-bom"></div><div class="san3d an" id="s3-rpg"></div><div class="san3d an" id="s3-thoat"></div><div class="san3d an" id="s3-farm"></div><div class="san3d an" id="s3-may"></div><div class="san3d an" id="s3-khoe"></div><div class="san3d an" id="s3-mua"></div></div>
     <div class="tien-do" aria-hidden="true"><i id="tien-do"></i></div>
@@ -203,6 +225,7 @@
   <!-- ================= KẾT QUẢ ================= -->
   <section id="man-ket-qua" class="an"><div class="card kq" id="kq"></div></section>
 </main>
+<div id="dt-phu" class="an" role="dialog" aria-modal="true" aria-label="Mã QR vào sàn"><div class="hop"><h3 style="margin:0 0 8px;font-size:24px">📱 Quét mã để vào sàn</h3><div class="dt-qr" id="dt-qr2"></div><div class="dt-pin" style="margin-top:8px">Mã phòng: <b id="dt-pin2"></b></div><button type="button" class="btn" id="dt-dong" style="margin-top:12px">Đóng</button></div></div>
 
 <script>
 (function(){
@@ -271,7 +294,8 @@ function veDoi(){
   $('so-doi').innerHTML = [1, 2, 3, 4].map(s => `<button type="button" role="radio" aria-checked="${s === SO_DOI}" class="${s === SO_DOI ? 'on' : ''}" data-s="${s}">${s === 1 ? '1 đội (cả lớp)' : s + ' đội'}</button>`).join('');
   $('so-doi').querySelectorAll('button').forEach(b => b.onclick = () => { SO_DOI = +b.dataset.s; ghi('tcl_so_doi', SO_DOI); veDoi(); });
   $('ten-doi').innerHTML = Array.from({length: SO_DOI}, (_, j) => `<label><i style="background:${G_.DOI[j].mau}"></i><input data-j="${j}" maxlength="20" value="${esc(SO_DOI === 1 && TEN_DOI[j] === G_.DOI[j].ten ? 'Cả lớp' : TEN_DOI[j] || G_.DOI[j].ten)}" aria-label="Tên đội ${j + 1}"></label>`).join('');
-  $('ten-doi').querySelectorAll('input').forEach(i => i.oninput = () => { TEN_DOI[+i.dataset.j] = i.value.trim() || G_.DOI[+i.dataset.j].ten; ghi('tcl_ten_doi', JSON.stringify(TEN_DOI)); });
+  $('ten-doi').querySelectorAll('input').forEach(i => i.oninput = () => { TEN_DOI[+i.dataset.j] = i.value.trim() || G_.DOI[+i.dataset.j].ten; ghi('tcl_ten_doi', JSON.stringify(TEN_DOI)); dtVeDs(); dtSom(); });
+  dtVeDs(); dtSom();
 }
 function soCua(v){ const s = String(v == null ? '' : v).trim().replace(/,/g, '.'); if (!/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return null; const x = parseFloat(s); return isNaN(x) ? null : x; }
 function chuanHoa(de){
@@ -313,6 +337,7 @@ function batDau(){
     ai: GAME === 'rpg' ? G_.chiaAi(n).map(a => Object.assign(a, { mau: { con: a.so * SO_DOI, max: a.so * SO_DOI } })) : [], iAi: 0, hp: HP_DOI, guc: 0, haQuai: 0,
     tongThoat: Math.round(CAU.reduce((s, c) => s + giayCau(c), 0) * HE_SO_THOAT), daDung: 0, phat: 0, quaGio: false, xong: false };
   V.muc3 = null; V.m3Xong = {};
+  Object.values(DT.hs).forEach(h => { h.doi = Math.min(h.doi, SO_DOI - 1); });
   if (choi3){ const d = [1, 2, 3].map(k => CAU.filter(c => mucCua(c.mucDo, c.nd) === k).length); V.muc3 = [d[0], d[0] + d[1], n]; }
   document.body.classList.add('dang-choi');
   $('man-chuan-bi').classList.add('an'); $('man-ket-qua').classList.add('an'); $('man-choi').classList.remove('an');
@@ -363,6 +388,7 @@ function veCau(){
   const c = CAU[V.k], n = CAU.length;
   V.cham = V.doi.map(() => null); V.chot = false; V.hien = false; V.daNo = false; V.baoHet = false; V.tich = 0; V.daDocDA = false;
   V.batDauCau = Date.now(); V.han = V.batDauCau + giayCau(c) * 1000;
+  DT.tl = {}; dtSom();
   const km = mucCau(V.k);
   $('c-cau').textContent = (km >= 0 ? `🏁 Mức ${km + 1}/3 · ${TEN_MUC[km]} · ` : '') + `Câu ${V.k + 1}/${n}`;
   thongBao('', '');
@@ -379,16 +405,16 @@ function veNoiDung(){
   $('noi-dung').innerHTML = h;
 }
 function veGV(){
-  const mot = V.doi.length === 1, cuoi = iHien() >= CAU.length - 1;
+  const mot = V.doi.length === 1 && !dtDung(), cuoi = iHien() >= CAU.length - 1;
   let h = `<h4>Thầy cô chấm câu này</h4>`;
   if (!V.chot){
     if (mot) h += `<div class="hanh-dong"><button type="button" class="btn ok" id="lop-dung">✔ Cả lớp trả lời đúng</button><button type="button" class="btn bad" id="lop-sai">✖ Cả lớp trả lời sai</button></div>`;
-    else h += `<div class="cham">${V.doi.map((d, j) => `<div class="doi"><i style="background:${d.mau}"></i><b>${esc(d.ten)}</b><button type="button" class="d ${V.cham[j] === true ? 'on' : ''}" data-j="${j}" data-v="1" aria-pressed="${V.cham[j] === true}">✔</button><button type="button" class="s ${V.cham[j] === false ? 'on' : ''}" data-j="${j}" data-v="0" aria-pressed="${V.cham[j] === false}">✖</button></div>`).join('')}</div>
+    else h += `<div class="cham">${V.doi.map((d, j) => `<div class="doi"><i style="background:${d.mau}"></i><b>${esc(d.ten)}</b>${dtDung() ? (x => `<small class="dt-dem">📱 ${x.tl}/${x.so} đã trả lời</small>`)(dtDem(j)) : ''}<button type="button" class="d ${V.cham[j] === true ? 'on' : ''}" data-j="${j}" data-v="1" aria-pressed="${V.cham[j] === true}">✔</button><button type="button" class="s ${V.cham[j] === false ? 'on' : ''}" data-j="${j}" data-v="0" aria-pressed="${V.cham[j] === false}">✖</button></div>`).join('')}</div>
       <div class="hanh-dong"><button type="button" class="btn gold" id="chot">✔ Chốt kết quả câu ${V.k + 1}</button></div>`;
     h += `<div class="hanh-dong"><button type="button" class="btn ghost" id="hien-da">${V.hien ? '🙈 Ẩn đáp án' : '👁 Hiện đáp án'}</button></div>`;
     h += `<div class="phim">Phím tắt: ${mot ? '<kbd>Đ</kbd>/<kbd>1</kbd> đúng · <kbd>S</kbd>/<kbd>0</kbd> sai' : '<kbd>1</kbd>–<kbd>' + V.doi.length + '</kbd> đổi ✔/✖ từng đội · <kbd>Enter</kbd> chốt'} · <kbd>A</kbd> hiện đáp án</div>`;
   } else {
-    h += `<div class="cham">${V.doi.map((d, j) => `<div class="doi da-chot"><i style="background:${d.mau}"></i><b>${esc(d.ten)}</b>${V.cham[j] ? '✅ Đúng' : '❌ Sai'}</div>`).join('')}</div>
+    h += `<div class="cham">${V.doi.map((d, j) => `<div class="doi da-chot"><i style="background:${d.mau}"></i><b>${esc(d.ten)}</b>${dtDung() ? (x => `<small class="dt-dem">📱 ${x.dung}/${x.so} đúng</small>`)(dtDem(j, CAU[iHien()])) : ''}${V.cham[j] ? '✅ Đúng' : '❌ Sai'}</div>`).join('')}</div>
       <div class="hanh-dong"><button type="button" class="btn gold" id="tiep">${cuoi ? '🏁 Xem kết quả' : '▶ Câu tiếp theo'}</button></div><div class="phim"><kbd>Enter</kbd> / <kbd>→</kbd> ${cuoi ? 'xem kết quả' : 'câu tiếp theo'}</div>`;
   }
   $('gv').innerHTML = h;
@@ -408,6 +434,7 @@ function thongBao(loai, txt){ const t = $('thong-bao'); t.className = 'thong-bao
 
 function chot(){
   if (!V || V.chot) return;
+  dtTuCham();
   const now = Date.now(), i = V.k, dung = [], sai = [];
   V.cham.forEach((x, j) => (x === true ? dung : sai).push(j));
   if (V.muc3) dung.forEach(j => V.doi[j].m3[mucCau(i)]++);
@@ -473,6 +500,7 @@ function chot(){
   if (coGiong) thongBao('', ''); else thongBao(tb[0], tb[1]);
   veNoiDung(); toan($('noi-dung')); veGV();
   if ($('tiep')) $('tiep').focus();
+  dtSom();
 }
 function tiep(){
   if (!V || !V.chot) return;
@@ -503,11 +531,104 @@ function tongKetMuc(k){
   $('m3-sang').focus();
 }
 
+// ======================= HS VÀO BẰNG ĐIỆN THOẠI (QR) – GV yêu cầu 05/12/2026 =======================
+// Cùng cách kết nối với Nhịp độ (MQTT qua 2 máy chủ dự phòng). Điện thoại: doi_hs.html?pin=…
+// Câu hỏi gửi xuống điện thoại KHÔNG kèm đáp án; đáp án, kết quả từng em chỉ gửi sau khi GV chốt.
+const DT = { bat: false, pin: String(Math.floor(100000 + Math.random() * 900000)), cl: [], seen: new Set(), seenQ: [], hs: {}, tl: {}, hen: null, nhip: null };
+const DT_TOPIC = 'thptvt/doilop/v1/', DT_BROKERS = ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt'];
+const dtUrl = () => new URL('doi_hs.html?pin=' + DT.pin, location.href).href;
+const dtSoHS = () => Object.keys(DT.hs).length;
+const dtDung = () => DT.bat && dtSoHS() > 0;   // đang có HS trả lời bằng điện thoại
+function dtNoi(){
+  if (DT.cl.length || !window.mqtt) { if (!window.mqtt) dtTT(false, 'Không tải được thư viện kết nối (kiểm tra mạng).'); return; }
+  DT_BROKERS.forEach(url => { try {
+    const c = mqtt.connect(url, { clientId: 'tcl_' + Math.random().toString(16).slice(2, 10), clean: true, connectTimeout: 6000, reconnectPeriod: 3000 });
+    c.on('connect', () => { c.subscribe(DT_TOPIC + DT.pin); dtTT(); dtGui(); });
+    c.on('close', () => dtTT()); c.on('offline', () => dtTT());
+    c.on('message', (t, m) => { let d; try { d = JSON.parse(m.toString()); } catch (e) { return; }
+      if (!d || !d._m || DT.seen.has(d._m)) return; DT.seen.add(d._m); DT.seenQ.push(d._m); if (DT.seenQ.length > 3000) DT.seen.delete(DT.seenQ.shift()); dtNhan(d); });
+    DT.cl.push(c);
+  } catch (e) {} });
+  clearInterval(DT.nhip); DT.nhip = setInterval(dtGui, 2500);
+}
+const dtOk = () => DT.cl.some(c => c.connected);
+function dtTT(ok, txt){ const o = $('dt-tt'); if (!o) return; ok = ok === undefined ? dtOk() : ok; o.className = 'dt-tt' + (ok ? ' ok' : ''); o.textContent = txt || (ok ? `✅ Đã kết nối · ${dtSoHS()} HS trong sàn` : '⏳ Đang kết nối máy chủ…'); }
+function dtPhat(o){ o._m = Date.now().toString(36) + Math.random().toString(36).slice(2, 8); DT.seen.add(o._m); const s = JSON.stringify(o); DT.cl.forEach(c => { if (c.connected) try { c.publish(DT_TOPIC + DT.pin, s); } catch (e) {} }); }
+function dtSom(){ if (DT.bat && !DT.hen) DT.hen = setTimeout(() => { DT.hen = null; dtGui(); }, 400); }
+function dtQR(el){ el.innerHTML = ''; if (window.QRCode) new QRCode(el, { text: dtUrl(), width: 220, height: 220, correctLevel: QRCode.CorrectLevel.M }); else el.textContent = dtUrl(); }
+function dtBat(on){
+  DT.bat = on; ghi('tcl_dt', on ? 'bat' : 'tat'); $('dt-bat').checked = on; $('dt-khung').classList.toggle('an', !on);
+  if (on){ $('dt-pin').textContent = DT.pin; $('dt-url').textContent = dtUrl(); if (!$('dt-qr').innerHTML) dtQR($('dt-qr')); dtNoi(); dtTT(); }
+  dtVeDs();
+}
+$('dt-bat').onchange = () => dtBat($('dt-bat').checked);
+$('nut-qr').onclick = () => { $('dt-pin2').textContent = DT.pin; dtQR($('dt-qr2')); $('dt-phu').classList.remove('an'); $('dt-dong').focus(); };
+$('dt-dong').onclick = () => $('dt-phu').classList.add('an');
+const dtDoi = () => V ? V.doi.map(d => [d.ten, d.mau]) : Array.from({length: SO_DOI}, (_, j) => [SO_DOI === 1 && (TEN_DOI[0] || '') === G_.DOI[0].ten ? 'Cả lớp' : (TEN_DOI[j] || G_.DOI[j].ten), G_.DOI[j].mau]);
+function dtVeDs(){
+  const doi = dtDoi(), n = dtSoHS();
+  $('c-dt').classList.toggle('an', !DT.bat); $('c-dt').textContent = '📱 ' + n + ' HS'; $('nut-qr').classList.toggle('an', !DT.bat);
+  if (!DT.bat) return;
+  dtTT();
+  $('dt-ds').innerHTML = doi.map(([ten, mau], j) => { const ds = Object.values(DT.hs).filter(h => h.doi === j);
+    return `<div class="nhom"><b><i style="display:inline-block;width:12px;height:12px;border-radius:50%;background:${mau};margin-right:6px"></i>${esc(ten)} · ${ds.length} HS</b><span>${ds.slice(0, 40).map(h => esc(h.n)).join(', ') || 'chưa có'}</span></div>`; }).join('');
+}
+function dtNhan(d){
+  if (!DT.bat) return;
+  if (d.t === 'JOIN'){
+    const id = String(d.id || '').slice(0, 40), n = String(d.n || '').trim().slice(0, 40); if (!id || !n) return;
+    const soDoi = V ? V.doi.length : SO_DOI, doi = Math.min(soDoi - 1, Math.max(0, Math.floor(+d.doi || 0)));
+    const cu = DT.hs[id]; DT.hs[id] = { n, lop: String(d.lop || '').slice(0, 10), doi };
+    if (!cu){ const g = ga(); if (g && !V) g.pop(); }
+    dtVeDs(); if (V && !V.chot) veGV(); dtSom();
+  } else if (d.t === 'ANS'){
+    const id = String(d.id || ''); if (!DT.hs[id] || !V || V.chot || V.xong || d.i !== V.k) { dtSom(); return; }
+    if (!(id in DT.tl)){ const a = d.a; DT.tl[id] = Array.isArray(a) ? a.slice(0, 4).map(x => x === true ? true : x === false ? false : null) : String(a == null ? '' : a).slice(0, 20); veGV(); }
+    dtSom();
+  } else if (d.t === 'REQ') dtSom();
+}
+function dtDungCau(c, a){
+  if (a === undefined) return -1;
+  if (c.type === 'mcq') return a === c.dung ? 1 : 0;
+  if (c.type === 'tf') return Array.isArray(a) && c.sts.every((s, i) => a[i] === s.d) ? 1 : 0;
+  const x = soCua(a), y = soCua(c.dapSo); return x !== null && y !== null && Math.abs(x - y) < 1e-9 ? 1 : 0;
+}
+function dtDem(j, c){ const ds = Object.keys(DT.hs).filter(id => DT.hs[id].doi === j);
+  return { so: ds.length, tl: ds.filter(id => id in DT.tl).length, dung: c ? ds.filter(id => dtDungCau(c, DT.tl[id]) === 1).length : 0 }; }
+function dtTuCham(){   // gọi lúc chốt: đội GV chưa chấm tay thì chấm theo điện thoại
+  if (!dtDung()) return;
+  const c = CAU[V.k];
+  V.doi.forEach((d, j) => { if (V.cham[j] !== null) return; const x = dtDem(j, c); V.cham[j] = x.so > 0 && x.dung * 2 >= x.so; });
+}
+function dtPubCau(c){
+  const o = { type: c.type, nd: c.nd, doan: c.doan || '', anh: c.anh || '' };
+  if (c.type === 'mcq') o.opts = c.opts.map(x => [x.l, x.t]);
+  if (c.type === 'tf') o.sts = c.sts.map(s => s.t);
+  return o;
+}
+function dtDapAn(c){ return c.type === 'mcq' ? c.dung : c.type === 'tf' ? c.sts.map((s, i) => 'abcd'[i] + ') ' + (s.d ? 'Đ' : 'S')).join('  ') : c.dapSo; }
+function dtGui(){
+  if (!DT.bat || !dtOk()) return;
+  const st = { t: 'ST', doi: dtDoi(), pl: Object.keys(DT.hs) };
+  if (!V) st.ph = 'lobby';
+  else if (V.xong){ st.ph = 'end'; st.xh = V.doi.map(d => ({ d, diem: Math.floor(diemDoi(d)) })).sort((a, b) => b.diem - a.diem).map(x => [x.d.ten, x.diem, x.d.mau]); st.dv = DON_VI[GAME][1]; }
+  else {
+    const i = iHien(), c = CAU[i];
+    st.i = i; st.n = CAU.length; st.game = G_.TEN[GAME];
+    if (!V.chot){ st.ph = 'q'; st.q = dtPubCau(c); st.con = Math.max(0, Math.round((V.han - Date.now()) / 1000)); st.got = Object.keys(DT.tl); }
+    else {
+      st.ph = 'chot'; st.ca = dtDapAn(c); st.cham = V.cham.map(x => !!x); st.res = {};
+      Object.keys(DT.hs).forEach(id => { st.res[id] = dtDungCau(c, DT.tl[id]); });
+    }
+  }
+  dtPhat(st);
+}
+
 // ======================= KẾT THÚC =======================
 const DON_VI = { bom:['💣', 'bom gỡ được'], farm:['🧺', 'nông sản'], rpg:['⚔️', 'sát thương'], thoat:['🔓', 'câu đúng'], may:['☁️', 'bậc mây'], khoe:['🏅', 'điểm huy chương'], mua:['💃', 'động tác'] };
 function diemDoi(d){ return GAME === 'may' ? d.bac : GAME === 'khoe' ? d.hc.reduce((a, x) => a + (x || 0), 0) : GAME === 'mua' ? d.dong + d.comboMax / 100 : GAME === 'bom' ? d.kq.filter(x => x === 'go').length : GAME === 'farm' ? d.cay.reduce((a, x) => a + (x || 0), 0) : GAME === 'rpg' ? d.sat : d.dung; }
 function ketThuc(){
-  V.xong = true; V.chot = true; veSan(); nhac(false);
+  V.xong = true; V.chot = true; veSan(); nhac(false); dtSom();
   const n = CAU.length, ds = V.doi.map(d => ({ d, diem: diemDoi(d) })).sort((a, b) => b.diem - a.diem), dv = DON_VI[GAME];
   let huy = '🏆', tieuDe = '', thangLop = true;
   if (GAME === 'rpg'){ const trum = V.ai[V.ai.length - 1]; thangLop = !!trum.ha; huy = thangLop ? '🐉' : '💨'; tieuDe = thangLop ? `Cả lớp đã hạ Trùm ${trum.ten}!` : `Trùm ${trum.ten} đã bỏ chạy – lần sau hạ trùm nhé!`; }
@@ -543,6 +664,7 @@ function veChuanBi(){
   if ($('m3-modal')) $('m3-modal').style.display = 'none';
   V = null; clearInterval(veHen); nhac(false); try { if (document.fullscreenElement) document.exitFullscreen(); } catch (e) {}
   document.body.classList.remove('dang-choi'); $('man-choi').classList.add('an'); $('man-ket-qua').classList.add('an'); $('man-chuan-bi').classList.remove('an'); window.scrollTo(0, 0);
+  dtVeDs(); dtSom();
 }
 $('nut-thoat').onclick = () => { if (confirm('Dừng trận đang chơi?')) veChuanBi(); };
 function hienAm(){ $('nut-am').textContent = AM_ON ? '🔊' : '🔇'; }
@@ -564,7 +686,7 @@ document.addEventListener('keydown', e => {
 });
 window.addEventListener('beforeunload', e => { if (V && !V.xong){ e.preventDefault(); e.returnValue = ''; } });
 
-hienAm(); hienGiong(); veDoi(); veGame();
+hienAm(); hienGiong(); dtBat(lay('tcl_dt') !== 'tat'); veDoi(); veGame();
 const gq = new URLSearchParams(location.search).get('game'); if (G_.co(gq)){ GAME = gq; ghi('tcl_game', GAME); veGame(); }
 })();
 </script>
