@@ -8,11 +8,6 @@ window.KQ_API = "https://script.google.com/macros/s/AKfycbz-yf2unZA961vY5ACGaedB
 // vẫn cần mã giáo viên. Khi muốn CHỐT LẠI (bắt buộc mã giáo viên), đổi true thành false.
 window.CONG_KHAI_KET_QUA = true;
 
-// ẢNH BÀI LÀM TỰ LUẬN: true = câu tự luận có nút "📷 Chụp / chọn ảnh bài làm" (tối đa 2 ảnh/câu), ảnh gửi kèm kết quả và lưu vào
-// Google Drive của tài khoản chạy Apps Script (thư mục "Taode_thi_online – Bài làm tự luận"). CHỈ BẬT SAU KHI đã dán Code.gs mới
-// (có luuAnh_) và Triển khai phiên bản mới, cấp quyền Google Drive – nếu không ảnh sẽ không được lưu.
-window.ANH_TU_LUAN = true;
-
 // MỞ ĐÁP ÁN KHI CHỮA BÀI: cách chính là trang Quản lý → "🔓 Mở / khoá đáp án" (cần mã GV, có hiệu lực ngay).
 // Danh sách dưới đây chỉ là cách dự phòng ("*" = mở tất cả). Để trống = theo trang Quản lý (trang Quản lý TỰ KHOÁ sau 45 phút/thời hạn chọn).
 // NÊN ghi kèm hạn tự khoá: "Tên đề|2026-10-24 10:30" – quá giờ đó đáp án tự khoá, lớp sau không xem được.
@@ -265,6 +260,11 @@ window.DANH_SACH_BAI = [
   { khoi: 10, nhom: "Toán 10 · Ngân hàng đề game", ten: "Bài tập cuối chương IX. Tính xác suất theo định nghĩa cổ điển – Đề 2", ma: "Game – Bài tập cuối chương IX. Tính xác suất theo định nghĩa cổ điển – Đề 2 (Toán 10)", link: "game_btcc9_de2_t10.html" },
   { khoi: 10, nhom: "Toán 10 · Ngân hàng đề game", ten: "Bài tập cuối chương IX. Tính xác suất theo định nghĩa cổ điển – Đề 3 mức", ma: "Game – Bài tập cuối chương IX. Tính xác suất theo định nghĩa cổ điển – Đề 3 mức (Toán 10)", link: "game_btcc9_dx_t10.html" },
   { khoi: 10, nhom: "Toán 10 · Ngân hàng đề game", ten: "Bài tập cuối chương IX. Tính xác suất theo định nghĩa cổ điển – Đề 3 mức (Đề 2)", ma: "Game – Bài tập cuối chương IX. Tính xác suất theo định nghĩa cổ điển – Đề 3 mức (Đề 2) (Toán 10)", link: "game_btcc9_dx2_t10.html" },
+  { khoi: 10, nhom: "Toán 10 · Kiểm tra định kỳ", ten: "Ôn luyện kiểm tra cuối học kì I (Chương I – V)", ma: "Ôn luyện cuối kì I – Đề số 1 – Toán 10", link: "ck1t10_de1.html" },
+  { khoi: 10, nhom: "Toán 10 · Kiểm tra định kỳ", ten: "Ôn luyện kiểm tra cuối học kì I (Chương I – V)", ma: "Ôn luyện cuối kì I – Đề số 2 – Toán 10", link: "ck1t10_de2.html" },
+  { khoi: 10, nhom: "Toán 10 · Kiểm tra định kỳ", ten: "Ôn luyện kiểm tra cuối học kì I (Chương I – V)", ma: "Ôn luyện cuối kì I – Đề số 3 – Toán 10", link: "ck1t10_de3.html" },
+  { khoi: 10, nhom: "Toán 10 · Kiểm tra định kỳ", ten: "Ôn luyện kiểm tra cuối học kì I (Chương I – V)", ma: "Ôn luyện cuối kì I – Đề số 4 – Toán 10", link: "ck1t10_de4.html" },
+  { khoi: 10, nhom: "Toán 10 · Kiểm tra định kỳ", ten: "Ôn luyện kiểm tra cuối học kì I (Chương I – V)", ma: "Ôn luyện cuối kì I – Đề số 5 – Toán 10", link: "ck1t10_de5.html" },
   { khoi: 11, nhom: "Toán 11", ten: "Bài 1. Giá trị lượng giác của góc lượng giác", ma: "Củng cố – Bài 1. Giá trị lượng giác của góc lượng giác (Toán 11)", link: "cc_bai1_t11.html" },
   { khoi: 11, nhom: "Toán 11", ten: "Bài 2. Công thức lượng giác", ma: "Củng cố – Bài 2. Công thức lượng giác (Toán 11)", link: "cc_bai2_t11.html" },
   { khoi: 11, nhom: "Toán 11", ten: "Bài 3. Hàm số lượng giác", ma: "Củng cố – Bài 3. Hàm số lượng giác (Toán 11)", link: "cc_bai3_t11.html" },
@@ -527,6 +527,7 @@ window.DANH_SACH_BAI = [
   { khoi: 11, nhom: "Toán 11 · Ngân hàng đề game", ten: "Bài tập cuối chương IX. Đạo hàm – Đề 3 mức", ma: "Game – Bài tập cuối chương IX. Đạo hàm – Đề 3 mức (Toán 11)", link: "game_btcc9_dx_t11.html" },
   { khoi: 11, nhom: "Toán 11 · Ngân hàng đề game", ten: "Bài tập cuối chương IX. Đạo hàm – Đề 3 mức (Đề 2)", ma: "Game – Bài tập cuối chương IX. Đạo hàm – Đề 3 mức (Đề 2) (Toán 11)", link: "game_btcc9_dx2_t11.html" },
   { khoi: 11, nhom: "Toán 11", ten: "Bài 18. Luỹ thừa với số mũ thực", ma: "Củng cố – Bài 18. Luỹ thừa với số mũ thực (Toán 11)", link: "cc_bai18_t11.html" },
+  { khoi: 11, nhom: "Toán 11", ten: "Bài 19. Lôgarit", ma: "Củng cố – Bài 19. Lôgarit (Toán 11)", link: "cc_bai19_t11.html" },
   { khoi: 12, nhom: "Toán 12", ten: "Bài 1. Tính đơn điệu và cực trị của hàm số", ma: "Củng cố – Bài 1. Tính đơn điệu và cực trị của hàm số (Toán 12)", link: "cc_bai1_t12.html" },
   { khoi: 12, nhom: "Toán 12", ten: "Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số", ma: "Củng cố – Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số (Toán 12)", link: "cc_bai2_t12.html" },
   { khoi: 12, nhom: "Toán 12", ten: "Bài 3. Đường tiệm cận của đồ thị hàm số", ma: "Củng cố – Bài 3. Đường tiệm cận của đồ thị hàm số (Toán 12)", link: "cc_bai3_t12.html" },
@@ -789,6 +790,10 @@ window.DANH_SACH_BAI = [
   { khoi: 12, nhom: "Toán 12 · Ngân hàng đề game", ten: "Bài tập cuối chương II. Vectơ và hệ trục toạ độ trong không gian – Đề 2", ma: "Game – Bài tập cuối chương II. Vectơ và hệ trục toạ độ trong không gian – Đề 2 (Toán 12)", link: "game_btcc2_de2_t12.html" },
   { khoi: 12, nhom: "Toán 12 · Ngân hàng đề game", ten: "Bài tập cuối chương II. Vectơ và hệ trục toạ độ trong không gian – Đề 3 mức", ma: "Game – Bài tập cuối chương II. Vectơ và hệ trục toạ độ trong không gian – Đề 3 mức (Toán 12)", link: "game_btcc2_dx_t12.html" },
   { khoi: 12, nhom: "Toán 12 · Ngân hàng đề game", ten: "Bài tập cuối chương II. Vectơ và hệ trục toạ độ trong không gian – Đề 3 mức (Đề 2)", ma: "Game – Bài tập cuối chương II. Vectơ và hệ trục toạ độ trong không gian – Đề 3 mức (Đề 2) (Toán 12)", link: "game_btcc2_dx2_t12.html" },
+  { khoi: 12, nhom: "Toán 12 · Kiểm tra định kỳ", ten: "Ôn tập kiểm tra cuối học kì I (Chương I, II, III)", ma: "Ôn tập cuối kì I – Đề số 6 (Sách bài tập) – Toán 12", link: "ck1t12_de6.html" },
+  { khoi: 12, nhom: "Toán 12 · Kiểm tra định kỳ", ten: "Ôn tập kiểm tra cuối học kì I (Chương I, II, III)", ma: "Ôn tập cuối kì I – Đề số 7 (Sách bài tập) – Toán 12", link: "ck1t12_de7.html" },
+  { khoi: 12, nhom: "Toán 12 · Kiểm tra định kỳ", ten: "Ôn tập kiểm tra cuối học kì I (Chương I, II, III)", ma: "Ôn tập cuối kì I – Đề số 8 (Sách bài tập) – Toán 12", link: "ck1t12_de8.html" },
+  { khoi: 12, nhom: "Toán 12 · Kiểm tra định kỳ", ten: "Ôn tập kiểm tra cuối học kì I (Chương I, II, III)", ma: "Ôn tập cuối kì I – Đề số 9 (Sách bài tập) – Toán 12", link: "ck1t12_de9.html" },
   { khoi: 12, nhom: "Địa lí 12 · Củng cố", ten: "Bài 19 (TH). Vẽ và phân tích biểu đồ công nghiệp", ma: "Củng cố – Địa lí 12 · Bài 19 (TH): Vẽ và phân tích biểu đồ công nghiệp", link: "dia_cc_bai19_k12.html" }
   // Mỗi khi có bài củng cố mới, thêm một dòng { khoi: ..., nhom: ..., ten: ..., ma: ..., link: ... } (nhớ dấu phẩy ở dòng trước).
 ];
