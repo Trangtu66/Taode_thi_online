@@ -230,7 +230,8 @@ th{background:#f8fafc;position:sticky;top:0}
             <option value="45">45 giây</option><option value="60">60 giây</option><option value="90">90 giây</option>
             <option value="120">2 phút</option>
           </select>
-          <label><input type="checkbox" id="shuf"> Đảo thứ tự câu</label>
+          <label><input type="checkbox" id="shuf" checked> Đảo thứ tự câu</label>
+          <label title="Mỗi trận đảo vị trí A–D của từng câu, HS không thể nhớ đáp án theo chữ cái khi đã luyện đề ở Tự chơi."><input type="checkbox" id="shufOpt" checked> Đảo phương án A–D</label>
           <label id="m3Lbl" class="hidden" title="Mức 1 câu Biết → Mức 2 câu Hiểu → Mức 3 câu Vận dụng. Hết mỗi mức máy tổng kết điểm mức của từng HS (đạt từ 5 điểm) rồi GV bấm sang mức sau. Đảo thứ tự câu chỉ đảo trong từng mức."><input type="checkbox" id="m3" checked> 🏁 Chơi 3 mức (Biết → Hiểu → Vận dụng)</label>
           <label><input type="checkbox" id="autoClose"> Tự mở đáp án khi cả lớp đã trả lời</label>
         </div>
@@ -724,6 +725,12 @@ const GV = {
     const types = this.selTypes();
     this.qs = this.all.filter(q => types.includes(q.type));
     if ($('shuf').checked) for (let i = this.qs.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [this.qs[i], this.qs[j]] = [this.qs[j], this.qs[i]]; }
+    if ($('shufOpt').checked) this.qs = this.qs.map(q => {   // đảo vị trí A–D mỗi trận (đề game công khai ở Tự chơi, thứ tự cố định → HS nhớ chữ cái)
+      if (q.type !== 'mcq') return q;
+      const p = q.opts.map((_, i) => i);
+      for (let i = p.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [p[i], p[j]] = [p[j], p[i]]; }
+      return { ...q, opts: p.map(i => q.opts[i]), correct: p.indexOf(q.correct) };
+    });
     this.muc3 = null; this.m3Xong = {};
     if ($('m3').checked && this.co3Muc(this.qs)) {   // chơi 3 mức: xếp câu Biết → Hiểu → Vận dụng (đảo câu chỉ đảo trong từng mức)
       this.qs = [0, 1, 2].flatMap(k => this.qs.filter(q => mucNd(q) === k));
