@@ -122,6 +122,22 @@
   .qrtext{max-width:460px}
   .qrtext .t{font-size:22px;font-weight:800;color:var(--deep);margin-bottom:8px}
   .qrtext a{word-break:break-all}
+  /* giao bài luyện tập */
+  .gb-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-bottom:12px}
+  .gb-form label{display:block;font-size:13px;font-weight:600;color:var(--soft);margin-bottom:4px}
+  .gb-form input,.gb-form textarea{width:100%}
+  .gb-form textarea{padding:9px 11px;border:1.5px solid var(--line);border-radius:8px;font-size:14.5px;font-family:inherit;resize:vertical;min-height:42px}
+  .gb-chip{display:inline-block;margin:6px 6px 0 0;padding:4px 10px;border:1.5px solid var(--line);border-radius:999px;background:#fff;cursor:pointer;font-family:inherit;font-size:13px;color:var(--deep)}
+  .gb-chip.on{background:var(--deep);border-color:var(--deep);color:#fff}
+  .gb-gio{border:1.5px dashed #A9C4F5;border-radius:12px;padding:10px 12px;margin-bottom:12px;background:#F8FBFF}
+  .gb-gio ol{margin:6px 0 0;padding-left:22px}.gb-gio li{padding:4px 0}
+  .gb-gio li button{border:0;background:none;cursor:pointer;color:var(--soft);font-size:15px;padding:0 4px}
+  .gb-gio li button:hover{color:var(--deep)}
+  .bai.gio{border-color:#16A34A;box-shadow:0 0 0 2px #16A34A inset}
+  .bai.gio .ten::before{content:"✓ ";color:#16A34A}
+  .gb-phieu{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .gb-phieu .nd{flex:1;min-width:220px}.gb-phieu .nd b{color:var(--deep)}
+  .gb-mt td.o{text-align:center;white-space:nowrap}.gb-mt td.x{color:#991B1B;text-align:center}.gb-mt td.m{color:#B45309}
   #khung:fullscreen{background:#fff;padding:30px;overflow:auto}
   #khung:fullscreen .rank-big td{font-size:24px}
   @media (max-width:600px){.cn{min-width:44%}.rank-big td{font-size:15px;padding:8px}th.hide,td.hide{display:none}}
@@ -204,6 +220,7 @@
         <button class="cn" data-v="cau"><i class="ic" data-lucide="chart-column"></i>Thống kê câu hỏi</button>
         <button class="cn" data-v="trinhchieu"><i class="ic" data-lucide="presentation"></i>Trình chiếu chữa bài</button>
         <button class="cn" data-v="qr"><i class="ic" data-lucide="qr-code"></i>Mã QR cho học sinh</button>
+        <button class="cn" data-v="giaobai"><i class="ic" data-lucide="list-checks"></i>Giao bài luyện tập</button>
         <button class="cn" data-v="excel"><i class="ic" data-lucide="file-spreadsheet"></i>Xuất Excel</button>
         <button class="cn" data-v="chuanop"><i class="ic" data-lucide="user-x"></i>Chưa nộp bài</button>
         <button class="cn" data-v="dapan"><i class="ic" data-lucide="lock-keyhole-open"></i>Mở / khoá đáp án</button>
@@ -381,11 +398,13 @@ function veDanhSach(){
   const khop = b => !tim || String(b.ten).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/đ/g,"d").includes(tim);
   const ds = cuaMon.filter(b=>b.khoi===KHOI && khop(b));
   const loais = [...new Set(ds.map(b=>b.loai))].sort((a,b)=> (a==="Củng cố" ? -1 : b==="Củng cố" ? 1 : a.localeCompare(b,"vi")));
-  const the = b=>`<button class="bai ${b.ma===CHON?'on':''}" data-ma="${esc(b.ma)}"><div class="ten">${esc(b.ten)}</div>
+  const the = b=>`<button class="bai ${b.ma===CHON && VIEW!=="giaobai"?'on':''} ${VIEW==="giaobai" && GB.b.some(x=>x[0]===b.ma)?'gio':''}" data-ma="${esc(b.ma)}"><div class="ten">${esc(b.ten)}</div>
     <div class="so">${b.count ? `<b>${b.count}</b> lượt nộp · mới nhất ${ngay(b.last)}` : 'Chưa có bài nộp'}</div></button>`;
   $("ds-bai").innerHTML = !ds.length ? `<span class="msg">${TIM ? "Không có bài nào khớp “" + esc(TIM) + "”." : esc(MON) + " khối " + esc(KHOI) + " chưa có bài."}</span>`
     : loais.map(l=>{ const nh = ds.filter(b=>b.loai===l); return `<div class="nhom-bai"><h3>${esc(l)} <span>(${nh.length})</span></h3><div class="bai-grid">${nh.map(the).join("")}</div></div>`; }).join("");
-  document.querySelectorAll(".bai").forEach(el=> el.onclick = ()=>{ CHON = el.dataset.ma; LOP = ""; veDanhSach(); taiBai(); });
+  document.querySelectorAll(".bai").forEach(el=> el.onclick = ()=>{
+    if(VIEW==="giaobai"){ gbChonBai(el.dataset.ma); return; }   // đang giao bài: bấm bài để thêm/bớt khỏi phiếu
+    CHON = el.dataset.ma; LOP = ""; veDanhSach(); taiBai(); });
 }
 /* ---------- dữ liệu ---------- */
 let DANG_XEM = "";
@@ -434,8 +453,9 @@ function thongKe(list){
 /* ---------- các màn hình ---------- */
 function ve(){
   document.querySelectorAll(".cn").forEach(el=> el.classList.toggle("on", el.dataset.v===VIEW));
-  $("chon-cach").classList.toggle("hidden", VIEW==="qr" || VIEW==="dapan" || VIEW==="chuanop" || VIEW==="nganhang");
-  $("lopbar").classList.toggle("hidden", VIEW==="qr" || VIEW==="dapan" || VIEW==="nganhang");
+  $("chon-cach").classList.toggle("hidden", VIEW==="qr" || VIEW==="dapan" || VIEW==="chuanop" || VIEW==="nganhang" || VIEW==="giaobai");
+  $("lopbar").classList.toggle("hidden", VIEW==="qr" || VIEW==="dapan" || VIEW==="nganhang" || VIEW==="giaobai");
+  if(VIEW==="giaobai") return veGiaoBai();
   LIST = chonDong(ROWS.filter(r=> !LOP || r.lop===LOP), $("chon-cach").value);
   const box = $("noi-dung-chinh");
   if(VIEW==="qr") return veQR();
@@ -672,11 +692,167 @@ function xuatCSV(){
   a.download = "KetQua_" + baiHienTai().ten.replace(/[^\p{L}\p{N}]+/gu,"_").slice(0,50) + (LOP ? "_" + LOP : "") + ".csv";
   document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href), 2000);
 }
+/* ---------- giao bài luyện tập: GV chọn nhiều bài + lớp + hạn nộp → link/QR trang giao_bai.html ----------
+   Phiếu giao nằm trọn trong link (nén lz-string), không cần sửa máy chủ. Danh sách phiếu đã giao lưu trên máy GV (ql_giao_bai).
+   Theo dõi tiến độ: đọc kết quả từng bài (action all/rank) + học sinh chưa nộp (action chuaNop) theo từng lớp. */
+const GB_KHO = "ql_giao_bai", GB_TOI_DA = 10;
+const gbHanMacDinh = ()=>{ const d = new Date(Date.now() + 7*864e5); d.setHours(21, 0, 0, 0); return d; };
+const gbDtl = d => { const p = n => String(n).padStart(2,"0"); return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}T${p(d.getHours())}:${p(d.getMinutes())}`; };
+const gbLop = s => [...new Set(String(s||"").toUpperCase().split(/[,;\s]+/).map(x=>x.trim()).filter(Boolean))];
+const gbKhongDau = s => String(s==null?"":s).normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/đ/g,"d").replace(/Đ/g,"D").toLowerCase().replace(/[^a-z0-9 ]+/g," ").replace(/\s+/g," ").trim();
+const chuanLopQL = s => String(s==null?"":s).toUpperCase().replace(/\s+/g,"");
+let GB = { t:"", l:"", h:gbDtl(gbHanMacDinh()), khongHan:false, n:"", b:[] }, GB_KQ = null, GB_TD = null;
+function gbDs(){ try{ return JSON.parse(localStorage.getItem(GB_KHO) || "[]"); }catch(e){ return []; } }
+function gbGhiDs(ds){ try{ localStorage.setItem(GB_KHO, JSON.stringify(ds.slice(0, 60))); }catch(e){} }
+function gbLink(g){ return new URL("giao_bai.html?g=" + g, location.href).href; }
+function gbChonBai(ma){
+  const i = GB.b.findIndex(x=>x[0]===ma);
+  if(i >= 0) GB.b.splice(i, 1);
+  else {
+    if(GB.b.length >= GB_TOI_DA){ alert("Mỗi phiếu tối đa " + GB_TOI_DA + " bài (để mã QR dễ quét)."); return; }
+    const b = BAI.find(x=>x.ma===ma);
+    if(!b || !b.link){ alert("Bài này chưa có trang làm bài trên kho (thiếu link trong cau_hinh.js)."); return; }
+    GB.b.push([b.ma, b.link, b.ten]);
+  }
+  if(!GB.t && GB.b.length){ const d = new Date(); GB.t = `Luyện tập ${MON} ${KHOI} – ngày ${d.getDate()}/${d.getMonth()+1}`; }
+  veDanhSach(); veGiaoBai();
+}
+function veGiaoBai(){
+  const box = $("noi-dung-chinh"); $("tieu-de").textContent = "Giao bài luyện tập";
+  const lopGV = (GV && GV.lop) || [], chon = gbLop(GB.l), ds = gbDs();
+  box.innerHTML = `
+    <p class="msg" style="margin-top:0">Bấm chọn các bài ở mục <b>①</b> (đổi môn, khối được; tối đa ${GB_TOI_DA} bài), điền lớp và hạn nộp rồi bấm <b>Tạo phiếu giao bài</b>. Học sinh mở link hoặc quét QR sẽ thấy danh sách bài, hạn nộp và bài nào đã làm.</p>
+    <div class="gb-gio"><b>Bài trong phiếu (${GB.b.length})</b>${GB.b.length ? `<ol>${GB.b.map((x,i)=>`<li>${esc(x[2])} <button data-i="${i}" data-d="-1" title="Lên" aria-label="Chuyển lên">↑</button><button data-i="${i}" data-d="1" title="Xuống" aria-label="Chuyển xuống">↓</button><button data-i="${i}" data-x="1" title="Bỏ" aria-label="Bỏ bài này">✕</button></li>`).join("")}</ol>`
+      : `<div class="msg" style="margin-top:4px">Chưa có bài nào – bấm vào các thẻ bài ở mục ① để thêm.</div>`}</div>
+    <div class="gb-form">
+      <div><label for="gb-t">Tiêu đề phiếu</label><input id="gb-t" maxlength="120" value="${esc(GB.t)}" placeholder="VD: Luyện tập Chương VI – tuần 15"></div>
+      <div><label for="gb-l">Giao cho lớp</label><input id="gb-l" value="${esc(GB.l)}" placeholder="VD: 11A1, 11A3">
+        ${lopGV.length ? `<div>${lopGV.map(l=>`<button type="button" class="gb-chip ${chon.includes(l)?'on':''}" data-l="${esc(l)}">${esc(l)}</button>`).join("")}</div>` : ""}</div>
+      <div><label for="gb-h">Hạn nộp</label><input id="gb-h" type="datetime-local" value="${esc(GB.h)}" ${GB.khongHan?'disabled':''}>
+        <label style="font-weight:400;margin-top:6px"><input type="checkbox" id="gb-kh" ${GB.khongHan?'checked':''} style="width:auto;padding:0"> Không đặt hạn</label></div>
+      <div style="grid-column:1/-1"><label for="gb-n">Lời dặn học sinh (không bắt buộc)</label><textarea id="gb-n" maxlength="400" rows="2" placeholder="VD: Làm trước tiết Toán thứ Hai; làm lại được nhiều lần.">${esc(GB.n)}</textarea></div>
+    </div>
+    <button class="btn" id="gb-tao" ${GB.b.length?'':'disabled'}>Tạo phiếu giao bài</button>
+    <div id="gb-kq"></div>
+    <h3 style="margin:20px 0 8px;font-size:15px;color:var(--deep)">Phiếu đã giao trên máy này (${ds.length})</h3>
+    ${ds.length ? ds.map((x,i)=>{ const het = x.h && Date.now() > x.h;
+      return `<div class="gb-phieu"><div class="nd"><b>${esc(x.t)}</b><div class="msg" style="font-size:13px">${x.l.length ? "Lớp " + esc(x.l.join(", ")) : "Mọi lớp"} · ${x.b.length} bài · giao ${ngay(x.c)} · ${x.h ? (het ? "<span class='err'>đã hết hạn</span> " : "hạn ") + ngay(x.h) : "không đặt hạn"}</div></div>
+        <button class="btn" data-td="${i}">Theo dõi tiến độ</button><button class="btn ghost" data-qr="${i}">Link, mã QR</button><button class="btn ghost" data-lai="${i}">Giao lại</button><button class="btn ghost" data-xoa="${i}" title="Chỉ xoá khỏi danh sách trên máy này; link đã gửi vẫn dùng được">Xoá</button></div>`; }).join("")
+      : '<span class="msg">Chưa có phiếu nào.</span>'}
+    <div id="gb-td"></div>`;
+  const nhap = ()=>{ GB.t = $("gb-t").value; GB.l = $("gb-l").value; GB.h = $("gb-h").value; GB.n = $("gb-n").value; };
+  ["gb-t","gb-l","gb-h","gb-n"].forEach(id=> $(id).addEventListener("input", nhap));
+  $("gb-kh").onchange = ()=>{ nhap(); GB.khongHan = $("gb-kh").checked; $("gb-h").disabled = GB.khongHan; };
+  box.querySelectorAll(".gb-chip").forEach(el=> el.onclick = ()=>{ nhap(); const s = gbLop(GB.l), l = el.dataset.l;
+    GB.l = (s.includes(l) ? s.filter(x=>x!==l) : s.concat(l)).join(", "); veGiaoBai(); });
+  box.querySelectorAll(".gb-gio button").forEach(el=> el.onclick = ()=>{ nhap(); const i = +el.dataset.i;
+    if(el.dataset.x){ GB.b.splice(i, 1); veDanhSach(); }
+    else { const j = i + (+el.dataset.d); if(j >= 0 && j < GB.b.length) [GB.b[i], GB.b[j]] = [GB.b[j], GB.b[i]]; }
+    veGiaoBai(); });
+  $("gb-tao").onclick = ()=>{ nhap(); gbTao(); };
+  box.querySelectorAll("[data-qr]").forEach(el=> el.onclick = ()=> gbHienLink(gbDs()[+el.dataset.qr]));
+  box.querySelectorAll("[data-td]").forEach(el=> el.onclick = ()=> gbTheoDoi(gbDs()[+el.dataset.td]));
+  box.querySelectorAll("[data-lai]").forEach(el=> el.onclick = ()=>{ const x = gbDs()[+el.dataset.lai];
+    GB = { t:x.t, l:x.l.join(", "), h:gbDtl(gbHanMacDinh()), khongHan:false, n:x.n||"", b:x.b.map(y=>y.slice()) };
+    GB_KQ = null; veDanhSach(); veGiaoBai(); window.scrollTo({top:0, behavior:"smooth"}); });
+  box.querySelectorAll("[data-xoa]").forEach(el=> el.onclick = ()=>{ const ds = gbDs(); ds.splice(+el.dataset.xoa, 1); gbGhiDs(ds); GB_KQ = null; veGiaoBai(); });
+  if(GB_KQ) gbHienLink(GB_KQ);
+}
+function gbTao(){
+  if(!GB.b.length) return;
+  if(!GB.t.trim()){ alert("Nhập tiêu đề phiếu."); $("gb-t").focus(); return; }
+  let h = 0;
+  if(!GB.khongHan){
+    h = new Date(GB.h).getTime();
+    if(!isFinite(h)){ alert("Chọn hạn nộp (hoặc đánh dấu “Không đặt hạn”)."); return; }
+    if(h < Date.now() && !confirm("Hạn nộp đã qua. Vẫn tạo phiếu?")) return;
+  }
+  if(!window.LZString){ alert("Chưa tải xong thư viện nén, thử lại sau vài giây."); return; }
+  const p = { v:1, t:GB.t.trim(), l:gbLop(GB.l), h, n:GB.n.trim(), c:Date.now(), b:GB.b.map(x=>x.slice()) };
+  p.g = LZString.compressToEncodedURIComponent(JSON.stringify({v:p.v, t:p.t, l:p.l, h:p.h, n:p.n, c:p.c, b:p.b}));
+  const ds = gbDs(); ds.unshift(p); gbGhiDs(ds);
+  GB_KQ = p; GB.b = []; GB.t = ""; GB.n = ""; veDanhSach(); veGiaoBai();
+}
+function gbTinNhan(p){
+  return `📚 ${p.t}${p.l.length ? " – lớp " + p.l.join(", ") : ""}\n` + p.b.map((x,i)=>`${i+1}. ${x[2]}`).join("\n") +
+    (p.h ? `\n⏰ Hạn nộp: ${new Date(p.h).toLocaleString("vi-VN", {hour:"2-digit", minute:"2-digit", weekday:"long", day:"2-digit", month:"2-digit"})}` : "") +
+    (p.n ? `\n📝 ${p.n}` : "") + `\n👉 Mở bài: ${gbLink(p.g)}`;
+}
+function gbChep(btn, txt){ (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(()=>{ btn.textContent = "✓ Đã sao chép"; }).catch(()=>{ prompt("Sao chép:", txt); }); }
+function gbHienLink(p){
+  const el = $("gb-kq"); if(!p || !el) return;
+  const url = gbLink(p.g);
+  el.innerHTML = `<div class="qrbox" style="margin-top:14px;border:1px solid var(--line);border-radius:12px"><div id="qr"></div><div class="qrtext"><div class="t">${esc(p.t)}</div>
+    <p>${p.l.length ? "Lớp <b>" + esc(p.l.join(", ")) + "</b> · " : ""}${p.b.length} bài · ${p.h ? "hạn nộp <b>" + ngay(p.h) + "</b>" : "không đặt hạn"}</p>
+    <p>Chiếu mã QR trên lớp hoặc gửi tin nhắn vào nhóm Zalo của lớp.</p>
+    <button class="btn" id="gb-copy-tn">Sao chép tin nhắn Zalo</button> <button class="btn ghost" id="gb-copy">Sao chép link</button> <a class="btn ghost" style="text-decoration:none;display:inline-block" href="${esc(url)}" target="_blank" rel="noopener">Mở thử</a></div></div>`;
+  const ve = ()=>{ if(window.QRCode) new QRCode($("qr"), {text:url, width:280, height:280, correctLevel:QRCode.CorrectLevel.L}); else setTimeout(ve, 200); }; ve();
+  $("gb-copy").onclick = ()=> gbChep($("gb-copy"), url);
+  $("gb-copy-tn").onclick = ()=> gbChep($("gb-copy-tn"), gbTinNhan(p));
+  el.scrollIntoView({behavior:"smooth", block:"nearest"});
+}
+async function gbTheoDoi(p){
+  const box = $("gb-td"); if(!p || !box) return;
+  GB_KQ = null; if($("gb-kq")) $("gb-kq").innerHTML = "";
+  box.innerHTML = '<p class="msg">Đang tải kết quả các bài…</p>'; box.scrollIntoView({behavior:"smooth", block:"start"});
+  const lops = p.l, coLop = l => !lops.length || lops.includes(chuanLopQL(l));
+  const hs = {}, theo = (ten, lop)=>{ const k = chuanLopQL(lop) + "|" + gbKhongDau(ten); return hs[k] = hs[k] || {ten, lop:chuanLopQL(lop), o:{}}; };
+  let loi = "", coDS = false;
+  await Promise.all(p.b.map(async ([ma], j)=>{
+    try{
+      const rows = MA ? (await jsonp({action:"all", key:MA, quiz:ma})).rows : (await jsonp({action:"rank", quiz:ma})).rows;
+      rows.filter(r=> coLop(r.lop)).forEach(r=>{
+        const h = theo(r.name, r.lop);
+        if(r.t < p.c - 60000) return;   // nộp trước lúc giao: không tính cho phiếu này (vẫn đưa tên vào danh sách lớp)
+        const muon = !!(p.h && r.t > p.h), cu = h.o[j];
+        // ưu tiên lần nộp đúng hạn, rồi điểm cao nhất
+        if(!cu || (cu.muon && !muon) || (cu.muon === muon && r.score > cu.d)) h.o[j] = {d:r.score, t:r.t, muon};
+      });
+      if(MA) for(const l of (lops.length ? lops : [""])){
+        const d = await jsonp({action:"chuaNop", key:MA, quiz:ma, lop:l});
+        if(d.siSo) coDS = true;
+        (d.ds||[]).forEach(x=> theo(x.ten, x.lop));
+      }
+    }catch(e){ loi = String(e); }
+  }));
+  const n = p.b.length;
+  const ds = Object.values(hs).map(h=>({...h, xong: Object.keys(h.o).length}))
+    .sort((a,b)=> a.lop.localeCompare(b.lop) || a.xong - b.xong || a.ten.localeCompare(b.ten, "vi"));
+  const du = ds.filter(h=>h.xong===n).length, chua = ds.filter(h=>h.xong<n);
+  const soNop = p.b.map((x,j)=> ds.filter(h=>h.o[j]).length);
+  GB_TD = {p, ds};
+  box.innerHTML = `<h3 style="margin:18px 0 8px;font-size:16px;color:var(--deep)">Tiến độ: ${esc(p.t)}</h3>
+    ${loi ? `<p class="err">⚠ Một số bài không tải được: ${esc(loi)}</p>` : ""}
+    <div class="stats"><div class="stat"><b>${ds.length}</b><span>học sinh${coDS ? " trong danh sách lớp" : " đã từng nộp bài"}</span></div>
+      <div class="stat"><b style="color:#166534">${du}</b><span>hoàn thành cả ${n} bài</span></div>
+      <div class="stat"><b style="color:#991B1B">${chua.length}</b><span>chưa hoàn thành</span></div></div>
+    ${!MA ? '<p class="msg" style="font-size:13px">Đăng nhập mã giáo viên để thấy cả học sinh chưa nộp bài nào (đối chiếu danh sách lớp).</p>' : !coDS ? '<p class="msg" style="font-size:13px">Lớp chưa có danh sách trong trang tính DanhSachHS nên chỉ thấy học sinh đã nộp ít nhất một lần.</p>' : ""}
+    <div class="tbl"><table class="gb-mt"><thead><tr><th class="num">TT</th><th>Họ tên</th><th class="num">Lớp</th>${p.b.map((x,j)=>`<th class="num" title="${esc(x[2])}">Bài ${j+1}<br><span style="font-weight:400;font-size:12px">${soNop[j]} nộp</span></th>`).join("")}<th class="num">Xong</th></tr></thead><tbody>
+    ${ds.map((h,i)=>`<tr><td class="num">${i+1}</td><td>${esc(h.ten)}</td><td class="num">${esc(h.lop)}</td>${p.b.map((x,j)=>{ const o = h.o[j];
+        return o ? `<td class="o ${o.muon?'m':''}" title="Nộp ${ngay(o.t)}${o.muon?' (sau hạn)':''}">${o.d.toFixed(2)}${o.muon?'*':''}</td>` : '<td class="x">—</td>'; }).join("")}<td class="num"><b>${h.xong}/${n}</b></td></tr>`).join("") || `<tr><td colspan="${n+4}" class="msg" style="text-align:center;padding:16px">Chưa có học sinh nào nộp bài.</td></tr>`}
+    </tbody></table></div>
+    <p class="msg" style="font-size:12.5px">${p.b.map((x,j)=>`Bài ${j+1}: ${esc(x[2])}`).join(" · ")}. Ô ghi điểm cao nhất (ưu tiên lần nộp đúng hạn); dấu * = nộp sau hạn; — = chưa nộp kể từ lúc giao (${ngay(p.c)}).</p>
+    <button class="btn" id="gb-nhac" ${chua.length?'':'disabled'}>Sao chép danh sách nhắc nhở (Zalo)</button> <button class="btn ghost" id="gb-csv">Xuất Excel</button> <button class="btn ghost" id="gb-lai">Tải lại</button>`;
+  $("gb-lai").onclick = ()=> gbTheoDoi(p);
+  $("gb-csv").onclick = gbCSV;
+  $("gb-nhac").onclick = ()=> gbChep($("gb-nhac"), `⏰ Nhắc hoàn thành: ${p.t}${p.h ? " (hạn " + ngay(p.h) + ")" : ""}\n` +
+      chua.map((h,i)=>`${i+1}. ${h.ten} (${h.lop}) – còn ${p.b.map((x,j)=> h.o[j] ? "" : "bài " + (j+1)).filter(Boolean).join(", ")}`).join("\n") + `\n👉 ${gbLink(p.g)}`);
+}
+function gbCSV(){
+  if(!GB_TD) return; const {p, ds} = GB_TD;
+  const q = v => '"' + String(v==null?"":v).replace(/"/g,'""') + '"';
+  const head = ["TT","Họ tên","Lớp"].concat(p.b.map((x,j)=>"Bài " + (j+1) + ": " + x[2]), ["Số bài đã làm"]);
+  const lines = [head.map(q).join(",")].concat(ds.map((h,i)=>[i+1, h.ten, h.lop].concat(p.b.map((x,j)=> h.o[j] ? h.o[j].d.toFixed(2).replace(".",",") + (h.o[j].muon ? " (muộn)" : "") : ""), [h.xong + "/" + p.b.length]).map(q).join(",")));
+  const blob = new Blob(["﻿" + lines.join("\r\n")], {type:"text/csv;charset=utf-8"});
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
+  a.download = "GiaoBai_" + p.t.replace(/[^\p{L}\p{N}]+/gu,"_").slice(0,50) + ".csv";
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href), 2000);
+}
 /* ---------- sự kiện ---------- */
 $("btn-vao").onclick = vao;
 $("tim-bai").addEventListener("input", e=>{ TIM = e.target.value.trim(); veDanhSach(); });
 $("ma-gv").addEventListener("keydown", e=>{ if(e.key==="Enter") vao(); });
-document.querySelectorAll(".cn").forEach(el=> el.onclick = ()=>{ VIEW = el.dataset.v; ve(); });
+document.querySelectorAll(".cn").forEach(el=> el.onclick = ()=>{ const doi = (VIEW==="giaobai") !== (el.dataset.v==="giaobai"); VIEW = el.dataset.v; if(doi && BAI.length) veDanhSach(); ve(); });
 $("chon-cach").onchange = ve;
 $("nguon").onchange = async ()=>{
   NGUON = $("nguon").value; DANG_XEM = "";

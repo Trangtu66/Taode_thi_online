@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>Bài được giao</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lz-string/1.5.0/lz-string.min.js"></script>
+<script defer src="bieu_tuong.js"></script>
+<style>
+  :root{--paper:#F3F8FF;--line:#D9E4F5;--ink:#1F2A44;--soft:#5A6B85;--cel:#2F6FEB;--deep:#1D4ED8;--good:#16A34A;--warn:#B45309;--bad:#E5484D;--pale:#E8F0FE;--grad:linear-gradient(120deg,#2F6FEB 0%,#6D5DF6 55%,#10B3C6 100%)}
+  *{box-sizing:border-box}
+  body{margin:0;color:var(--ink);font-family:"Be Vietnam Pro","Segoe UI",Roboto,Arial,sans-serif;font-size:15px;background:radial-gradient(1200px 500px at 10% -10%,#DDEBFF 0%,rgba(221,235,255,0) 60%),#F3F8FF;background-attachment:fixed}
+  header.top{background:#1E40AF;color:#fff}
+  header.top .in{max-width:900px;margin:0 auto;padding:14px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+  .logo b{font-size:18px}.logo small{display:block;opacity:.85;font-size:12.5px}
+  .logo .dot{width:38px;height:38px;border-radius:10px;background:#fff;color:#1E40AF;display:grid;place-items:center;font-weight:800;font-size:18px}
+  .nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+  .nav a{color:#fff;text-decoration:none;padding:7px 11px;border-radius:8px;font-size:14px;opacity:.92}
+  .nav a:hover,.nav a.on{background:rgba(255,255,255,.16);opacity:1}
+  @media(max-width:640px){.nav{margin-left:0}}
+  .wrap{max-width:900px;margin:0 auto;padding:18px 16px 40px}
+  .hero{background:var(--grad);color:#fff;border-radius:16px;padding:18px 20px;margin-bottom:14px;box-shadow:0 10px 30px rgba(47,111,235,.25)}
+  .hero .eb{font-size:12.5px;text-transform:uppercase;letter-spacing:.5px;opacity:.9;margin:0 0 4px}
+  .hero h1{margin:0 0 6px;font-size:22px;font-weight:800;line-height:1.3}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .chip{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:5px 12px;font-size:13.5px}
+  .chip.het{background:#FEE2E2;color:#991B1B;border-color:#FECACA}
+  .card{background:#fff;border:1px solid #E3ECFA;border-radius:14px;padding:14px 16px;margin-bottom:14px;box-shadow:0 6px 22px rgba(47,111,235,.08)}
+  .ghi{white-space:pre-wrap;background:#FFFBEB;border-left:4px solid #F59E0B;border-radius:8px;padding:10px 12px;margin:0 0 14px}
+  .tien-do{display:flex;align-items:center;gap:12px;margin:0 0 6px;font-weight:700}
+  .thanh{flex:1;height:10px;background:var(--pale);border-radius:999px;overflow:hidden}
+  .thanh i{display:block;height:100%;background:var(--good);border-radius:999px;transition:width .3s}
+  .bai{display:flex;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+  .bai:first-of-type{border-top:0}
+  .so{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:var(--pale);color:var(--deep)}
+  .bai.xong .so{background:var(--good);color:#fff}
+  .nd{flex:1;min-width:0}
+  .nd .t{font-weight:700;line-height:1.35}
+  .tt{font-size:13.5px;margin-top:3px;color:var(--soft)}
+  .tt.ok{color:var(--good)} .tt.muon{color:var(--warn)}
+  .btn{display:inline-block;padding:10px 16px;border:0;border-radius:11px;background:var(--grad);color:#fff;font-size:14.5px;font-weight:600;cursor:pointer;font-family:inherit;text-decoration:none;white-space:nowrap;box-shadow:0 4px 14px rgba(47,111,235,.28)}
+  .btn.ghost{background:#fff;color:var(--deep);border:1.5px solid var(--line);box-shadow:none}
+  .btn:focus-visible{outline:3px solid #93C5FD;outline-offset:2px}
+  .msg{color:var(--soft)} .err{color:var(--bad)}
+  .chuc{background:#ECFDF5;border:1px solid #A7F3D0;color:#065F46;border-radius:12px;padding:12px 14px;margin:0 0 14px;font-weight:600}
+  .ds-giao a{display:block;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;margin-bottom:8px;text-decoration:none;color:var(--ink)}
+  .ds-giao a:hover{border-color:var(--cel)}
+  .ds-giao b{color:var(--deep)}
+  h2{font-size:15px;margin:0 0 10px;color:var(--deep);text-transform:uppercase;letter-spacing:.3px}
+  ol.hd{margin:0;padding-left:20px;line-height:1.7}
+  @media(max-width:520px){.bai{flex-wrap:wrap}.bai .btn{margin-left:46px}}
+</style>
+<link rel="stylesheet" href="menu_tro_choi.css?v=20261204c">
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="logo" href="index.html"><span class="dot">VT</span><span><b>Học tập trực tuyến</b><small>Trường THPT</small></span></a>
+  <nav class="nav" aria-label="Điều hướng chính">
+    <a href="index.html">Trang chủ</a><a href="giao_bai.html" class="on">Bài được giao</a><a href="luyen_thi.html">Luyện thi &amp; Bài tập</a><a href="huong_dan.html">Hướng dẫn</a>
+  </nav>
+</div></header>
+<div class="wrap" id="app"><span class="msg">Đang mở bài được giao…</span></div>
+<script>
+/* TRANG "BÀI ĐƯỢC GIAO" – học sinh mở link/QR giáo viên tạo ở trang Quản lý → "Giao bài luyện tập".
+   Nội dung phiếu giao nằm ngay trong link (?g=…, nén lz-string) nên không cần máy chủ; phiếu được nhớ trên máy
+   để lần sau mở giao_bai.html vẫn thấy. Trạng thái "đã làm" đọc từ bài làm trang lam_bai.html lưu trên máy (tdt_bailam_<mã bài>).
+   Cấu trúc phiếu: {v:1, t: tiêu đề, l: [lớp], h: hạn nộp (ms), n: ghi chú, c: lúc giao (ms), b: [[mã bài, link, tên]]} */
+const $ = id => document.getElementById(id);
+const esc = s => String(s==null?"":s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const KHO = "tdt_giao_bai", GIU_NGAY = 60;
+const THU = ["Chủ nhật","Thứ Hai","Thứ Ba","Thứ Tư","Thứ Năm","Thứ Sáu","Thứ Bảy"], p2 = n => String(n).padStart(2,"0");
+const ngan = t => { const d = new Date(t); return `${p2(d.getHours())}:${p2(d.getMinutes())} ngày ${p2(d.getDate())}/${p2(d.getMonth()+1)}`; };
+const gio = t => { const d = new Date(t); return `${p2(d.getHours())}:${p2(d.getMinutes())} ${THU[d.getDay()]}, ${p2(d.getDate())}/${p2(d.getMonth()+1)}`; };
+const soVN = x => Number(x).toFixed(2).replace(/\.?0+$/,"").replace(".", ",");
+
+function giaiMa(s){
+  try{
+    const p = JSON.parse(LZString.decompressFromEncodedURIComponent(s) || "null");
+    if(!p || !Array.isArray(p.b) || !p.b.length) return null;
+    p.b = p.b.filter(x=> Array.isArray(x) && x[0] && /^[\w.\-]+\.html$/.test(String(x[1]||"")));   // chỉ mở trang trong kho
+    return p.b.length ? p : null;
+  }catch(e){ return null; }
+}
+const maPhieu = p => String(p.c) + "|" + p.t;
+function dsLuu(){ try{ return JSON.parse(localStorage.getItem(KHO) || "[]"); }catch(e){ return []; } }
+function luuPhieu(p, g){
+  try{
+    const han = Date.now() - GIU_NGAY*864e5;
+    const ds = dsLuu().filter(x=> x.id !== maPhieu(p) && (x.h || x.c) > han);
+    ds.unshift({id: maPhieu(p), g, t: p.t, l: p.l, h: p.h, c: p.c, n: p.b.length});
+    localStorage.setItem(KHO, JSON.stringify(ds.slice(0, 30)));
+  }catch(e){}
+}
+function baiLam(ma){ try{ return JSON.parse(localStorage.getItem("tdt_bailam_" + String(ma).trim()) || "null"); }catch(e){ return null; } }
+function conLai(h){
+  const s = Math.floor((h - Date.now())/1000);
+  if(s <= 0) return "";
+  const d = Math.floor(s/86400), g = Math.floor(s%86400/3600), p = Math.floor(s%3600/60);
+  return d ? `còn ${d} ngày ${g} giờ` : g ? `còn ${g} giờ ${p} phút` : `còn ${Math.max(1,p)} phút`;
+}
+
+function vePhieu(p){
+  const het = p.h && Date.now() > p.h, cl = p.h ? conLai(p.h) : "";
+  let xong = 0;
+  const dong = p.b.map(([ma, link, ten], i)=>{
+    const bl = baiLam(ma);
+    // chỉ tính bài làm sau lúc giao (bài cùng tên làm từ trước không tính là đã làm bài được giao)
+    const ok = bl && bl.ts >= p.c - 60000, muon = ok && p.h && bl.ts > p.h;
+    if(ok) xong++;
+    const tt = ok ? `<div class="tt ${muon ? "muon" : "ok"}">${muon ? "Nộp sau hạn" : "Đã nộp"} lúc ${ngan(bl.ts)} · ${soVN(bl.diem)} điểm</div>`
+                  : `<div class="tt">${het ? "Chưa làm – đã quá hạn, em vẫn làm được (ghi là nộp sau hạn)" : "Chưa làm"}</div>`;
+    return `<div class="bai ${ok ? "xong" : ""}"><span class="so">${ok ? "✓" : i+1}</span>
+      <div class="nd"><div class="t">${esc(ten || ma)}</div>${tt}</div>
+      <a class="btn ${ok ? "ghost" : ""}" href="${esc(link)}">${ok ? "Xem lại / làm lại" : "Làm bài"}</a></div>`;
+  }).join("");
+  const n = p.b.length, pt = Math.round(xong*100/n);
+  $("app").innerHTML = `
+    <div class="hero"><p class="eb">Bài luyện tập được giao</p><h1>${esc(p.t || "Bài luyện tập")}</h1>
+      <div class="meta">${(p.l||[]).length ? `<span class="chip">Lớp ${esc(p.l.join(", "))}</span>` : ""}
+        <span class="chip">Giao lúc ${ngan(p.c)}</span>
+        ${p.h ? `<span class="chip ${het ? "het" : ""}">${het ? "Đã hết hạn" : "Hạn nộp"}: ${gio(p.h)}${cl ? " · " + cl : ""}</span>` : `<span class="chip">Không giới hạn thời gian</span>`}</div></div>
+    ${p.n ? `<div class="ghi">${esc(p.n)}</div>` : ""}
+    ${xong === n ? `<div class="chuc">Em đã hoàn thành cả ${n} bài. Có thể làm lại để củng cố; điểm mỗi lần nộp đều gửi về giáo viên.</div>` : ""}
+    <div class="card">
+      <div class="tien-do"><span>Đã làm ${xong}/${n} bài</span><span class="thanh" role="progressbar" aria-valuenow="${pt}" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ làm bài"><i style="width:${pt}%"></i></span></div>
+      ${dong}
+    </div>
+    <div class="card"><h2>Lưu ý</h2><ol class="hd">
+      <li>Làm lần lượt từng bài; mỗi bài chọn đúng <b>lớp</b> và nhập đủ <b>họ tên</b> như danh sách lớp.</li>
+      <li>Làm xong bấm <b>Nộp bài</b>, rồi quay lại trang này: bài đã nộp tự đánh dấu ✓.</li>
+      <li>Trạng thái ✓ lưu trên máy em đang dùng. Giáo viên xem kết quả trên hệ thống nên làm bằng máy khác vẫn được tính.</li>
+      <li>Mở lại trang này bất cứ lúc nào bằng link/QR giáo viên gửi hoặc mục <b>Bài được giao</b> ở trang chủ.</li></ol></div>
+    ${dsLuu().length > 1 ? `<p><a href="giao_bai.html">← Các phiếu giao bài khác trên máy này</a></p>` : ""}`;
+  document.title = (p.t || "Bài được giao") + " – Bài được giao";
+}
+
+function veDanhSach(){
+  const ds = dsLuu();
+  $("app").innerHTML = `<div class="hero"><p class="eb">Học sinh</p><h1>Bài được giao</h1><div>Các phiếu giao bài em đã mở trên máy này.</div></div>
+    <div class="card ds-giao">${ds.length ? ds.map(x=>{ const het = x.h && Date.now() > x.h;
+      return `<a href="giao_bai.html?g=${x.g}"><b>${esc(x.t)}</b><div class="tt">${(x.l||[]).length ? "Lớp " + esc(x.l.join(", ")) + " · " : ""}${x.n} bài · ${x.h ? (het ? "đã hết hạn " : "hạn ") + ngan(x.h) : "không giới hạn"}</div></a>`; }).join("")
+      : `<p class="msg" style="margin:0">Chưa có phiếu giao bài nào trên máy này. Em quét mã QR hoặc mở đường link giáo viên gửi qua Zalo để nhận bài.</p>`}</div>
+    <p><a href="luyen_thi.html">Tự chọn bài ôn luyện theo môn →</a></p>`;
+}
+
+function chay(){
+  const g = new URLSearchParams(location.search).get("g");
+  if(!g){ veDanhSach(); return; }
+  const p = giaiMa(g);
+  if(!p){ $("app").innerHTML = `<div class="card"><p class="err">Đường link giao bài bị lỗi hoặc không đầy đủ.</p><p>Em mở lại đúng link giáo viên gửi (sao chép trọn vẹn), hoặc quét lại mã QR.</p></div>`; return; }
+  luuPhieu(p, g); vePhieu(p);
+}
+chay();
+// Quay lại từ trang làm bài: vẽ lại để cập nhật dấu ✓; cập nhật thời gian còn lại mỗi phút
+window.addEventListener("pageshow", e=>{ if(e.persisted) chay(); });
+document.addEventListener("visibilitychange", ()=>{ if(!document.hidden) chay(); });
+setInterval(()=>{ if(!document.hidden) chay(); }, 60000);
+</script>
+<script src="dem_truy_cap.js"></script>
+</body>
+</html>
