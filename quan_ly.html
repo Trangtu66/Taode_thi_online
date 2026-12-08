@@ -99,6 +99,7 @@
   .lop.on{background:var(--cel);border-color:var(--cel);color:#fff}
   .stats{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
   .stat{border:1px solid var(--line);border-radius:10px;padding:8px 14px;min-width:120px;background:#fff}
+  .nhanh{color:#c00000;font-weight:700}.stat.canh b{color:#c00000}
   .stat b{display:block;font-size:21px;color:var(--deep)}.stat span{font-size:12px;color:var(--soft)}
   .tbl{overflow-x:auto}
   table{width:100%;border-collapse:collapse}
@@ -285,6 +286,10 @@ function jsonp(params){
 }
 function toan(el){ try{ if(window.renderMathInElement) renderMathInElement(el, {delimiters:[{left:"$",right:"$",display:false}], throwOnError:false}); }catch(e){} }
 const key = r => r.name.toLowerCase().normalize("NFC").replace(/\s+/g," ").trim() + "|" + r.lop;
+/* Lượt nộp quá nhanh (nghi biết đáp án trước): bài củng cố (cc_…) dưới 60 giây, các đề khác dưới 5 phút. */
+const nguongNhanh = () => /^cc_/.test(baiHienTai().link || "") ? 60 : 300;
+const nhanh = r => (r.timeUsed|0) < nguongNhanh();
+const tgNhanh = r => nhanh(r) ? `<span class="nhanh" title="Nộp quá nhanh (dưới ${nguongNhanh()} giây) – nên kiểm tra lại">⚠ ${tg(r.timeUsed)}</span>` : tg(r.timeUsed);
 const tg = s => { s = Math.max(0, s|0); return Math.floor(s/60) + " ph " + String(s%60).padStart(2,"0") + " s"; };
 const ngay = t => new Date(t).toLocaleString("vi-VN", {hour:"2-digit", minute:"2-digit", day:"2-digit", month:"2-digit"});
 function baiHienTai(){ return BAI.find(b=>b.ma===CHON) || {ten:CHON, ma:CHON}; }
@@ -447,8 +452,9 @@ function thongKe(list){
   return `<div class="stats">${[
     [list.length, $("chon-cach").value==="tatca" ? "lượt nộp" : "học sinh đã nộp"], [tb.toFixed(2), "điểm trung bình"],
     [Math.max(...sc).toFixed(2), "cao nhất"], [Math.min(...sc).toFixed(2), "thấp nhất"],
-    [Math.round(sc.filter(x=>x>=5).length*100/sc.length) + "%", "đạt từ 5 điểm"]
-  ].map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("")}</div>`;
+    [Math.round(sc.filter(x=>x>=5).length*100/sc.length) + "%", "đạt từ 5 điểm"],
+    [list.filter(nhanh).length, `nộp quá nhanh (dưới ${nguongNhanh()} giây)`, "canh"]
+  ].map(([b,s,c])=>`<div class="stat${c && b ? " " + c : ""}"><b>${b}</b><span>${s}</span></div>`).join("")}</div>`;
 }
 /* ---------- các màn hình ---------- */
 function ve(){
@@ -468,7 +474,7 @@ function ve(){
   if(VIEW==="xephang"){
     const md = ["1","2","3"];
     box.innerHTML = thongKe(LIST) + `<div class="tbl"><table class="rank-big"><thead><tr><th class="num">Hạng</th><th>Họ tên</th><th class="num">Lớp</th><th class="num">Điểm</th><th class="num hide">Thời gian làm</th></tr></thead><tbody>` +
-      LIST.map(r=>`<tr class="${r.hang<=3?'top'+r.hang:''}"><td class="num">${r.hang<=3?md[r.hang-1]:r.hang}</td><td>${esc(r.name)}</td><td class="num">${esc(r.lop)}</td><td class="num score">${r.score.toFixed(2)}</td><td class="num hide">${tg(r.timeUsed)}</td></tr>`).join("") + `</tbody></table></div>
+      LIST.map(r=>`<tr class="${r.hang<=3?'top'+r.hang:''}"><td class="num">${r.hang<=3?md[r.hang-1]:r.hang}</td><td>${esc(r.name)}</td><td class="num">${esc(r.lop)}</td><td class="num score">${r.score.toFixed(2)}</td><td class="num hide">${tgNhanh(r)}</td></tr>`).join("") + `</tbody></table></div>
       <div class="msg" style="font-size:12.5px;margin-top:8px">Điểm cao hơn xếp trên; bằng điểm thì ai làm nhanh hơn xếp trên. Tự cập nhật mỗi 20 giây.</div>`;
   } else if(VIEW==="chitiet"){
     const bands = [["< 3.5",0,3.5],["3.5 – < 5",3.5,5],["5 – < 6.5",5,6.5],["6.5 – < 8",6.5,8],["≥ 8",8,11]];
@@ -476,7 +482,7 @@ function ve(){
     box.innerHTML = thongKe(LIST) + `<div class="pho">${bands.map((b,i)=>`<div><i style="height:${Math.round(cnt[i]/mx*85)+2}px"></i><b>${cnt[i]}</b><br>${b[0]}</div>`).join("")}</div>
       <p class="msg" style="font-size:13px">${MA ? "Bấm vào tên một học sinh để xem đáp án từng câu." : "Đáp án từng câu chỉ hiện khi giáo viên đăng nhập."}</p>
       <div class="tbl"><table><thead><tr><th class="num">Hạng</th><th>Họ tên</th><th class="num">Lớp</th><th class="num">Điểm</th><th class="num">Thời gian</th><th class="num">Nộp lúc</th><th class="num">Lần làm</th><th>Điểm từng phần</th></tr></thead><tbody>` +
-      LIST.map((r,i)=>`<tr class="hs" data-i="${i}"><td class="num"><b>${r.hang}</b></td><td>${esc(r.name)}${r.auto?' <span class="msg">(hết giờ)</span>':''}</td><td class="num">${esc(r.lop)}</td><td class="num"><b>${r.score.toFixed(2)}</b></td><td class="num">${tg(r.timeUsed)}</td><td class="num">${ngay(r.t)}</td><td class="num">${r.lan}/${r.soLan}</td><td>${esc(r.parts)}</td></tr>`).join("") + `</tbody></table></div>`;
+      LIST.map((r,i)=>`<tr class="hs" data-i="${i}"><td class="num"><b>${r.hang}</b></td><td>${esc(r.name)}${r.auto?' <span class="msg">(hết giờ)</span>':''}</td><td class="num">${esc(r.lop)}</td><td class="num"><b>${r.score.toFixed(2)}</b></td><td class="num">${tgNhanh(r)}</td><td class="num">${ngay(r.t)}</td><td class="num">${r.lan}/${r.soLan}</td><td>${esc(r.parts)}</td></tr>`).join("") + `</tbody></table></div>`;
     document.querySelectorAll("tr.hs").forEach(tr=> tr.onclick = ()=>{
       const nx = tr.nextElementSibling;
       if(nx && nx.classList.contains("ct")){ nx.remove(); return; }

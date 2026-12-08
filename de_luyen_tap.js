@@ -910,5 +910,383 @@ window.DE_LUYEN_TAP = [
   ],
   "link": "kt11c5_104.html",
   "word": "mon/toan/trac_nghiem/lop11/kt11c5_104.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 1. Mệnh đề",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 1. Mệnh đề",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b1.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b1.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 2. Tập hợp và các phép toán trên tập hợp",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 2. Tập hợp và các phép toán trên tập hợp",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b2.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b2.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 3. Bất phương trình bậc nhất hai ẩn",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 3. Bất phương trình bậc nhất hai ẩn",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b3.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b3.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 4. Hệ bất phương trình bậc nhất hai ẩn",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 4. Hệ bất phương trình bậc nhất hai ẩn",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b4.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b4.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 5. Giá trị lượng giác của một góc từ 0° đến 180°",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 5. Giá trị lượng giác của một góc từ 0° đến 180°",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b5.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b5.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 6. Hệ thức lượng trong tam giác",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 6. Hệ thức lượng trong tam giác",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b6.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b6.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 7. Các khái niệm mở đầu",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 7. Các khái niệm mở đầu",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b7.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b7.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 8. Tổng và hiệu của hai vectơ",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 8. Tổng và hiệu của hai vectơ",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b8.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b8.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 9. Tích của một vectơ với một số",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 9. Tích của một vectơ với một số",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b9.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b9.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 10. Vectơ trong mặt phẳng toạ độ",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 10. Vectơ trong mặt phẳng toạ độ",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b10.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b10.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 11. Tích vô hướng của hai vectơ",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 11. Tích vô hướng của hai vectơ",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b11.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b11.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 12. Số gần đúng và sai số",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 12. Số gần đúng và sai số",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b12.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b12.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 13. Các số đặc trưng đo xu thế trung tâm",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 13. Các số đặc trưng đo xu thế trung tâm",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b13.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b13.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 14. Các số đặc trưng đo độ phân tán",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 14. Các số đặc trưng đo độ phân tán",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b14.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b14.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 15. Hàm số",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 15. Hàm số",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b15.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b15.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 16. Hàm số bậc hai",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 16. Hàm số bậc hai",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b16.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b16.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 17. Dấu của tam thức bậc hai",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 17. Dấu của tam thức bậc hai",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b17.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b17.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 18. Phương trình quy về phương trình bậc hai",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 18. Phương trình quy về phương trình bậc hai",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b18.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b18.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 19. Phương trình đường thẳng",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 19. Phương trình đường thẳng",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b19.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b19.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 20. Vị trí tương đối giữa hai đường thẳng. Góc và khoảng cách",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 20. Vị trí tương đối giữa hai đường thẳng. Góc và khoảng cách",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b20.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b20.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 21. Đường tròn trong mặt phẳng toạ độ",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 21. Đường tròn trong mặt phẳng toạ độ",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b21.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b21.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 22. Ba đường conic",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 22. Ba đường conic",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b22.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b22.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 23. Quy tắc đếm",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 23. Quy tắc đếm",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b23.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b23.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 24. Hoán vị, chỉnh hợp và tổ hợp",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 24. Hoán vị, chỉnh hợp và tổ hợp",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b24.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b24.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 25. Nhị thức Newton",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 25. Nhị thức Newton",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b25.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b25.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 26. Biến cố và định nghĩa cổ điển của xác suất",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 26. Biến cố và định nghĩa cổ điển của xác suất",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b26.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b26.docx"
+ },
+ {
+  "khu": "totnghiep",
+  "khoi": 10,
+  "ten": "Bài 27. Thực hành tính xác suất theo định nghĩa cổ điển",
+  "tieu_de": "Luyện đề cấu trúc TN THPT – Toán 10 – Bài 27. Thực hành tính xác suất theo định nghĩa cổ điển",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "tnb10_b27.html",
+  "word": "mon/toan/trac_nghiem/lop10/tnb10_b27.docx"
  }
 ];
