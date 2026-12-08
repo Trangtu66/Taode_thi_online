@@ -3423,6 +3423,52 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai20_t11.html>
 
+### Toán 11 – Bài 21. Phương trình, bất phương trình mũ và lôgarit *(Tiết 60–61)*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>BÀI 21<br/>PT, BPT mũ<br/>và lôgarit"]:::root
+    G --> A["① Phương trình mũ"]:::n1
+    G --> B["② Phương trình lôgarit"]:::n2
+    G --> C["③ Bất phương trình mũ"]:::n3
+    G --> D["④ Bất phương trình lôgarit"]:::n4
+
+    A --> A1["★ aˣ = b: b > 0 ⇒ x = logₐb"]:::l1
+    A --> A2["b ≤ 0: vô nghiệm"]:::l1
+    A --> A3["Cùng cơ số: aᵘ = aᵛ ⇔ u = v"]:::l1
+    A --> A4["Lôgarit hoá hai vế"]:::l1
+
+    B --> B1["★ logₐx = b ⇔ x = aᵇ"]:::l2
+    B --> B2["Đặt điều kiện trước"]:::l2
+    B --> B3["logₐu = logₐv ⇔ u = v (u, v > 0)"]:::l2
+    B --> B4["Thử lại điều kiện"]:::l2
+
+    C --> C1["★ a > 1: aᵘ > aᵛ ⇔ u > v"]:::l3
+    C --> C2["0 < a < 1: đổi chiều"]:::l3
+    C --> C3["aˣ > b, b ≤ 0: S = ℝ"]:::l3
+    C --> C4["Xem đồ thị y = aˣ, y = b"]:::l3
+
+    D --> D1["★ a > 1: logₐu > logₐv ⇔ u > v > 0"]:::l4
+    D --> D2["0 < a < 1: 0 < u < v"]:::l4
+    D --> D3["Kết hợp điều kiện"]:::l4
+    D --> D4["Ô tô, áp suất, lãi kép"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai21_t11.html>
+
 
 ### Toán 11 – Chuyên đề 1, Bài 5. Phép dời hình *(Tiết 9 (chuyên đề))*
 
