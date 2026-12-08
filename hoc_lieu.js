@@ -6918,6 +6918,20 @@ window.HOC_LIEU = [
 "tenMon": "Toán",
 "loai": "khbd",
 "khoi": 11,
+"ten": "Bài tập cuối chương VI",
+"file": "KHBD_TOAN11_BaiTapCuoiChuong6_T62.docx",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_BaiTapCuoiChuong6_T62.docx",
+"kb": 644,
+"ngay": "2026-12-09",
+"nhom": "toan|11|btcc|6",
+"bai": "Bài tập cuối chương VI",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
 "ten": "Bài tập cuối chuyên đề 1",
 "file": "KHBD_TOAN11_BaiTapCuoiChuyenDe1_T13.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_BaiTapCuoiChuyenDe1_T13.docx",
@@ -7513,6 +7527,20 @@ window.HOC_LIEU = [
 "ngay": "2026-10-15",
 "nhom": "toan|11|btcc|5",
 "bai": "Bài tập cuối chương V",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
+"ten": "Sơ đồ tư duy – Bài tập cuối chương VI",
+"file": "SoDoTuDuy_TOAN11_BaiTapCuoiChuong6_T62.png",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_BaiTapCuoiChuong6_T62.png",
+"kb": 357,
+"ngay": "2026-12-09",
+"nhom": "toan|11|btcc|6",
+"bai": "Bài tập cuối chương VI",
 "nhan": ""
 },
 {
