@@ -3377,6 +3377,52 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai19_t11.html>
 
+### Toán 11 – Bài 20. Hàm số mũ và hàm số lôgarit *(Tiết 59)*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>BÀI 20<br/>Hàm số mũ<br/>và hàm số lôgarit"]:::root
+    G --> A["① Hàm số mũ y = aˣ"]:::n1
+    G --> B["② Hàm số lôgarit y = logₐx"]:::n2
+    G --> C["③ Tính chất"]:::n3
+    G --> D["④ Vẽ đồ thị – ứng dụng"]:::n4
+
+    A --> A1["★ 0 < a ≠ 1"]:::l1
+    A --> A2["Tập xác định ℝ"]:::l1
+    A --> A3["Tập giá trị (0; +∞)"]:::l1
+    A --> A4["Qua (0; 1), (1; a)"]:::l1
+
+    B --> B1["★ 0 < a ≠ 1"]:::l2
+    B --> B2["Tập xác định (0; +∞)"]:::l2
+    B --> B3["Tập giá trị ℝ"]:::l2
+    B --> B4["Qua (1; 0), (a; 1)"]:::l2
+
+    C --> C1["★ a > 1: đồng biến"]:::l3
+    C --> C2["0 < a < 1: nghịch biến"]:::l3
+    C --> C3["Liên tục trên tập xác định"]:::l3
+    C --> C4["Đồ thị trên Ox / bên phải Oy"]:::l3
+
+    D --> D1["Lập bảng giá trị, nối điểm"]:::l4
+    D --> D2["GeoGebra: đổi cơ số a"]:::l4
+    D --> D3["Dân số A = Peʳᵗ"]:::l4
+    D --> D4["Phân rã, trí nhớ M(t)"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai20_t11.html>
+
 
 ### Toán 11 – Chuyên đề 1, Bài 5. Phép dời hình *(Tiết 9 (chuyên đề))*
 
