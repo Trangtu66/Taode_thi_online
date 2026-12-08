@@ -6708,6 +6708,20 @@ window.HOC_LIEU = [
 "tenMon": "Toán",
 "loai": "khbd",
 "khoi": 11,
+"ten": "Bài 20. Hàm số mũ và hàm số lôgarit",
+"file": "KHBD_TOAN11_Bai20_HamSoMuHamSoLogarit_T59.docx",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_Bai20_HamSoMuHamSoLogarit_T59.docx",
+"kb": 1051,
+"ngay": "2026-12-08",
+"nhom": "toan|11|bai|20",
+"bai": "Bài 20. Hàm số mũ và hàm số lôgarit",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
 "ten": "Bài 2. Công thức lượng giác",
 "file": "KHBD_TOAN11_Bai2_CongThucLuongGiac_T4-5.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_Bai2_CongThucLuongGiac_T4-5.docx",
@@ -7275,6 +7289,20 @@ window.HOC_LIEU = [
 "ngay": "2026-10-08",
 "nhom": "toan|11|bai|1",
 "bai": "Bài 1. Giá trị lượng giác của góc lượng giác",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
+"ten": "Sơ đồ tư duy – Bài 20. Hàm số mũ và hàm số lôgarit",
+"file": "SoDoTuDuy_TOAN11_Bai20_HamSoMuHamSoLogarit_T59.png",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_Bai20_HamSoMuHamSoLogarit_T59.png",
+"kb": 319,
+"ngay": "2026-12-08",
+"nhom": "toan|11|bai|20",
+"bai": "Bài 20. Hàm số mũ và hàm số lôgarit",
 "nhan": ""
 },
 {
