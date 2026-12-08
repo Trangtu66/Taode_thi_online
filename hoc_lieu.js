@@ -6722,6 +6722,20 @@ window.HOC_LIEU = [
 "tenMon": "Toán",
 "loai": "khbd",
 "khoi": 11,
+"ten": "Bài 21. Phương trình, bất phương trình mũ và lôgarit",
+"file": "KHBD_TOAN11_Bai21_PhuongTrinhBatPhuongTrinhMuLogarit_T60-61.docx",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_Bai21_PhuongTrinhBatPhuongTrinhMuLogarit_T60-61.docx",
+"kb": 900,
+"ngay": "2026-12-08",
+"nhom": "toan|11|bai|21",
+"bai": "Bài 21. Phương trình, bất phương trình mũ và lôgarit",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
 "ten": "Bài 2. Công thức lượng giác",
 "file": "KHBD_TOAN11_Bai2_CongThucLuongGiac_T4-5.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_Bai2_CongThucLuongGiac_T4-5.docx",
@@ -7303,6 +7317,20 @@ window.HOC_LIEU = [
 "ngay": "2026-12-08",
 "nhom": "toan|11|bai|20",
 "bai": "Bài 20. Hàm số mũ và hàm số lôgarit",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
+"ten": "Sơ đồ tư duy – Bài 21. Phương trình, bất phương trình mũ và lôgarit",
+"file": "SoDoTuDuy_TOAN11_Bai21_PhuongTrinhBatPhuongTrinhMuLogarit_T60-61.png",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_Bai21_PhuongTrinhBatPhuongTrinhMuLogarit_T60-61.png",
+"kb": 332,
+"ngay": "2026-12-08",
+"nhom": "toan|11|bai|21",
+"bai": "Bài 21. Phương trình, bất phương trình mũ và lôgarit",
 "nhan": ""
 },
 {
