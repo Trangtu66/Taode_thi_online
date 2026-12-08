@@ -32,6 +32,7 @@
   .tab b { display:block; color:var(--blue); font-size:1.05rem; }
   .tab small { color:var(--muted); }
   .tab.on { border-color:var(--blue); box-shadow:inset 0 -3px 0 var(--blue); }
+  .tab.tn b { color:var(--red); } .tab.tn.on { border-color:var(--red); box-shadow:inset 0 -3px 0 var(--red); }
   .tab:focus-visible, .btn:focus-visible, .khoi button:focus-visible { outline:2px solid var(--blue); outline-offset:2px; }
   .khoi { display:flex; gap:.4rem; margin:.2rem 0 1rem; flex-wrap:wrap; }
   .khoi button { border:1px solid var(--line); background:#fff; border-radius:999px; padding:.35rem .9rem; cursor:pointer; font:inherit; }
@@ -67,33 +68,42 @@
   <p>Trường THPT – Tổ Toán</p>
 </header>
 <div class="wrap">
-  <div class="tabs" role="tablist">
-    <button class="tab" data-k="bai" role="tab"><b>📚 Tự luyện theo bài học</b><small>Củng cố 7 câu cuối tiết · Luyện tập 3 dạng 25 phút</small></button>
-    <button class="tab" data-k="chuong" role="tab"><b>🗂️ Ôn tập theo chương</b><small>Đề 45 phút theo ma trận của tổ</small></button>
-    <button class="tab" data-k="dinhky" role="tab"><b>⏱️ Kiểm tra định kỳ</b><small>Đề 90 phút: 12 – 4 – 6 câu</small></button>
-    <button class="tab" data-k="totnghiep" role="tab"><b>🎓 Ôn thi tốt nghiệp THPT</b><small>Đề chính thức, đề theo cấu trúc Bộ</small></button>
+  <div class="tabs khoi-chinh" role="tablist" aria-label="Chọn khối lớp">
+    <button class="tab" data-c="10" role="tab"><b>📘 Toán 10</b><small id="dem-10"></small></button>
+    <button class="tab" data-c="11" role="tab"><b>📗 Toán 11</b><small id="dem-11"></small></button>
+    <button class="tab" data-c="12" role="tab"><b>📙 Toán 12</b><small id="dem-12"></small></button>
+    <button class="tab tn" data-c="tn" role="tab"><b>🎓 Ôn thi tốt nghiệp THPT</b><small id="dem-tn"></small></button>
   </div>
-  <div class="khoi" id="khoi"></div>
+  <div class="khoi" id="muc" role="tablist" aria-label="Chọn loại đề"></div>
   <div class="intro" id="intro"></div>
   <div class="list" id="list"></div>
 </div>
 <footer>
-  Mỗi lần mở đề, hệ thống <b>trộn ngẫu nhiên</b> thứ tự câu hỏi (cả 3 phần) và thứ tự phương án A–D cho từng học sinh; bài được chấm tự động theo thang 10
-  (Phần II chấm lũy tiến như đề của Bộ) và hiện lời giải chi tiết sau khi nộp.<br>
+  Mỗi lần mở đề, hệ thống <b>trộn ngẫu nhiên</b> thứ tự câu hỏi và thứ tự phương án A–D cho từng học sinh; bài được chấm tự động theo thang 10.
+  Phần II (đúng sai) của bài củng cố, đề luyện theo bài và đề ôn thi tốt nghiệp chấm theo bậc như đề của Bộ; các đề khác chấm theo từng ý.
+  Đáp án, lời giải chi tiết hiện khi giáo viên mở đáp án.<br>
   <b>Năng lực số (Phụ lục 1): 5.2.NC1b; 2.5.NC1a</b> – Sử dụng hệ thống luyện tập trực tuyến do giáo viên/tổ chuyên môn tổ chức để củng cố nội dung bài học,
   nhận phản hồi và tự đánh giá kết quả; thực hiện đúng quy tắc an toàn, bảo mật và trung thực trong môi trường số.
 </footer>
 <script>
+/* Trang luyện tập tách theo khối: chọn Toán 10 / 11 / 12 rồi chọn loại đề; mục Ôn thi tốt nghiệp THPT để riêng.
+   Đường dẫn: luyen_tap.html#10-bai, #11-theobai, #12-dinhky, #tn … (vẫn nhận các đường dẫn cũ #bai, #chuong, #dinhky, #totnghiep). */
+const MUC = [
+  ["bai", "📚 Tự luyện theo bài học"], ["theobai", "📝 Luyện đề theo bài (12 – 4 – 6)"],
+  ["chuong", "🗂️ Ôn tập theo chương"], ["dinhky", "⏱️ Kiểm tra định kỳ"]
+];
 const INTRO = {
   bai: "Sau mỗi bài học: làm <b>bài củng cố</b> (7 câu, 7 phút) ngay trên lớp, rồi làm <b>đề luyện tập 3 dạng</b> (10 câu, 25 phút) ở nhà: nhiều lựa chọn, đúng sai, trả lời ngắn.",
+  theobai: "Mỗi bài học một đề <b>90 phút</b> theo cấu trúc đề thi tốt nghiệp THPT: 12 câu nhiều lựa chọn, 4 câu đúng sai (chấm theo bậc của Bộ), 6 câu trả lời ngắn. "
+         + "Câu đúng sai, trả lời ngắn soạn theo Sách bài tập, đáp án đã kiểm tra.",
   chuong: "Đề ôn tập chương <b>45 phút</b>: 6 câu nhiều lựa chọn, 2 câu đúng sai, 3 câu trả lời ngắn – phân bổ theo ma trận và bảng đặc tả của tổ Toán.",
-  dinhky: "Đề ôn tập kiểm tra giữa kỳ, cuối kỳ <b>90 phút</b> đúng cấu trúc của Bộ: 12 câu nhiều lựa chọn, 4 câu đúng sai, 6 câu trả lời ngắn. "
-        + "Đây là đề luyện tập; đề kiểm tra chính thức không đăng công khai.",
+  dinhky: "Đề ôn tập kiểm tra giữa kỳ, cuối kỳ <b>90 phút</b> theo ma trận của tổ. Đây là đề luyện tập; đề kiểm tra chính thức không đăng công khai.",
   totnghiep: "Luyện đề thi tốt nghiệp THPT <b>90 phút</b>: đề chính thức của Bộ GD&ĐT và đề theo cấu trúc mới. Làm trong thời gian thật để quen áp lực phòng thi."
 };
-const NHAN = {bai: "3 DẠNG", chuong: "ÔN CHƯƠNG", dinhky: "90 PHÚT", totnghiep: "ĐỀ THI TN"};
+const NHAN = {bai: "3 DẠNG", theobai: "THEO BÀI", chuong: "ÔN CHƯƠNG", dinhky: "90 PHÚT", totnghiep: "ĐỀ THI TN"};
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const soBai = t => { const m = /Bài\s+(\d+)/.exec(t || ""); return m ? +m[1] : 999; };
 function items(khu) {
   const de = (window.DE_LUYEN_TAP || []).filter(d => d.khu === khu).map(d => ({...d, loai: "lt"}));
   if (khu !== "bai") return de;
@@ -102,23 +112,46 @@ function items(khu) {
     .map(b => ({khu: "bai", khoi: b.khoi, ten: b.ten, tieu_de: b.ma, phut: 7, cau: [6, 1, 0], link: b.link, loai: "cc"}));
   return cc.concat(de);
 }
-let KHU = "bai", KHOI = 0;
-function ve() {
-  document.querySelectorAll(".tab").forEach(t => { const on = t.dataset.k === KHU; t.classList.toggle("on", on); t.setAttribute("aria-selected", on); });
-  const all = items(KHU), khois = [...new Set(all.map(d => d.khoi))].sort();
-  if (KHOI && !khois.includes(KHOI)) KHOI = 0;
-  $("khoi").innerHTML = [0, ...khois].map(k => `<button class="${k === KHOI ? "on" : ""}" data-k="${k}">${k ? "Toán " + k : "Tất cả"}</button>`).join("");
-  $("khoi").querySelectorAll("button").forEach(b => b.onclick = () => { KHOI = +b.dataset.k; ve(); });
-  $("intro").innerHTML = INTRO[KHU];
-  const ds = all.filter(d => !KHOI || d.khoi === KHOI).sort((a, b) => a.khoi - b.khoi || (a.loai === b.loai ? 0 : a.loai === "cc" ? -1 : 1));
-  $("list").innerHTML = ds.length ? ds.map(d => `<div class="card"><div class="txt">
+let CHON = "10", KHU = "bai";
+try { const k = localStorage.getItem("lt_khoi"); if (/^(10|11|12|tn)$/.test(k)) CHON = k; } catch (e) {}
+function the(d) {
+  return `<div class="card"><div class="txt">
       <div class="ten"><span class="tag ${d.loai === "cc" ? "t-cc" : "t-lt"}">${d.loai === "cc" ? "CỦNG CỐ" : NHAN[d.khu]}</span>Toán ${d.khoi} · ${esc(d.ten)}</div>
       <div class="meta">${d.phut} phút · ${d.cau[0]} câu nhiều lựa chọn · ${d.cau[1]} câu đúng sai${d.cau[2] ? " · " + d.cau[2] + " câu trả lời ngắn" : ""}</div></div>
-      <div class="btns"><a class="btn go" href="${esc(d.link)}">Làm bài</a></div></div>`).join("")
-    : `<div class="empty">Chưa có đề cho mục này. Tổ Toán đang cập nhật theo ma trận.</div>`;
+      <div class="btns"><a class="btn go" href="${esc(d.link)}">Làm bài</a></div></div>`;
 }
-document.querySelectorAll(".tab").forEach(t => t.onclick = () => { KHU = t.dataset.k; history.replaceState(null, "", "#" + KHU); ve(); });
-function theoHash() { const h = location.hash.slice(1); if (INTRO[h]) KHU = h; ve(); }
+function ve() {
+  const k = +CHON, tn = CHON === "tn";
+  ["10", "11", "12"].forEach(c => { const n = MUC.reduce((s, [m]) => s + items(m).filter(d => d.khoi === +c).length, 0); $("dem-" + c).textContent = n + " bài, đề luyện tập"; });
+  $("dem-tn").textContent = items("totnghiep").length + " đề thi chính thức, đề theo cấu trúc Bộ";
+  document.querySelectorAll(".khoi-chinh .tab").forEach(t => { const on = t.dataset.c === CHON; t.classList.toggle("on", on); t.setAttribute("aria-selected", on); });
+  let ds;
+  if (tn) {
+    $("muc").innerHTML = ""; $("intro").innerHTML = INTRO.totnghiep;
+    ds = items("totnghiep").sort((a, b) => b.khoi - a.khoi);
+  } else {
+    const co = MUC.filter(([m]) => items(m).some(d => d.khoi === k));
+    if (!co.some(([m]) => m === KHU)) KHU = co.length ? co[0][0] : "bai";
+    $("muc").innerHTML = co.map(([m, ten]) => `<button class="${m === KHU ? "on" : ""}" data-m="${m}" role="tab" aria-selected="${m === KHU}">${ten} (${items(m).filter(d => d.khoi === k).length})</button>`).join("");
+    $("muc").querySelectorAll("button").forEach(b => b.onclick = () => { KHU = b.dataset.m; luu(); ve(); });
+    $("intro").innerHTML = INTRO[KHU];
+    ds = items(KHU).filter(d => d.khoi === k).sort((a, b) => soBai(a.ten) - soBai(b.ten) || (a.loai === b.loai ? 0 : a.loai === "cc" ? -1 : 1));
+  }
+  $("list").innerHTML = ds.length ? ds.map(the).join("") : `<div class="empty">Chưa có đề cho mục này. Tổ Toán đang cập nhật theo ma trận.</div>`;
+}
+function luu() {
+  try { localStorage.setItem("lt_khoi", CHON); } catch (e) {}
+  history.replaceState(null, "", "#" + (CHON === "tn" ? "tn" : CHON + "-" + KHU));
+}
+document.querySelectorAll(".khoi-chinh .tab").forEach(t => t.onclick = () => { CHON = t.dataset.c; luu(); ve(); });
+function theoHash() {
+  const h = location.hash.slice(1);
+  let m;
+  if (h === "tn" || h === "totnghiep") CHON = "tn";
+  else if ((m = /^(10|11|12)(?:-(\w+))?$/.exec(h))) { CHON = m[1]; if (m[2] && INTRO[m[2]]) KHU = m[2]; }
+  else if (INTRO[h]) { KHU = h; if (CHON === "tn") CHON = "10"; }
+  ve();
+}
 window.addEventListener("hashchange", theoHash);
 theoHash();
 </script>

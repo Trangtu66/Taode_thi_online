@@ -114,15 +114,17 @@ function veVan() {
     + `<div class="note">Bản demo do Tổ Toán dựng để minh hoạ hệ thống; nội dung câu hỏi, ma trận cần Tổ Ngữ văn thẩm định trước khi dùng chính thức.</div>`;
 }
 function veToan() {
+  /* Tách theo khối (Toán 10, 11, 12) và mục Ôn thi tốt nghiệp THPT riêng – trỏ tới luyen_tap.html#<khối>-bai, #tn */
   const de = window.DE_LUYEN_TAP || [], cc = (window.DANH_SACH_BAI || []).filter(b => /^cc_/.test(b.link || ""));
-  const dem = k => de.filter(d => d.khu === k).length;
+  const dem = (k, khu) => de.filter(d => d.khoi === k && d.khu === khu).length;
   const the = (tieu_de, mota, so, link, nut) => `<div class="card"><h3>${tieu_de}</h3><p>${mota}</p><div class="so">${so}</div>
       <a class="btn go toan" href="${link}">${nut}</a></div>`;
+  const khoi = (k, icon) => the(`${icon} Toán ${k}`, "Củng cố cuối tiết, luyện đề theo bài (12 – 4 – 6), ôn tập chương, kiểm tra định kỳ.",
+      `${cc.filter(b => b.khoi === k).length} bài củng cố · ${dem(k, "theobai")} đề theo bài · ${dem(k, "chuong") + dem(k, "dinhky") + dem(k, "bai")} đề ôn tập, kiểm tra`,
+      `luyen_tap.html#${k}-bai`, `Vào Toán ${k}`);
   return `<h2 class="muc" style="color:var(--blue)">LUYỆN TẬP TOÁN THEO CẤU TRÚC MỚI (3 dạng thức)</h2><div class="grid">`
-    + the("📚 Tự luyện theo bài học", "Củng cố cuối tiết và đề luyện tập 3 dạng 25 phút.", `${cc.length} bài củng cố · ${dem("bai")} đề 3 dạng`, "luyen_tap.html#bai", "Vào luyện tập")
-    + the("🗂️ Ôn tập theo chương", "Đề 45 phút theo ma trận của tổ Toán.", `${dem("chuong")} đề`, "luyen_tap.html#chuong", "Vào ôn chương")
-    + the("⏱️ Kiểm tra định kỳ", "Đề ôn 90 phút: 12 – 4 – 6 câu.", `${dem("dinhky")} đề`, "luyen_tap.html#dinhky", "Thử sức ngay")
-    + the("🎓 Ôn thi tốt nghiệp THPT", "Đề chính thức và đề theo cấu trúc của Bộ.", `${dem("totnghiep")} đề`, "luyen_tap.html#totnghiep", "Luyện đề")
+    + khoi(10, "📘") + khoi(11, "📗") + khoi(12, "📙")
+    + the("🎓 Ôn thi tốt nghiệp THPT", "Đề chính thức và đề theo cấu trúc của Bộ, 90 phút.", `${de.filter(d => d.khu === "totnghiep").length} đề`, "luyen_tap.html#tn", "Luyện đề")
     + `</div>`;
 }
 const KHAC = window.MON_DEMO || {};
