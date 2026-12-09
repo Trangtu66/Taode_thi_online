@@ -7187,8 +7187,8 @@ window.HOC_LIEU = [
 "ten": "Ôn tập cuối học kì I",
 "file": "KHBD_TOAN11_OnTapCuoiKi1_T48-49.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_OnTapCuoiKi1_T48-49.docx",
-"kb": 360,
-"ngay": "2026-11-14",
+"kb": 504,
+"ngay": "2026-12-09",
 "nhom": "toan|11|otck|1",
 "bai": "Ôn tập cuối học kì I",
 "nhan": ""
