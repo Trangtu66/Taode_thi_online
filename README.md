@@ -3561,6 +3561,52 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai22_t11.html>
 
+### Toán 11 – Bài 23. Đường thẳng vuông góc với mặt phẳng *(Tiết 65–67)*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>BÀI 23<br/>Đường thẳng vuông góc<br/>với mặt phẳng"]:::root
+    G --> A["① Định nghĩa, điều kiện"]:::n1
+    G --> B["② Tính chất"]:::n2
+    G --> C["③ Song song – vuông góc"]:::n3
+    G --> D["④ Chứng minh, vận dụng"]:::n4
+
+    A --> A1["★ Δ ⊥ (P): Δ ⊥ mọi đường thẳng của (P)"]:::l1
+    A --> A2["★ Δ ⊥ a, Δ ⊥ b; a, b cắt nhau ⊂ (P)"]:::l1
+    A --> A3["Δ ⊥ (P) thì Δ cắt (P)"]:::l1
+    A --> A4["Cột treo quần áo, dây dọi"]:::l1
+
+    B --> B1["Duy nhất mặt phẳng qua O, ⊥ Δ"]:::l2
+    B --> B2["Duy nhất đường thẳng qua O, ⊥ (P)"]:::l2
+    B --> B3["Mặt phẳng trung trực của AB"]:::l2
+    B --> B4["Tập hợp điểm cách đều A, B"]:::l2
+
+    C --> C1["a ⊥ (P), b // a ⇒ b ⊥ (P)"]:::l3
+    C --> C2["★ a, b phân biệt ⊥ (P) ⇒ a // b"]:::l3
+    C --> C3["Δ ⊥ (P), (Q) // (P) ⇒ Δ ⊥ (Q)"]:::l3
+    C --> C4["a // (P), Δ ⊥ (P) ⇒ Δ ⊥ a"]:::l3
+
+    D --> D1["SA ⊥ đáy ⇒ SA ⊥ mọi cạnh đáy"]:::l4
+    D --> D2["BC ⊥ AB, BC ⊥ SA ⇒ BC ⊥ (SAB)"]:::l4
+    D --> D3["GeoGebra 3D kiểm chứng"]:::l4
+    D --> D4["Tháp Pisa, cột bóng rổ, cọc tiêu"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai23_t11.html>
+
 
 ### Toán 11 – Chuyên đề 1, Bài 5. Phép dời hình *(Tiết 9 (chuyên đề))*
 
