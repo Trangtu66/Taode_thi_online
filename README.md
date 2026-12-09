@@ -3699,6 +3699,52 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai25_t11.html>
 
+### Toán 11 – Bài 26. Khoảng cách *(Tiết 74–76)*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>BÀI 26<br/>Khoảng cách"]:::root
+    G --> A["① Điểm đến đường thẳng, mặt phẳng"]:::n1
+    G --> B["② Song song"]:::n2
+    G --> C["③ Hai đường thẳng chéo nhau"]:::n3
+    G --> D["④ Vận dụng"]:::n4
+
+    A --> A1["★ d(M, a) = MH, H hình chiếu trên a"]:::l1
+    A --> A2["★ d(M, (P)) = MH, H hình chiếu trên (P)"]:::l1
+    A --> A3["Nhỏ nhất: MK ≥ MH"]:::l1
+    A --> A4["Chiều cao hình chóp"]:::l1
+
+    B --> B1["d(a, (P)) = d(M, (P)), M ∈ a"]:::l2
+    B --> B2["d((P), (Q)) = d(M, (Q)), M ∈ (P)"]:::l2
+    B --> B3["d(m, n): điểm của m đến n"]:::l2
+    B --> B4["Chiều cao hình lăng trụ"]:::l2
+
+    C --> C1["★ Đường vuông góc chung Δ cắt a, b tại M, N"]:::l3
+    C --> C2["d(a, b) = MN"]:::l3
+    C --> C3["= d(a, (Q)), (Q) ⊃ b, (Q) ∥ a"]:::l3
+    C --> C4["a ⊥ (P) tại O, b ⊂ (P): d(a, b) = d(O, b)"]:::l3
+
+    D --> D1["Khung giới hạn chiều cao trên dốc"]:::l4
+    D --> D2["Giá đỡ ba chân, quả dọi đo độ sâu"]:::l4
+    D --> D3["Đầu phun chữa cháy"]:::l4
+    D --> D4["GeoGebra 3D đo kiểm tra"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai26_t11.html>
+
 
 ### Toán 11 – Chuyên đề 1, Bài 5. Phép dời hình *(Tiết 9 (chuyên đề))*
 
