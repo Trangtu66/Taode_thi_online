@@ -592,6 +592,7 @@ window.DANH_SACH_BAI = [
   { khoi: 11, nhom: "Toán 11", ten: "Bài 21. Phương trình, bất phương trình mũ và lôgarit", ma: "Củng cố – Bài 21. Phương trình, bất phương trình mũ và lôgarit (Toán 11)", link: "cc_bai21_t11.html" },
   { khoi: 11, nhom: "Toán 11", ten: "Bài tập cuối Chương VI", ma: "Củng cố – Bài tập cuối Chương VI. Hàm số mũ và hàm số lôgarit (Toán 11)", link: "cc_chuong6_t11.html" },
   { khoi: 11, nhom: "Toán 11", ten: "Bài 22. Hai đường thẳng vuông góc", ma: "Củng cố – Bài 22. Hai đường thẳng vuông góc (Toán 11)", link: "cc_bai22_t11.html" },
+  { khoi: 11, nhom: "Toán 11", ten: "Bài 23. Đường thẳng vuông góc với mặt phẳng", ma: "Củng cố – Bài 23. Đường thẳng vuông góc với mặt phẳng (Toán 11)", link: "cc_bai23_t11.html" },
   { khoi: 12, nhom: "Toán 12", ten: "Bài 1. Tính đơn điệu và cực trị của hàm số", ma: "Củng cố – Bài 1. Tính đơn điệu và cực trị của hàm số (Toán 12)", link: "cc_bai1_t12.html" },
   { khoi: 12, nhom: "Toán 12", ten: "Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số", ma: "Củng cố – Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số (Toán 12)", link: "cc_bai2_t12.html" },
   { khoi: 12, nhom: "Toán 12", ten: "Bài 3. Đường tiệm cận của đồ thị hàm số", ma: "Củng cố – Bài 3. Đường tiệm cận của đồ thị hàm số (Toán 12)", link: "cc_bai3_t12.html" },
