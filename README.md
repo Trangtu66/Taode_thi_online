@@ -3607,6 +3607,52 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai23_t11.html>
 
+### Toán 11 – Bài 24. Phép chiếu vuông góc. Góc giữa đường thẳng và mặt phẳng *(Tiết 68–69)*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>BÀI 24<br/>Phép chiếu vuông góc.<br/>Góc giữa đường thẳng<br/>và mặt phẳng"]:::root
+    G --> A["① Phép chiếu vuông góc"]:::n1
+    G --> B["② Định lí ba đường vuông góc"]:::n2
+    G --> C["③ Góc giữa đường thẳng – mặt phẳng"]:::n3
+    G --> D["④ Vận dụng"]:::n4
+
+    A --> A1["★ Chiếu song song, phương Δ ⊥ (P)"]:::l1
+    A --> A2["Có mọi tính chất của phép chiếu song song"]:::l1
+    A --> A3["A' là hình chiếu của A: AA' ⊥ (P)"]:::l1
+    A --> A4["a ⊥ (P): hình chiếu là một điểm"]:::l1
+
+    B --> B1["★ b ⊂ (P): b ⊥ a ⇔ b ⊥ a'"]:::l2
+    B --> B2["a' là hình chiếu của a trên (P)"]:::l2
+    B --> B3["Chuyển về kiểm tra trong (P)"]:::l2
+    B --> B4["Ví dụ: cột, dây, sân"]:::l2
+
+    C --> C1["a ⊥ (P): 90°"]:::l3
+    C --> C2["★ Góc giữa a và hình chiếu a'"]:::l3
+    C --> C3["0° ≤ α ≤ 90°"]:::l3
+    C --> C4["AH ⊥ (P): góc AOH"]:::l3
+
+    D --> D1["SA ⊥ đáy: góc SCA"]:::l4
+    D --> D2["Trục Trái Đất 66,5°"]:::l4
+    D --> D3["Góc cất cánh máy bay"]:::l4
+    D --> D4["(a, P) + (a, Δ) = 90°"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai24_t11.html>
+
 
 ### Toán 11 – Chuyên đề 1, Bài 5. Phép dời hình *(Tiết 9 (chuyên đề))*
 

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tiết T68 – Hình chiếu vuông góc, định lí ba đường vuông góc (SGK tr.38 – 39)</title>
+<script src="https://www.geogebra.org/apps/deployggb.js"></script>
+<style>
+body{margin:0;font-family:Calibri,Arial,sans-serif;background:#F8FAFC;color:#1E293B}
+header{background:#1E40AF;color:#fff;padding:10px 16px;position:relative;overflow:hidden} header h1{margin:0;font-size:22px}
+nav{display:flex;flex-wrap:wrap;gap:6px;padding:8px 16px;background:#EFF4FF}
+nav a{padding:6px 10px;border-radius:16px;background:#fff;color:#1E40AF;text-decoration:none;border:1px solid #BFDBFE;font-size:15px}
+nav a.on{background:#1E40AF;color:#fff}
+p.hd{margin:8px 16px;font-size:18px} #ggb{margin:0 8px} #loi{color:#991B1B;margin:4px 16px}
+</style></head><body>
+<header><h1>Tiết T68 – Hình chiếu vuông góc, định lí ba đường vuông góc (SGK tr.38 – 39)</h1><div>Bài 24. Phép chiếu vuông góc. Góc giữa đường thẳng và mặt phẳng – Toán 11 · GeoGebra</div></header>
+<nav><a href="GGB3D_T11_Bai24_1_BaDuongVuongGoc.html" class=on>39)</a><a href="GGB3D_T11_Bai24_2_GocDuongMat.html">42)</a></nav>
+<p class="hd">Đường thẳng a (đỏ) qua M, N; M&#x27;, N&#x27; là hình chiếu của M, N trên (P); a&#x27; = M&#x27;N&#x27; (xanh) là hình chiếu của a. Đường thẳng b (tím) nằm trong (P), kéo thanh trượt k để quay b. Ô gocBA (góc giữa b và a) và gocBA2 (góc giữa b và a&#x27;) luôn cùng bằng 90° hoặc cùng khác 90°: b ⊥ a khi và chỉ khi b ⊥ a&#x27;. Kéo M, N để đổi đường thẳng a.</p><div id="loi"></div><div id="ggb"></div>
+<script>
+const CMDS = ["P=Polygon((-5,-4,0),(5,-4,0),(5,4,0),(-5,4,0))", "SetColor(P,\"#FDE68A\")", "ShowLabel(P,false)", "M=(-2,-1,3)", "N=(2,1,1.5)", "a=Line(M,N)", "SetColor(a,\"#DC2626\")", "SetLineThickness(a,6)", "M1=(x(M),y(M),0)", "N1=(x(N),y(N),0)", "a1=Line(M1,N1)", "SetColor(a1,\"#2563EB\")", "SetLineThickness(a1,6)", "mm=Segment(M,M1)", "SetColor(mm,\"#64748B\")", "ShowLabel(mm,false)", "SetLineThickness(mm,2)", "nn=Segment(N,N1)", "SetColor(nn,\"#64748B\")", "ShowLabel(nn,false)", "SetLineThickness(nn,2)", "k=Slider(0,3.14,0.02)", "SetValue(k,1)", "O=(0,0,0)", "T=(3cos(k),3sin(k),0)", "b=Line(O,T)", "SetColor(b,\"#7C3AED\")", "SetLineThickness(b,5)", "gocBA=Angle(Vector(O,T),Vector(M,N))", "gocBA2=Angle(Vector(O,T),Vector(M1,N1))", "ZoomIn(-6,-5,-1,6,5,5)"];
+const W = Math.max(600, window.innerWidth - 16), H = Math.max(420, window.innerHeight - 190);
+const app = new GGBApplet({appName:"3d", width:W, height:H, language:"vi", showToolBar:false, showAlgebraInput:false,
+  showMenuBar:false, enableRightClick:false, showResetIcon:true, enableShiftDragZoom:true, perspective:"AT",
+  errorDialogsActive:false,
+  appletOnLoad:function(api){
+    // evalCommand trả false cả với lệnh định dạng (SetColor…) vì không tạo đối tượng mới → chỉ kiểm tra lệnh định nghĩa "ten=…".
+    // Kiểm tra SAU khi chạy hết lệnh: bắt cả đối tượng bị xoá ngầm (vd. định nghĩa lại tên cạnh mà Polygon tự đặt).
+    const loi=[], ten=[]; CMDS.forEach(c=>{ if(c==="TRON11") return; api.evalCommand(c); const m=c.match(/^(\w+)=/); if(m) ten.push([m[1],c]); });
+    ten.forEach(([n,c])=>{ if(!api.exists(n)) loi.push(c); });
+    if(loi.length) document.getElementById("loi").textContent = "Không chạy được lệnh: " + loi.join(" | ");
+    // "TRON11": khung nhìn tỉ lệ trục 1:1 (đường tròn tròn, góc vuông không méo) – nới khung theo kích thước cửa sổ.
+    if(CMDS.includes("TRON11")) setTimeout(()=>{ const p=JSON.parse(api.getViewProperties(1));
+      const x0=p.xMin, y0=p.yMin, x1=x0+p.width*p.invXscale, y1=y0+p.height*p.invYscale;
+      const s=Math.max((x1-x0)/p.width,(y1-y0)/p.height), cx=(x0+x1)/2, cy=(y0+y1)/2;
+      api.evalCommand("ZoomIn("+(cx-s*p.width/2)+","+(cy-s*p.height/2)+","+(cx+s*p.width/2)+","+(cy+s*p.height/2)+")"); }, 300); } }, true);
+window.addEventListener("load", ()=>app.inject("ggb"));
+</script></body></html>
