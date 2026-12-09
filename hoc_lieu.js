@@ -4129,8 +4129,8 @@ window.HOC_LIEU = [
 "ten": "Đề cương ôn tập cuối kì I – Toán 10",
 "file": "DeCuong_TOAN10_CK1.docx",
 "url": "mon/toan/de_cuong/lop10/DeCuong_TOAN10_CK1.docx",
-"kb": 50,
-"ngay": "2026-12-04"
+"kb": 109,
+"ngay": "2026-12-09"
 },
 {
 "mon": "toan",
@@ -4140,8 +4140,8 @@ window.HOC_LIEU = [
 "ten": "Đề cương ôn tập cuối kì I – Toán 10 (PDF)",
 "file": "DeCuong_TOAN10_CK1.pdf",
 "url": "mon/toan/de_cuong/lop10/DeCuong_TOAN10_CK1.pdf",
-"kb": 582,
-"ngay": "2026-12-04"
+"kb": 526,
+"ngay": "2026-12-09"
 },
 {
 "mon": "toan",
@@ -4164,6 +4164,28 @@ window.HOC_LIEU = [
 "url": "mon/toan/de_cuong/lop10/DeCuong_TOAN10_GK1.pptx",
 "kb": 95,
 "ngay": "2026-10-09"
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "de_cuong",
+"khoi": 11,
+"ten": "Đề cương ôn tập cuối kì I – Toán 11",
+"file": "DeCuong_TOAN11_CK1.docx",
+"url": "mon/toan/de_cuong/lop11/DeCuong_TOAN11_CK1.docx",
+"kb": 313,
+"ngay": "2026-12-09"
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "de_cuong",
+"khoi": 11,
+"ten": "Đề cương ôn tập cuối kì I – Toán 11 (PDF)",
+"file": "DeCuong_TOAN11_CK1.pdf",
+"url": "mon/toan/de_cuong/lop11/DeCuong_TOAN11_CK1.pdf",
+"kb": 601,
+"ngay": "2026-12-09"
 },
 {
 "mon": "toan",
@@ -4195,8 +4217,8 @@ window.HOC_LIEU = [
 "ten": "Đề cương ôn tập cuối kì I – Toán 12",
 "file": "DeCuong_TOAN12_CK1.docx",
 "url": "mon/toan/de_cuong/lop12/DeCuong_TOAN12_CK1.docx",
-"kb": 239,
-"ngay": "2026-12-04"
+"kb": 445,
+"ngay": "2026-12-09"
 },
 {
 "mon": "toan",
@@ -4206,8 +4228,8 @@ window.HOC_LIEU = [
 "ten": "Đề cương ôn tập cuối kì I – Toán 12 (PDF)",
 "file": "DeCuong_TOAN12_CK1.pdf",
 "url": "mon/toan/de_cuong/lop12/DeCuong_TOAN12_CK1.pdf",
-"kb": 679,
-"ngay": "2026-12-04"
+"kb": 837,
+"ngay": "2026-12-09"
 },
 {
 "mon": "toan",
