@@ -3515,6 +3515,52 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_chuong6_t11.html>
 
+### Toán 11 – Bài 22. Hai đường thẳng vuông góc *(Tiết 63–64)*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>BÀI 22<br/>Hai đường thẳng<br/>vuông góc"]:::root
+    G --> A["① Góc giữa hai đường thẳng"]:::n1
+    G --> B["② Hai đường thẳng vuông góc"]:::n2
+    G --> C["③ Cách tính góc"]:::n3
+    G --> D["④ Ứng dụng"]:::n4
+
+    A --> A1["★ (m, n) = (a, b): a // m, b // n, a cắt b"]:::l1
+    A --> A2["Không phụ thuộc điểm chọn"]:::l1
+    A --> A3["Lấy O ∈ a, kẻ b' // b"]:::l1
+    A --> A4["0° ≤ (a, b) ≤ 90°"]:::l1
+
+    B --> B1["★ a ⊥ b ⇔ (a, b) = 90°"]:::l2
+    B --> B2["Có thể cắt nhau hoặc chéo nhau"]:::l2
+    B --> B3["a ⊥ b, c // b ⇒ a ⊥ c"]:::l2
+    B --> B4["Cánh cửa: BC // MQ ⊥ MN"]:::l2
+
+    C --> C1["Chọn điểm thuận tiện"]:::l3
+    C --> C2["Kẻ đường song song"]:::l3
+    C --> C3["Đưa về tam giác: định lí côsin"]:::l3
+    C --> C4["Hình lập phương: 90°, 60°, 45°"]:::l3
+
+    D --> D1["Nút giao khác mức"]:::l4
+    D --> D2["Kim tự tháp Kheops ≈ 58,3°"]:::l4
+    D --> D3["Cấu kiện nhà gỗ truyền thống"]:::l4
+    D --> D4["Khung nhà kho, giàn tiêu"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai22_t11.html>
+
 
 ### Toán 11 – Chuyên đề 1, Bài 5. Phép dời hình *(Tiết 9 (chuyên đề))*
 
