@@ -507,6 +507,62 @@ window.DE_LUYEN_TAP = [
  },
  {
   "khu": "dinhky",
+  "khoi": 12,
+  "ten": "Ôn tập kiểm tra cuối học kì I (Chương I, II, III)",
+  "tieu_de": "Ôn tập cuối kì I – Bản 2 (ma trận Sở) – Đề số 1 – Toán 12",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "ck1t12_b2_de1.html",
+  "word": "mon/toan/trac_nghiem/lop12/ck1t12_b2_de1.docx"
+ },
+ {
+  "khu": "dinhky",
+  "khoi": 12,
+  "ten": "Ôn tập kiểm tra cuối học kì I (Chương I, II, III)",
+  "tieu_de": "Ôn tập cuối kì I – Bản 2 (ma trận Sở) – Đề số 2 – Toán 12",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "ck1t12_b2_de2.html",
+  "word": "mon/toan/trac_nghiem/lop12/ck1t12_b2_de2.docx"
+ },
+ {
+  "khu": "dinhky",
+  "khoi": 12,
+  "ten": "Ôn tập kiểm tra cuối học kì I (Chương I, II, III)",
+  "tieu_de": "Ôn tập cuối kì I – Bản 2 (ma trận Sở) – Đề số 3 – Toán 12",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "ck1t12_b2_de3.html",
+  "word": "mon/toan/trac_nghiem/lop12/ck1t12_b2_de3.docx"
+ },
+ {
+  "khu": "dinhky",
+  "khoi": 12,
+  "ten": "Ôn tập kiểm tra cuối học kì I (Chương I, II, III)",
+  "tieu_de": "Ôn tập cuối kì I – Bản 2 (ma trận Sở) – Đề số 4 – Toán 12",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "ck1t12_b2_de4.html",
+  "word": "mon/toan/trac_nghiem/lop12/ck1t12_b2_de4.docx"
+ },
+ {
+  "khu": "dinhky",
   "khoi": 10,
   "ten": "Ôn luyện kiểm tra cuối học kì I (Chương I – V)",
   "tieu_de": "Ôn luyện cuối kì I – Đề số 1 – Toán 10",
