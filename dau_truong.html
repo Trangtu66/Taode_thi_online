@@ -33,6 +33,7 @@
         }
     </script>
     <!-- Kho đề Taode_thi_online: danh sách bài củng cố (DANH_SACH_BAI), địa chỉ Ngân hàng đề (KQ_API) và bộ giải nén đề -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
     <script src="cau_hinh.js"></script>
 <script src="mon_hien.js"></script>
 <script src="chon_de.js?v=20261126b"></script>
@@ -2278,11 +2279,31 @@
             });
         }
 
+        // Vẽ mã QR ngay trên máy (qrcodejs), có viền trắng; chỉ dùng dịch vụ ngoài khi thư viện không tải được
+        function taoAnhQR(text, size) {
+            try {
+                if (window.QRCode) {
+                    const tam = document.createElement('div');
+                    new QRCode(tam, { text, width: size, height: size, correctLevel: QRCode.CorrectLevel.M });
+                    const goc = tam.querySelector('canvas');
+                    if (goc) {
+                        const le = Math.round(size * 0.06), c = document.createElement('canvas');
+                        c.width = c.height = size + 2 * le;
+                        const g = c.getContext('2d');
+                        g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height);
+                        g.drawImage(goc, le, le);
+                        return c.toDataURL('image/png');
+                    }
+                }
+            } catch (e) { console.warn('QR', e); }
+            return `https://api.qrserver.com/v1/create-qr-code/?size=${size}x${size}&margin=8&data=${encodeURIComponent(text)}`;
+        }
+
         // 8. TRANG CHUẨN BỊ BAN ĐẦU: "ĐẤU TRƯỜNG KIẾN THỨC" (SẢNH CHỜ QR)
         function initLobbyQrCode() {
             const baseUrl = window.location.href.split('?')[0];
             const studentUrl = `${baseUrl}?mode=student&pin=${currentRoomPin}`;
-            const qrUrl = `https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=8&data=${encodeURIComponent(studentUrl)}`;
+            const qrUrl = taoAnhQR(studentUrl, 300);
 
             const lobbyQr = document.getElementById('lobby-qr-code-img');
             const lobbyUrlInp = document.getElementById('lobby-student-url');
@@ -2433,7 +2454,7 @@
             document.getElementById('qr-student-url').value = studentUrl;
 
             const qrImg = document.getElementById('qr-code-img');
-            qrImg.src = `https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=8&data=${encodeURIComponent(studentUrl)}`;
+            qrImg.src = taoAnhQR(studentUrl, 240);
             modal.classList.remove('hidden');
         }
 
