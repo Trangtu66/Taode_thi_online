@@ -4173,8 +4173,8 @@ window.HOC_LIEU = [
 "ten": "Đề cương ôn tập cuối kì I – Toán 11",
 "file": "DeCuong_TOAN11_CK1.docx",
 "url": "mon/toan/de_cuong/lop11/DeCuong_TOAN11_CK1.docx",
-"kb": 313,
-"ngay": "2026-12-09"
+"kb": 314,
+"ngay": "2026-12-10"
 },
 {
 "mon": "toan",
@@ -4184,8 +4184,8 @@ window.HOC_LIEU = [
 "ten": "Đề cương ôn tập cuối kì I – Toán 11 (PDF)",
 "file": "DeCuong_TOAN11_CK1.pdf",
 "url": "mon/toan/de_cuong/lop11/DeCuong_TOAN11_CK1.pdf",
-"kb": 601,
-"ngay": "2026-12-09"
+"kb": 620,
+"ngay": "2026-12-10"
 },
 {
 "mon": "toan",
@@ -4230,6 +4230,28 @@ window.HOC_LIEU = [
 "url": "mon/toan/de_cuong/lop12/DeCuong_TOAN12_CK1.pdf",
 "kb": 837,
 "ngay": "2026-12-09"
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "de_cuong",
+"khoi": 12,
+"ten": "De Cuong TOAN12 CK1 Ma Tran So",
+"file": "DeCuong_TOAN12_CK1_MaTranSo.docx",
+"url": "mon/toan/de_cuong/lop12/DeCuong_TOAN12_CK1_MaTranSo.docx",
+"kb": 289,
+"ngay": "2026-12-17"
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "de_cuong",
+"khoi": 12,
+"ten": "De Cuong TOAN12 CK1 Ma Tran So (PDF)",
+"file": "DeCuong_TOAN12_CK1_MaTranSo.pdf",
+"url": "mon/toan/de_cuong/lop12/DeCuong_TOAN12_CK1_MaTranSo.pdf",
+"kb": 767,
+"ngay": "2026-12-17"
 },
 {
 "mon": "toan",
@@ -4690,7 +4712,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_Bai15_HamSo_T55-58.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_Bai15_HamSo_T55-58.docx",
 "kb": 1721,
-"ngay": "2026-11-26",
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|15",
 "bai": "Bài 15. Hàm số",
 "nhan": ""
@@ -4718,7 +4740,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_Bai17_DauTamThucBacHai_T63-64.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_Bai17_DauTamThucBacHai_T63-64.docx",
 "kb": 1223,
-"ngay": "2026-11-26",
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|17",
 "bai": "Bài 17. Dấu của tam thức bậc hai",
 "nhan": ""
@@ -4732,7 +4754,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_Bai18_PhuongTrinhQuyVeBacHai_T65-66.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_Bai18_PhuongTrinhQuyVeBacHai_T65-66.docx",
 "kb": 685,
-"ngay": "2026-11-26",
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|18",
 "bai": "Bài 18. Phương trình quy về phương trình bậc hai",
 "nhan": ""
@@ -4774,7 +4796,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_Bai20_ViTriGocKhoangCach_T70-72.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_Bai20_ViTriGocKhoangCach_T70-72.docx",
 "kb": 914,
-"ngay": "2026-11-26",
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|20",
 "bai": "Bài 20. Vị trí tương đối giữa hai đường thẳng. Góc và khoảng cách",
 "nhan": ""
@@ -4788,7 +4810,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_Bai21_DuongTron_T73-74.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_Bai21_DuongTron_T73-74.docx",
 "kb": 760,
-"ngay": "2026-11-27",
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|21",
 "bai": "Bài 21. Đường tròn trong mặt phẳng toạ độ",
 "nhan": ""
@@ -4801,8 +4823,8 @@ window.HOC_LIEU = [
 "ten": "Bài 22. Ba đường conic",
 "file": "KHBD_TOAN10_Bai22_BaDuongConic_T75-78.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_Bai22_BaDuongConic_T75-78.docx",
-"kb": 1774,
-"ngay": "2026-11-27",
+"kb": 1775,
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|22",
 "bai": "Bài 22. Ba đường conic",
 "nhan": ""
@@ -4815,8 +4837,8 @@ window.HOC_LIEU = [
 "ten": "Bài 23. Quy tắc đếm",
 "file": "KHBD_TOAN10_Bai23_QuyTacDem_T83-85.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_Bai23_QuyTacDem_T83-85.docx",
-"kb": 1064,
-"ngay": "2026-11-27",
+"kb": 1065,
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|23",
 "bai": "Bài 23. Quy tắc đếm",
 "nhan": ""
@@ -4829,8 +4851,8 @@ window.HOC_LIEU = [
 "ten": "Bài 24. Hoán vị, chỉnh hợp và tổ hợp",
 "file": "KHBD_TOAN10_Bai24_HoanViChinhHopToHop_T86-89.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_Bai24_HoanViChinhHopToHop_T86-89.docx",
-"kb": 920,
-"ngay": "2026-11-27",
+"kb": 921,
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|24",
 "bai": "Bài 24. Hoán vị, chỉnh hợp và tổ hợp",
 "nhan": ""
@@ -4858,7 +4880,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_Bai26_BienCoXacSuat_T93-94.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_Bai26_BienCoXacSuat_T93-94.docx",
 "kb": 828,
-"ngay": "2026-11-27",
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|26",
 "bai": "Bài 26. Biến cố và định nghĩa cổ điển của xác suất",
 "nhan": ""
@@ -4871,8 +4893,8 @@ window.HOC_LIEU = [
 "ten": "Bài 27. Thực hành tính xác suất theo định nghĩa cổ điển",
 "file": "KHBD_TOAN10_Bai27_ThucHanhXacSuat_T95-97.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_Bai27_ThucHanhXacSuat_T95-97.docx",
-"kb": 672,
-"ngay": "2026-11-27",
+"kb": 673,
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|27",
 "bai": "Bài 27. Thực hành tính xác suất theo định nghĩa cổ điển",
 "nhan": ""
@@ -5054,7 +5076,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_BaiTapCuoiChuong6_T67.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_BaiTapCuoiChuong6_T67.docx",
 "kb": 593,
-"ngay": "2026-11-26",
+"ngay": "2026-12-14",
 "nhom": "toan|10|btcc|6",
 "bai": "Bài tập cuối chương VI",
 "nhan": ""
@@ -5068,7 +5090,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_BaiTapCuoiChuong7_T79.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_BaiTapCuoiChuong7_T79.docx",
 "kb": 525,
-"ngay": "2026-11-27",
+"ngay": "2026-12-14",
 "nhom": "toan|10|btcc|7",
 "bai": "Bài tập cuối chương VII",
 "nhan": ""
@@ -5081,8 +5103,8 @@ window.HOC_LIEU = [
 "ten": "Bài tập cuối chương VIII",
 "file": "KHBD_TOAN10_BaiTapCuoiChuong8_T92.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_BaiTapCuoiChuong8_T92.docx",
-"kb": 463,
-"ngay": "2026-11-27",
+"kb": 464,
+"ngay": "2026-12-14",
 "nhom": "toan|10|btcc|8",
 "bai": "Bài tập cuối chương VIII",
 "nhan": ""
@@ -5095,8 +5117,8 @@ window.HOC_LIEU = [
 "ten": "Bài tập cuối chương IX",
 "file": "KHBD_TOAN10_BaiTapCuoiChuong9_T98.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_BaiTapCuoiChuong9_T98.docx",
-"kb": 472,
-"ngay": "2026-11-27",
+"kb": 473,
+"ngay": "2026-12-14",
 "nhom": "toan|10|btcc|9",
 "bai": "Bài tập cuối chương IX",
 "nhan": ""
@@ -5235,8 +5257,8 @@ window.HOC_LIEU = [
 "ten": "Kiểm tra giữa học kì I",
 "file": "KHBD_TOAN10_KiemTraGiuaKi2_T81-82.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_KiemTraGiuaKi2_T81-82.docx",
-"kb": 145,
-"ngay": "2026-11-27",
+"kb": 146,
+"ngay": "2026-12-14",
 "nhom": "toan|10|ktgk|1",
 "bai": "Kiểm tra giữa học kì I",
 "nhan": ""
@@ -5264,7 +5286,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_OnTapGiuaKi2_T80.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_OnTapGiuaKi2_T80.docx",
 "kb": 378,
-"ngay": "2026-11-27",
+"ngay": "2026-12-14",
 "nhom": "toan|10|otgk|1",
 "bai": "Ôn tập giữa học kì I",
 "nhan": ""
@@ -5292,7 +5314,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_STEM_CongChaoParabol_T60-61.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_STEM_CongChaoParabol_T60-61.docx",
 "kb": 1027,
-"ngay": "2026-11-26",
+"ngay": "2026-12-14",
 "nhom": "toan|10|stem|CongChaoParabol",
 "bai": "Chủ đề STEM: Thiết kế cổng chào parabol",
 "nhan": ""
@@ -5376,7 +5398,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_Bai15_HamSo_T55-58_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_Bai15_HamSo_T55-58_HoaNhap.docx",
 "kb": 1725,
-"ngay": "2026-11-26",
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|15",
 "bai": "Bài 15. Hàm số",
 "nhan": "hoà nhập"
@@ -5404,7 +5426,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_Bai17_DauTamThucBacHai_T63-64_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_Bai17_DauTamThucBacHai_T63-64_HoaNhap.docx",
 "kb": 1227,
-"ngay": "2026-11-26",
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|17",
 "bai": "Bài 17. Dấu của tam thức bậc hai",
 "nhan": "hoà nhập"
@@ -5418,7 +5440,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_Bai18_PhuongTrinhQuyVeBacHai_T65-66_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_Bai18_PhuongTrinhQuyVeBacHai_T65-66_HoaNhap.docx",
 "kb": 689,
-"ngay": "2026-11-26",
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|18",
 "bai": "Bài 18. Phương trình quy về phương trình bậc hai",
 "nhan": "hoà nhập"
@@ -5445,8 +5467,8 @@ window.HOC_LIEU = [
 "ten": "Bài 20. Vị trí tương đối giữa hai đường thẳng. Góc và khoảng cách (hoà nhập)",
 "file": "KHBD_TOAN10_Bai20_ViTriGocKhoangCach_T70-72_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_Bai20_ViTriGocKhoangCach_T70-72_HoaNhap.docx",
-"kb": 917,
-"ngay": "2026-11-26",
+"kb": 918,
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|20",
 "bai": "Bài 20. Vị trí tương đối giữa hai đường thẳng. Góc và khoảng cách",
 "nhan": "hoà nhập"
@@ -5460,7 +5482,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_Bai21_DuongTron_T73-74_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_Bai21_DuongTron_T73-74_HoaNhap.docx",
 "kb": 764,
-"ngay": "2026-11-27",
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|21",
 "bai": "Bài 21. Đường tròn trong mặt phẳng toạ độ",
 "nhan": "hoà nhập"
@@ -5474,7 +5496,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_Bai22_BaDuongConic_T75-78_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_Bai22_BaDuongConic_T75-78_HoaNhap.docx",
 "kb": 1778,
-"ngay": "2026-11-27",
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|22",
 "bai": "Bài 22. Ba đường conic",
 "nhan": "hoà nhập"
@@ -5488,7 +5510,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_Bai23_QuyTacDem_T83-85_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_Bai23_QuyTacDem_T83-85_HoaNhap.docx",
 "kb": 1068,
-"ngay": "2026-11-27",
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|23",
 "bai": "Bài 23. Quy tắc đếm",
 "nhan": "hoà nhập"
@@ -5502,7 +5524,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_Bai24_HoanViChinhHopToHop_T86-89_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_Bai24_HoanViChinhHopToHop_T86-89_HoaNhap.docx",
 "kb": 924,
-"ngay": "2026-11-27",
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|24",
 "bai": "Bài 24. Hoán vị, chỉnh hợp và tổ hợp",
 "nhan": "hoà nhập"
@@ -5530,7 +5552,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_Bai26_BienCoXacSuat_T93-94_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_Bai26_BienCoXacSuat_T93-94_HoaNhap.docx",
 "kb": 832,
-"ngay": "2026-11-27",
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|26",
 "bai": "Bài 26. Biến cố và định nghĩa cổ điển của xác suất",
 "nhan": "hoà nhập"
@@ -5544,7 +5566,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_Bai27_ThucHanhXacSuat_T95-97_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_Bai27_ThucHanhXacSuat_T95-97_HoaNhap.docx",
 "kb": 676,
-"ngay": "2026-11-27",
+"ngay": "2026-12-14",
 "nhom": "toan|10|bai|27",
 "bai": "Bài 27. Thực hành tính xác suất theo định nghĩa cổ điển",
 "nhan": "hoà nhập"
@@ -5698,7 +5720,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_BaiTapCuoiChuong6_T67_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_BaiTapCuoiChuong6_T67_HoaNhap.docx",
 "kb": 597,
-"ngay": "2026-11-26",
+"ngay": "2026-12-14",
 "nhom": "toan|10|btcc|6",
 "bai": "Bài tập cuối chương VI",
 "nhan": "hoà nhập"
@@ -5711,8 +5733,8 @@ window.HOC_LIEU = [
 "ten": "Bài tập cuối chương VII (hoà nhập)",
 "file": "KHBD_TOAN10_BaiTapCuoiChuong7_T79_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_BaiTapCuoiChuong7_T79_HoaNhap.docx",
-"kb": 528,
-"ngay": "2026-11-27",
+"kb": 529,
+"ngay": "2026-12-14",
 "nhom": "toan|10|btcc|7",
 "bai": "Bài tập cuối chương VII",
 "nhan": "hoà nhập"
@@ -5726,7 +5748,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_BaiTapCuoiChuong8_T92_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_BaiTapCuoiChuong8_T92_HoaNhap.docx",
 "kb": 467,
-"ngay": "2026-11-27",
+"ngay": "2026-12-14",
 "nhom": "toan|10|btcc|8",
 "bai": "Bài tập cuối chương VIII",
 "nhan": "hoà nhập"
@@ -5740,7 +5762,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_BaiTapCuoiChuong9_T98_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_BaiTapCuoiChuong9_T98_HoaNhap.docx",
 "kb": 476,
-"ngay": "2026-11-27",
+"ngay": "2026-12-14",
 "nhom": "toan|10|btcc|9",
 "bai": "Bài tập cuối chương IX",
 "nhan": "hoà nhập"
@@ -5865,8 +5887,8 @@ window.HOC_LIEU = [
 "ten": "Kiểm tra giữa học kì I (hoà nhập)",
 "file": "KHBD_TOAN10_KiemTraGiuaKi2_T81-82_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_KiemTraGiuaKi2_T81-82_HoaNhap.docx",
-"kb": 149,
-"ngay": "2026-11-27",
+"kb": 150,
+"ngay": "2026-12-14",
 "nhom": "toan|10|ktgk|1",
 "bai": "Kiểm tra giữa học kì I",
 "nhan": "hoà nhập"
@@ -5894,7 +5916,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_OnTapGiuaKi2_T80_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_OnTapGiuaKi2_T80_HoaNhap.docx",
 "kb": 382,
-"ngay": "2026-11-27",
+"ngay": "2026-12-14",
 "nhom": "toan|10|otgk|1",
 "bai": "Ôn tập giữa học kì I",
 "nhan": "hoà nhập"
@@ -5922,7 +5944,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_STEM_CongChaoParabol_T60-61_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_STEM_CongChaoParabol_T60-61_HoaNhap.docx",
 "kb": 1031,
-"ngay": "2026-11-26",
+"ngay": "2026-12-14",
 "nhom": "toan|10|stem|CongChaoParabol",
 "bai": "Chủ đề STEM: Thiết kế cổng chào parabol",
 "nhan": "hoà nhập"
@@ -6691,8 +6713,8 @@ window.HOC_LIEU = [
 "ten": "Bài 18. Luỹ thừa với số mũ thực",
 "file": "KHBD_TOAN11_Bai18_LuyThuaSoMuThuc_T55-56.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_Bai18_LuyThuaSoMuThuc_T55-56.docx",
-"kb": 728,
-"ngay": "2026-12-04",
+"kb": 729,
+"ngay": "2026-12-14",
 "nhom": "toan|11|bai|18",
 "bai": "Bài 18. Luỹ thừa với số mũ thực",
 "nhan": ""
@@ -6706,7 +6728,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN11_Bai19_Logarit_T57-58.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_Bai19_Logarit_T57-58.docx",
 "kb": 681,
-"ngay": "2026-12-04",
+"ngay": "2026-12-14",
 "nhom": "toan|11|bai|19",
 "bai": "Bài 19. Lôgarit",
 "nhan": ""
@@ -6733,8 +6755,8 @@ window.HOC_LIEU = [
 "ten": "Bài 20. Hàm số mũ và hàm số lôgarit",
 "file": "KHBD_TOAN11_Bai20_HamSoMuHamSoLogarit_T59.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_Bai20_HamSoMuHamSoLogarit_T59.docx",
-"kb": 1051,
-"ngay": "2026-12-08",
+"kb": 1052,
+"ngay": "2026-12-14",
 "nhom": "toan|11|bai|20",
 "bai": "Bài 20. Hàm số mũ và hàm số lôgarit",
 "nhan": ""
@@ -6748,7 +6770,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN11_Bai21_PhuongTrinhBatPhuongTrinhMuLogarit_T60-61.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_Bai21_PhuongTrinhBatPhuongTrinhMuLogarit_T60-61.docx",
 "kb": 900,
-"ngay": "2026-12-08",
+"ngay": "2026-12-14",
 "nhom": "toan|11|bai|21",
 "bai": "Bài 21. Phương trình, bất phương trình mũ và lôgarit",
 "nhan": ""
@@ -6776,7 +6798,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN11_Bai23_DuongThangVuongGocMatPhang_T65-67.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_Bai23_DuongThangVuongGocMatPhang_T65-67.docx",
 "kb": 1712,
-"ngay": "2026-12-09",
+"ngay": "2026-12-14",
 "nhom": "toan|11|bai|23",
 "bai": "Bài 23. Đường thẳng vuông góc với mặt phẳng",
 "nhan": ""
@@ -6804,7 +6826,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN11_Bai25_HaiMatPhangVuongGoc_T70-73.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_Bai25_HaiMatPhangVuongGoc_T70-73.docx",
 "kb": 2072,
-"ngay": "2026-12-09",
+"ngay": "2026-12-14",
 "nhom": "toan|11|bai|25",
 "bai": "Bài 25. Hai mặt phẳng vuông góc",
 "nhan": ""
@@ -7013,8 +7035,8 @@ window.HOC_LIEU = [
 "ten": "Bài tập cuối chương VI",
 "file": "KHBD_TOAN11_BaiTapCuoiChuong6_T62.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_BaiTapCuoiChuong6_T62.docx",
-"kb": 644,
-"ngay": "2026-12-09",
+"kb": 645,
+"ngay": "2026-12-14",
 "nhom": "toan|11|btcc|6",
 "bai": "Bài tập cuối chương VI",
 "nhan": ""
@@ -7951,8 +7973,8 @@ window.HOC_LIEU = [
 "ten": "Bài 11. Nguyên hàm",
 "file": "KHBD_TOAN12_Bai11_NguyenHam_T55-59.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/KHBD/KHBD_TOAN12_Bai11_NguyenHam_T55-59.docx",
-"kb": 569,
-"ngay": "2026-11-18",
+"kb": 570,
+"ngay": "2026-12-14",
 "nhom": "toan|12|bai|11",
 "bai": "Bài 11. Nguyên hàm",
 "nhan": ""
@@ -7966,7 +7988,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN12_Bai12_TichPhan_T60-63.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/KHBD/KHBD_TOAN12_Bai12_TichPhan_T60-63.docx",
 "kb": 720,
-"ngay": "2026-11-18",
+"ngay": "2026-12-14",
 "nhom": "toan|12|bai|12",
 "bai": "Bài 12. Tích phân",
 "nhan": ""
@@ -7980,7 +8002,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN12_Bai13_UngDungHinhHoc_T64-67.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/KHBD/KHBD_TOAN12_Bai13_UngDungHinhHoc_T64-67.docx",
 "kb": 1443,
-"ngay": "2026-11-18",
+"ngay": "2026-12-14",
 "nhom": "toan|12|bai|13",
 "bai": "Bài 13. Ứng dụng hình học của tích phân",
 "nhan": ""
@@ -8007,8 +8029,8 @@ window.HOC_LIEU = [
 "ten": "Bài 15. Phương trình đường thẳng trong không gian",
 "file": "KHBD_TOAN12_Bai15_PhuongTrinhDuongThang_T76-83.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/KHBD/KHBD_TOAN12_Bai15_PhuongTrinhDuongThang_T76-83.docx",
-"kb": 1092,
-"ngay": "2026-11-18",
+"kb": 1093,
+"ngay": "2026-12-14",
 "nhom": "toan|12|bai|15",
 "bai": "Bài 15. Phương trình đường thẳng trong không gian",
 "nhan": ""
@@ -8036,7 +8058,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN12_Bai17_PhuongTrinhMatCau_T86-88.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/KHBD/KHBD_TOAN12_Bai17_PhuongTrinhMatCau_T86-88.docx",
 "kb": 1336,
-"ngay": "2026-11-18",
+"ngay": "2026-12-14",
 "nhom": "toan|12|bai|17",
 "bai": "Bài 17. Phương trình mặt cầu",
 "nhan": ""
@@ -8050,7 +8072,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN12_Bai18_XacSuatCoDieuKien_T91-94.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/KHBD/KHBD_TOAN12_Bai18_XacSuatCoDieuKien_T91-94.docx",
 "kb": 714,
-"ngay": "2026-11-19",
+"ngay": "2026-12-14",
 "nhom": "toan|12|bai|18",
 "bai": "Bài 18. Xác suất có điều kiện",
 "nhan": ""
@@ -8063,8 +8085,8 @@ window.HOC_LIEU = [
 "ten": "Bài 19. Công thức xác suất toàn phần và công thức Bayes",
 "file": "KHBD_TOAN12_Bai19_XacSuatToanPhan_Bayes_T95-98.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/KHBD/KHBD_TOAN12_Bai19_XacSuatToanPhan_Bayes_T95-98.docx",
-"kb": 1025,
-"ngay": "2026-11-20",
+"kb": 1026,
+"ngay": "2026-12-14",
 "nhom": "toan|12|bai|19",
 "bai": "Bài 19. Công thức xác suất toàn phần và công thức Bayes",
 "nhan": ""
@@ -8245,8 +8267,8 @@ window.HOC_LIEU = [
 "ten": "Bài tập cuối chương IV",
 "file": "KHBD_TOAN12_BaiTapCuoiChuong4_T68-69.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/KHBD/KHBD_TOAN12_BaiTapCuoiChuong4_T68-69.docx",
-"kb": 542,
-"ngay": "2026-11-18",
+"kb": 543,
+"ngay": "2026-12-14",
 "nhom": "toan|12|btcc|4",
 "bai": "Bài tập cuối chương IV",
 "nhan": ""
@@ -8260,7 +8282,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN12_BaiTapCuoiChuong5_T89-90.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/KHBD/KHBD_TOAN12_BaiTapCuoiChuong5_T89-90.docx",
 "kb": 747,
-"ngay": "2026-11-18",
+"ngay": "2026-12-14",
 "nhom": "toan|12|btcc|5",
 "bai": "Bài tập cuối chương V",
 "nhan": ""
@@ -8274,7 +8296,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN12_BaiTapCuoiChuong6_T99.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/KHBD/KHBD_TOAN12_BaiTapCuoiChuong6_T99.docx",
 "kb": 587,
-"ngay": "2026-11-20",
+"ngay": "2026-12-14",
 "nhom": "toan|12|btcc|6",
 "bai": "Bài tập cuối chương VI",
 "nhan": ""
@@ -8372,7 +8394,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN12_CD2_Bai4_DaoHamToiUu_T18-22.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/KHBD/KHBD_TOAN12_CD2_Bai4_DaoHamToiUu_T18-22.docx",
 "kb": 1852,
-"ngay": "2026-11-14",
+"ngay": "2026-12-14",
 "nhom": "toan|12|cd|4",
 "bai": "Chuyên đề – Bài 4. Vận dụng đạo hàm để giải quyết một số bài toán tối ưu",
 "nhan": ""
@@ -8385,8 +8407,8 @@ window.HOC_LIEU = [
 "ten": "Chuyên đề – Bài 5. Tiền tệ. Lãi suất",
 "file": "KHBD_TOAN12_CD3_Bai5_TienTeLaiSuat_T25-27.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/KHBD/KHBD_TOAN12_CD3_Bai5_TienTeLaiSuat_T25-27.docx",
-"kb": 899,
-"ngay": "2026-11-14",
+"kb": 900,
+"ngay": "2026-12-14",
 "nhom": "toan|12|cd|5",
 "bai": "Chuyên đề – Bài 5. Tiền tệ. Lãi suất",
 "nhan": ""
@@ -8400,7 +8422,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN12_CD3_Bai6_TinDungVayNo_T28-30.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/KHBD/KHBD_TOAN12_CD3_Bai6_TinDungVayNo_T28-30.docx",
 "kb": 593,
-"ngay": "2026-11-14",
+"ngay": "2026-12-14",
 "nhom": "toan|12|cd|6",
 "bai": "Chuyên đề – Bài 6. Tín dụng. Vay nợ",
 "nhan": ""
@@ -8413,8 +8435,8 @@ window.HOC_LIEU = [
 "ten": "Chuyên đề – Bài 7. Đầu tư tài chính. Lập kế hoạch tài chính cá nhân",
 "file": "KHBD_TOAN12_CD3_Bai7_DauTuTaiChinh_T31-33.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/KHBD/KHBD_TOAN12_CD3_Bai7_DauTuTaiChinh_T31-33.docx",
-"kb": 770,
-"ngay": "2026-11-14",
+"kb": 771,
+"ngay": "2026-12-14",
 "nhom": "toan|12|cd|7",
 "bai": "Chuyên đề – Bài 7. Đầu tư tài chính. Lập kế hoạch tài chính cá nhân",
 "nhan": ""
@@ -8456,7 +8478,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN12_OnTapCuoiKi2_T100-101.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/KHBD/KHBD_TOAN12_OnTapCuoiKi2_T100-101.docx",
 "kb": 415,
-"ngay": "2026-11-20",
+"ngay": "2026-12-14",
 "nhom": "toan|12|otck|1",
 "bai": "Ôn tập cuối học kì I",
 "nhan": ""
@@ -8469,8 +8491,8 @@ window.HOC_LIEU = [
 "ten": "Ôn tập giữa học kì I",
 "file": "KHBD_TOAN12_OnTapGiuaKi2_T79.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/KHBD/KHBD_TOAN12_OnTapGiuaKi2_T79.docx",
-"kb": 381,
-"ngay": "2026-11-20",
+"kb": 382,
+"ngay": "2026-12-14",
 "nhom": "toan|12|otgk|1",
 "bai": "Ôn tập giữa học kì I",
 "nhan": ""
@@ -8512,7 +8534,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN12_TNGeoGebra_DoHoa3D_T105.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/KHBD/KHBD_TOAN12_TNGeoGebra_DoHoa3D_T105.docx",
 "kb": 1220,
-"ngay": "2026-11-20",
+"ngay": "2026-12-14",
 "nhom": "toan|12|file|TOAN12_TNGeoGebra_DoHoa3D",
 "bai": "TNGeo Gebra Do Hoa3D (tiết 105)",
 "nhan": ""
@@ -8540,7 +8562,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN12_TNGeoGebra_TichPhan_HinhThang_T104.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/KHBD/KHBD_TOAN12_TNGeoGebra_TichPhan_HinhThang_T104.docx",
 "kb": 841,
-"ngay": "2026-11-20",
+"ngay": "2026-12-14",
 "nhom": "toan|12|file|TOAN12_TNGeoGebra_TichPhan_HinhThang",
 "bai": "TNGeo Gebra Tich Phan Hinh Thang (tiết 104)",
 "nhan": ""
@@ -8582,7 +8604,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN12_Bai11_NguyenHam_T55-59_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_Bai11_NguyenHam_T55-59_HoaNhap.docx",
 "kb": 573,
-"ngay": "2026-11-18",
+"ngay": "2026-12-14",
 "nhom": "toan|12|bai|11",
 "bai": "Bài 11. Nguyên hàm",
 "nhan": "hoà nhập"
@@ -8595,8 +8617,8 @@ window.HOC_LIEU = [
 "ten": "Bài 12. Tích phân (hoà nhập)",
 "file": "KHBD_TOAN12_Bai12_TichPhan_T60-63_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_Bai12_TichPhan_T60-63_HoaNhap.docx",
-"kb": 723,
-"ngay": "2026-11-18",
+"kb": 724,
+"ngay": "2026-12-14",
 "nhom": "toan|12|bai|12",
 "bai": "Bài 12. Tích phân",
 "nhan": "hoà nhập"
@@ -8609,8 +8631,8 @@ window.HOC_LIEU = [
 "ten": "Bài 13. Ứng dụng hình học của tích phân (hoà nhập)",
 "file": "KHBD_TOAN12_Bai13_UngDungHinhHoc_T64-67_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_Bai13_UngDungHinhHoc_T64-67_HoaNhap.docx",
-"kb": 1446,
-"ngay": "2026-11-18",
+"kb": 1447,
+"ngay": "2026-12-14",
 "nhom": "toan|12|bai|13",
 "bai": "Bài 13. Ứng dụng hình học của tích phân",
 "nhan": "hoà nhập"
@@ -8637,8 +8659,8 @@ window.HOC_LIEU = [
 "ten": "Bài 15. Phương trình đường thẳng trong không gian (hoà nhập)",
 "file": "KHBD_TOAN12_Bai15_PhuongTrinhDuongThang_T76-83_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_Bai15_PhuongTrinhDuongThang_T76-83_HoaNhap.docx",
-"kb": 1095,
-"ngay": "2026-11-18",
+"kb": 1096,
+"ngay": "2026-12-14",
 "nhom": "toan|12|bai|15",
 "bai": "Bài 15. Phương trình đường thẳng trong không gian",
 "nhan": "hoà nhập"
@@ -8665,8 +8687,8 @@ window.HOC_LIEU = [
 "ten": "Bài 17. Phương trình mặt cầu (hoà nhập)",
 "file": "KHBD_TOAN12_Bai17_PhuongTrinhMatCau_T86-88_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_Bai17_PhuongTrinhMatCau_T86-88_HoaNhap.docx",
-"kb": 1339,
-"ngay": "2026-11-18",
+"kb": 1340,
+"ngay": "2026-12-14",
 "nhom": "toan|12|bai|17",
 "bai": "Bài 17. Phương trình mặt cầu",
 "nhan": "hoà nhập"
@@ -8680,7 +8702,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN12_Bai18_XacSuatCoDieuKien_T91-94_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_Bai18_XacSuatCoDieuKien_T91-94_HoaNhap.docx",
 "kb": 717,
-"ngay": "2026-11-19",
+"ngay": "2026-12-14",
 "nhom": "toan|12|bai|18",
 "bai": "Bài 18. Xác suất có điều kiện",
 "nhan": "hoà nhập"
@@ -8693,8 +8715,8 @@ window.HOC_LIEU = [
 "ten": "Bài 19. Công thức xác suất toàn phần và công thức Bayes (hoà nhập)",
 "file": "KHBD_TOAN12_Bai19_XacSuatToanPhan_Bayes_T95-98_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_Bai19_XacSuatToanPhan_Bayes_T95-98_HoaNhap.docx",
-"kb": 1028,
-"ngay": "2026-11-20",
+"kb": 1029,
+"ngay": "2026-12-14",
 "nhom": "toan|12|bai|19",
 "bai": "Bài 19. Công thức xác suất toàn phần và công thức Bayes",
 "nhan": "hoà nhập"
@@ -8875,8 +8897,8 @@ window.HOC_LIEU = [
 "ten": "Bài tập cuối chương IV (hoà nhập)",
 "file": "KHBD_TOAN12_BaiTapCuoiChuong4_T68-69_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_BaiTapCuoiChuong4_T68-69_HoaNhap.docx",
-"kb": 545,
-"ngay": "2026-11-18",
+"kb": 546,
+"ngay": "2026-12-14",
 "nhom": "toan|12|btcc|4",
 "bai": "Bài tập cuối chương IV",
 "nhan": "hoà nhập"
@@ -8889,8 +8911,8 @@ window.HOC_LIEU = [
 "ten": "Bài tập cuối chương V (hoà nhập)",
 "file": "KHBD_TOAN12_BaiTapCuoiChuong5_T89-90_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_BaiTapCuoiChuong5_T89-90_HoaNhap.docx",
-"kb": 750,
-"ngay": "2026-11-18",
+"kb": 751,
+"ngay": "2026-12-14",
 "nhom": "toan|12|btcc|5",
 "bai": "Bài tập cuối chương V",
 "nhan": "hoà nhập"
@@ -8904,7 +8926,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN12_BaiTapCuoiChuong6_T99_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_BaiTapCuoiChuong6_T99_HoaNhap.docx",
 "kb": 590,
-"ngay": "2026-11-20",
+"ngay": "2026-12-14",
 "nhom": "toan|12|btcc|6",
 "bai": "Bài tập cuối chương VI",
 "nhan": "hoà nhập"
@@ -9001,8 +9023,8 @@ window.HOC_LIEU = [
 "ten": "Chuyên đề – Bài 4. Vận dụng đạo hàm để giải quyết một số bài toán tối ưu (hoà nhập)",
 "file": "KHBD_TOAN12_CD2_Bai4_DaoHamToiUu_T18-22_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_CD2_Bai4_DaoHamToiUu_T18-22_HoaNhap.docx",
-"kb": 1855,
-"ngay": "2026-11-14",
+"kb": 1856,
+"ngay": "2026-12-14",
 "nhom": "toan|12|cd|4",
 "bai": "Chuyên đề – Bài 4. Vận dụng đạo hàm để giải quyết một số bài toán tối ưu",
 "nhan": "hoà nhập"
@@ -9016,7 +9038,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN12_CD3_Bai5_TienTeLaiSuat_T25-27_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_CD3_Bai5_TienTeLaiSuat_T25-27_HoaNhap.docx",
 "kb": 903,
-"ngay": "2026-11-14",
+"ngay": "2026-12-14",
 "nhom": "toan|12|cd|5",
 "bai": "Chuyên đề – Bài 5. Tiền tệ. Lãi suất",
 "nhan": "hoà nhập"
@@ -9029,8 +9051,8 @@ window.HOC_LIEU = [
 "ten": "Chuyên đề – Bài 6. Tín dụng. Vay nợ (hoà nhập)",
 "file": "KHBD_TOAN12_CD3_Bai6_TinDungVayNo_T28-30_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_CD3_Bai6_TinDungVayNo_T28-30_HoaNhap.docx",
-"kb": 596,
-"ngay": "2026-11-14",
+"kb": 597,
+"ngay": "2026-12-14",
 "nhom": "toan|12|cd|6",
 "bai": "Chuyên đề – Bài 6. Tín dụng. Vay nợ",
 "nhan": "hoà nhập"
@@ -9043,8 +9065,8 @@ window.HOC_LIEU = [
 "ten": "Chuyên đề – Bài 7. Đầu tư tài chính. Lập kế hoạch tài chính cá nhân (hoà nhập)",
 "file": "KHBD_TOAN12_CD3_Bai7_DauTuTaiChinh_T31-33_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_CD3_Bai7_DauTuTaiChinh_T31-33_HoaNhap.docx",
-"kb": 773,
-"ngay": "2026-11-14",
+"kb": 774,
+"ngay": "2026-12-14",
 "nhom": "toan|12|cd|7",
 "bai": "Chuyên đề – Bài 7. Đầu tư tài chính. Lập kế hoạch tài chính cá nhân",
 "nhan": "hoà nhập"
@@ -9072,7 +9094,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN12_OnTapCuoiKi2_T100-101_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_OnTapCuoiKi2_T100-101_HoaNhap.docx",
 "kb": 418,
-"ngay": "2026-11-20",
+"ngay": "2026-12-14",
 "nhom": "toan|12|otck|1",
 "bai": "Ôn tập cuối học kì I",
 "nhan": "hoà nhập"
@@ -9086,7 +9108,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN12_OnTapGiuaKi2_T79_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_OnTapGiuaKi2_T79_HoaNhap.docx",
 "kb": 384,
-"ngay": "2026-11-20",
+"ngay": "2026-12-14",
 "nhom": "toan|12|otgk|1",
 "bai": "Ôn tập giữa học kì I",
 "nhan": "hoà nhập"
@@ -9128,7 +9150,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN12_TNGeoGebra_DoHoa3D_T105_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_TNGeoGebra_DoHoa3D_T105_HoaNhap.docx",
 "kb": 1223,
-"ngay": "2026-11-20",
+"ngay": "2026-12-14",
 "nhom": "toan|12|file|TOAN12_TNGeoGebra_DoHoa3D",
 "bai": "TNGeo Gebra Do Hoa3D (tiết 105)",
 "nhan": "hoà nhập"
@@ -9156,7 +9178,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN12_TNGeoGebra_TichPhan_HinhThang_T104_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_TNGeoGebra_TichPhan_HinhThang_T104_HoaNhap.docx",
 "kb": 844,
-"ngay": "2026-11-20",
+"ngay": "2026-12-14",
 "nhom": "toan|12|file|TOAN12_TNGeoGebra_TichPhan_HinhThang",
 "bai": "TNGeo Gebra Tich Phan Hinh Thang (tiết 104)",
 "nhan": "hoà nhập"
