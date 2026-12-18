@@ -5,6 +5,8 @@
 exclude:
   - template_anonim
   - mon/cong_nghe/khbd
+  - mon/chuyen_de_ai/ke_hoach
+  - mon/chuyen_de_ai/khbd
   - mon/dia_li/khbd
   - mon/gdkt_pl/khbd
   - mon/hoa_hoc/khbd

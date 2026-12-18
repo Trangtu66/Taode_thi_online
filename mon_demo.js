@@ -1092,5 +1092,335 @@ window.MON_DEMO = {
     "nguon": "SGK Công nghệ 12 – Lâm nghiệp, Thuỷ sản (KNTT), tr.7 – 11"
    }
   ]
+ },
+ "chuyen_de_ai": {
+  "ten": "Chuyên đề giáo dục AI",
+  "mau": "#0F766E",
+  "bieu_tuong": "🤖",
+  "kho": "mon/chuyen_de_ai",
+  "de": [
+   {
+    "khu": "cc",
+    "khoi": 10,
+    "ten": "Bài 1. Vai trò kiểm soát của con người và rủi ro của sản phẩm AI",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai1_k10.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop10/ai_cc_bai1_k10.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 10 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 10,
+    "ten": "Bài 2. Luật pháp, quy định và đạo đức trong sử dụng, sáng tạo AI",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai2_k10.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop10/ai_cc_bai2_k10.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 10 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 10,
+    "ten": "Bài 3. Ứng dụng AI trong thực tiễn Việt Nam và học tập",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai3_k10.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop10/ai_cc_bai3_k10.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 10 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 10,
+    "ten": "Bài 4. Thiết kế prompt phù hợp với mục tiêu",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai4_k10.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop10/ai_cc_bai4_k10.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 10 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 10,
+    "ten": "Bài 5. Phân biệt AI tạo sinh, phân loại và dự đoán",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai5_k10.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop10/ai_cc_bai5_k10.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 10 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 10,
+    "ten": "Bài 6. Chất lượng dữ liệu quyết định chất lượng AI",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai6_k10.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop10/ai_cc_bai6_k10.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 10 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 10,
+    "ten": "Bài 7. Từ mục tiêu đến cấu trúc một hệ thống AI",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai7_k10.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop10/ai_cc_bai7_k10.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 10 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 10,
+    "ten": "Bài 8. Vấn đề phát sinh và ý nghĩa của việc tối ưu hóa AI",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai8_k10.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop10/ai_cc_bai8_k10.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 10 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 11,
+    "ten": "Bài 1. Quy trình sử dụng AI và vai trò kiểm soát của con người",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai1_k11.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop11/ai_cc_bai1_k11.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 11 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 11,
+    "ten": "Bài 2. Ai bền vững, công bằng và có ích cho xã hội",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai2_k11.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop11/ai_cc_bai2_k11.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 11 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 11,
+    "ten": "Bài 3. Quyền dữ liệu và phòng tránh rủi ro vi phạm khi dùng AI",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai3_k11.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop11/ai_cc_bai3_k11.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 11 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 11,
+    "ten": "Bài 4. Thiết kế tính năng AI hỗ trợ học tập",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai4_k11.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop11/ai_cc_bai4_k11.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 11 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 11,
+    "ten": "Bài 5. Prompt nâng cao và các công nghệ AI cơ bản",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai5_k11.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop11/ai_cc_bai5_k11.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 11 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 11,
+    "ten": "Bài 6. Ứng dụng mạng nơ-ron, phân cụm và phân lớp",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai6_k11.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop11/ai_cc_bai6_k11.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 11 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 11,
+    "ten": "Bài 7. Thiết kế tổng thể một hệ thống AI",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai7_k11.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop11/ai_cc_bai7_k11.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 11 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 11,
+    "ten": "Bài 8. Vận hành công nghệ và liên kết các thành phần trong hệ thống AI",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai8_k11.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop11/ai_cc_bai8_k11.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 11 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 12,
+    "ten": "Bài 1. Quyền kiểm soát và trách nhiệm của con người trong vòng đời AI",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai1_k12.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop12/ai_cc_bai1_k12.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 12 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 12,
+    "ten": "Bài 2. Nguyên tắc đạo đức và trách nhiệm công dân trong xã hội AI",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai2_k12.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop12/ai_cc_bai2_k12.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 12 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 12,
+    "ten": "Bài 3. Đánh giá rủi ro, quyền và trách nhiệm trong hệ sinh thái AI",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai3_k12.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop12/ai_cc_bai3_k12.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 12 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 12,
+    "ten": "Bài 4. Lựa chọn ý tưởng công cụ AI cho học tập và cuộc sống",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai4_k12.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop12/ai_cc_bai4_k12.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 12 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 12,
+    "ten": "Bài 5. Công cụ phát triển AI và cách đánh giá hiệu quả hệ thống",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai5_k12.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop12/ai_cc_bai5_k12.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 12 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 12,
+    "ten": "Bài 6. Lựa chọn phương án thiết kế và vận hành hệ thống AI",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai6_k12.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop12/ai_cc_bai6_k12.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 12 (tài liệu Bộ GDĐT, QĐ 2422)"
+   },
+   {
+    "khu": "cc",
+    "khoi": 12,
+    "ten": "Bài 7. Vai trò và hợp tác trong phát triển sản phẩm AI",
+    "phut": 15,
+    "cau": [
+     4,
+     1,
+     3
+    ],
+    "link": "ai_cc_bai7_k12.html",
+    "word": "mon/chuyen_de_ai/trac_nghiem/lop12/ai_cc_bai7_k12.docx",
+    "nguon": "KHBD chuyên đề giáo dục AI lớp 12 (tài liệu Bộ GDĐT, QĐ 2422)"
+   }
+  ]
  }
 };
