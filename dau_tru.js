@@ -34,6 +34,12 @@
   function batDau() {
     var s = document.createElement('style'); s.textContent = CSS; document.head.appendChild(s);
     quet(document);
+    // Một số bàn phím (Samsung, Laban Key, bàn phím ký hiệu) gõ ra dấu trừ “−”, “–” → đổi ngay thành "-" để chấm đúng
+    document.addEventListener('input', function (e) {
+      var t = e.target; if (!t || !t.matches || !t.matches('input[inputmode="decimal"]')) return;
+      var v = t.value.replace(/[−‐-―﹣－]/g, '-');
+      if (v !== t.value) { var c = t.selectionStart; t.value = v; try { t.setSelectionRange(c, c); } catch (x) {} }
+    }, true);
     new MutationObserver(function (ds) {
       ds.forEach(function (d) { d.addedNodes.forEach(function (n) { if (n.nodeType !== 1) return; if (n.matches && n.matches('input[inputmode="decimal"]')) gan(n); else quet(n); }); });
     }).observe(document.body, { childList: true, subtree: true });

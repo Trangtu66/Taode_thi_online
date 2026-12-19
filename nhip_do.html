@@ -851,7 +851,7 @@ const GV = {
     $('ansCount').textContent = `${a}/${n} đã trả lời`;
   },
   shortOk(v, c) {
-    const norm = x => String(x).trim().toLowerCase().replace(/\s+/g, '').replace(/,/g, '.');
+    const norm = x => String(x).trim().toLowerCase().replace(/\s+/g, '').replace(/[−‐-―﹣－]/g, '-').replace(/,/g, '.');   // “−”, “–” của bàn phím → "-"
     const a = norm(v), b = norm(c);
     if (a === b) return true;
     const x = parseFloat(a), y = parseFloat(b);
@@ -1185,6 +1185,6 @@ const HS = {
 
 if (IS_HS) HS.init(); else GV.init();
 </script>
-<script src="dau_tru.js?v=20261219a"></script>
+<script src="dau_tru.js?v=20261219b"></script>
 </body>
 </html>

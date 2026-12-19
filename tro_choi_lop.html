@@ -297,7 +297,7 @@ function veDoi(){
   $('ten-doi').querySelectorAll('input').forEach(i => i.oninput = () => { TEN_DOI[+i.dataset.j] = i.value.trim() || G_.DOI[+i.dataset.j].ten; ghi('tcl_ten_doi', JSON.stringify(TEN_DOI)); dtVeDs(); dtSom(); });
   dtVeDs(); dtSom();
 }
-function soCua(v){ const s = String(v == null ? '' : v).trim().replace(/,/g, '.'); if (!/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return null; const x = parseFloat(s); return isNaN(x) ? null : x; }
+function soCua(v){ const s = String(v == null ? '' : v).trim().replace(/[−‐-―﹣－]/g, '-').replace(/,/g, '.'); if (!/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return null; const x = parseFloat(s); return isNaN(x) ? null : x; }
 function chuanHoa(de){
   const out = [], ten = {mcq:'Phần I · Trắc nghiệm 4 lựa chọn', tf:'Phần II · Đúng / Sai', short:'Phần III · Trả lời ngắn'};
   ['mcq', 'tf', 'short'].forEach(type => (de.parts || []).filter(p => p.type === type).forEach(part => (part.questions || []).forEach(q => {

@@ -1485,7 +1485,7 @@ function ratioForCount(n){
    HS gõ dấu phẩy theo thói quen (-0,3; 0,67); dấu chấm tự đổi thành phẩy. Khi chấm, phẩy được quy đổi ngầm thành chấm. */
 const SA_MAX = 4;
 function saClean(v){
-  let s = String(v==null?"":v).replace(/\./g, ",").replace(/[^0-9,\-]/g, "");
+  let s = String(v==null?"":v).replace(/[−‐-―﹣－]/g, "-").replace(/\./g, ",").replace(/[^0-9,\-]/g, "");   // dấu trừ “−”, “–” của một số bàn phím → "-"
   s = (s.startsWith("-") ? "-" : "") + s.replace(/-/g, "");
   const k = s.indexOf(",");
   if(k>=0) s = s.slice(0, k+1) + s.slice(k+1).replace(/,/g, "");
