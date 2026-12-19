@@ -1,6 +1,7 @@
 // BỘ CHỌN ĐỀ DÙNG CHUNG cho mọi trò chơi (Rung chuông vàng, Kéo co, Đua xe – dau_truong.html; Thi đấu theo nhịp độ – nhip_do.html).
 // Một giao diện, một thứ tự nguồn đề: 🎮 Đề game · 📘 Bài củng cố · 🗂 Ngân hàng đề của tôi · 🔗 Dán link.
 // Đề vừa chọn được nhớ trên máy (localStorage) để trò chơi khác nạp lại đúng đề đó bằng một nút.
+// Đề ôn tập cuối kì: ChonDe.giuThuTu(de, ten) = true (gắn sẵn de.meta.giuThuTu) → game giữ thứ tự câu Phần I → II → III.
 // Dùng: ChonDe.mo((de, ten) => { ...nạp đề vào game...; }[, {tabs:['game','cc'], tieuDe, moTa}])  – tabs: chỉ hiện các ngăn này (trang HS tự chơi)   – de: {meta, parts:[{type, questions}]}; hàm nạp báo lỗi bằng throw.
 //       ChonDe.ganNhat() -> {ten, link|id} hoặc null;  ChonDe.napGanNhat(onPick) -> Promise
 // Cần: cau_hinh.js (DANH_SACH_BAI, KQ_API), lz-string.
@@ -199,11 +200,20 @@
   }
 
   // ---------------------------------------------------------------- nạp đề
+  // Đề ôn tập cuối kì (GV yêu cầu 19/12/2026): game giữ nguyên thứ tự câu – Phần I 4 lựa chọn → Phần II Đúng/Sai → Phần III Trả lời ngắn,
+  // không đảo câu, không xếp lại theo 3 mức. Đề "… Đề 3 mức" vẫn chơi 3 mức như cũ.
+  var CUOI_KI = /cu[ốo]i\s*(h[ọo]c\s*)?k[ìỳiy]/i;
+  function giuThuTu(de, ten) {
+    var m = (de && de.meta) || {}, t = (m.title || '') + ' ' + (ten || '');
+    if (m.de3Muc || m.duaXe3Muc || /(Đề|Đua xe) 3 mức/.test(t)) return false;
+    return !!m.giuThuTu || CUOI_KI.test(t);
+  }
   function nap(layDe, ten, nho) {
     trangThai('⏳ Đang tải “' + ten + '”…');
     return Promise.resolve().then(layDe).then(function (de) {
       if (!de || !Array.isArray(de.parts)) throw new Error('Không đọc được nội dung đề.');
       if (!(de.meta && de.meta.title)) { de.meta = Object.assign({}, de.meta, { title: ten }); }
+      if (giuThuTu(de, ten)) de.meta.giuThuTu = true;
       st.onPick(de, ten);
       nho.ten = (de.meta && de.meta.title) || ten; ghi(KEY_DE, JSON.stringify(nho));
       var n = 0; (de.parts || []).forEach(function (p) { n += (p.questions || []).length; });
@@ -225,5 +235,5 @@
     $('cd-modal').classList.add('on'); trangThai('Chọn một đề trong danh sách.'); ve(); }
   function dong() { var m = $('cd-modal'); if (m) m.classList.remove('on'); }
 
-  window.ChonDe = { mo: mo, dong: dong, ganNhat: ganNhat, napGanNhat: napGanNhat, deTheoLink: deTheoLink };
+  window.ChonDe = { mo: mo, dong: dong, ganNhat: ganNhat, napGanNhat: napGanNhat, deTheoLink: deTheoLink, giuThuTu: giuThuTu };
 })();

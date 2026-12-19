@@ -36,7 +36,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
     <script src="cau_hinh.js"></script>
 <script src="mon_hien.js"></script>
-<script src="chon_de.js?v=20261126b"></script>
+<script src="chon_de.js?v=20261219a"></script>
 <script src="race3d.js?v=20261126b"></script>
 <script src="tug3d.js?v=20261123c"></script>
 <script src="game3d_chung.js?v=20261126a"></script>
@@ -1960,6 +1960,9 @@
         // 6. BIẾN TRẠNG THÁI TOÀN CỤC & SẢNH CHỜ "ĐẤU TRƯỜNG KIẾN THỨC"
         let examQuestions = getPreset1Questions();
         let currentExamTitle = 'Đề mẫu 22 câu';
+        // Đề ôn tập cuối kì (19/12/2026): giữ thứ tự Phần I → II → III, Đua xe không trộn câu, không đua 3 mức (xem ChonDe.giuThuTu)
+        let examGiuThuTuTen = '';
+        const deGiuThuTu = () => !!examGiuThuTuTen && examGiuThuTuTen === currentExamTitle;
         let isGameStarted = false; // false khi đang ở Trang Chuẩn Bị "ĐẤU TRƯỜNG KIẾN THỨC"
         let bellIndex = 0;
         let bellRevealed = false;
@@ -5407,6 +5410,7 @@
             if (!questions.length) throw new Error('Đề không có câu 4 lựa chọn, Đúng/Sai hoặc trả lời ngắn.');
             examQuestions = questions;
             currentExamTitle = (de.meta && de.meta.title) || fallbackTitle || 'Đề từ kho';
+            examGiuThuTuTen = (window.ChonDe && ChonDe.giuThuTu ? ChonDe.giuThuTu(de, currentExamTitle) : !!(de.meta && de.meta.giuThuTu)) ? currentExamTitle : '';
             practiceAnswers = {};
             syncAllViewsAfterLoad();
             const cnt = t => questions.filter(q => q.type === t).length;
@@ -5952,10 +5956,10 @@
             const sel = document.getElementById('race-count');
             const want = (!sel || sel.value === 'all') ? examQuestions.length : parseInt(sel.value, 10);
             raceTotal = Math.max(1, Math.min(want || 10, examQuestions.length));
-            const tang = (document.getElementById('race-3muc') || {}).checked ? raceChiaMuc() : null;
+            const tang = !deGiuThuTu() && (document.getElementById('race-3muc') || {}).checked ? raceChiaMuc() : null;
             raceMuc = tang ? [tang[0].length, tang[0].length + tang[1].length, examQuestions.length] : null;
             if (raceMuc) raceTotal = examQuestions.length;
-            raceShuffle = !!(document.getElementById('race-shuffle') || {}).checked;
+            raceShuffle = !deGiuThuTu() && !!(document.getElementById('race-shuffle') || {}).checked;
             racePenaltyMs = (parseInt((document.getElementById('race-penalty') || {}).value, 10) || 5) * 1000;
             raceDriveMs = (parseInt((document.getElementById('race-drive') || {}).value, 10) || 5) * 1000;
             raceTurbo = !!(document.getElementById('race-turbo') || { checked: true }).checked;
@@ -6006,12 +6010,18 @@
             const sel = document.getElementById('race-count');
             const titleEl = document.getElementById('race-exam-title');
             if (titleEl) titleEl.innerText = `${currentExamTitle} (${examQuestions.length} câu)`;
-            const cb = document.getElementById('race-3muc'), info = document.getElementById('race-3muc-info'), tang = raceChiaMuc();
+            const giu = deGiuThuTu(), cb = document.getElementById('race-3muc'), info = document.getElementById('race-3muc-info'), tang = giu ? null : raceChiaMuc();
+            const cbTron = document.getElementById('race-shuffle');
+            if (cbTron) {   // đề ôn tập cuối kì: tắt trộn câu (nhớ lựa chọn cũ để trả lại khi nạp đề khác)
+                if (giu && !cbTron.dataset.giu) { cbTron.dataset.giu = cbTron.checked ? '1' : '0'; cbTron.checked = false; }
+                else if (!giu && cbTron.dataset.giu) { cbTron.checked = cbTron.dataset.giu === '1'; delete cbTron.dataset.giu; }
+                if (giu) cbTron.disabled = true;
+            }
             if (cb) {
                 const chay = raceState === 'countdown' || raceState === 'running';
                 cb.disabled = !tang || chay;
                 if (!tang) cb.checked = false; else if (cb.dataset.de !== currentExamTitle) { cb.checked = true; cb.dataset.de = currentExamTitle; }
-                if (info) info.innerText = tang ? `(${tang[0].length} Biết → ${tang[1].length} Hiểu → ${tang[2].length} Vận dụng)` : '(đề chưa ghi mức độ từng câu)';
+                if (info) info.innerText = tang ? `(${tang[0].length} Biết → ${tang[1].length} Hiểu → ${tang[2].length} Vận dụng)` : giu ? '(đề ôn tập cuối kì: giữ thứ tự Phần I → II → III)' : '(đề chưa ghi mức độ từng câu)';
                 const lbl = document.getElementById('race-3muc-lbl'); if (lbl) lbl.classList.toggle('opacity-50', !tang);
                 if (sel && !chay) sel.disabled = !!(tang && cb.checked);
                 if (!cb.dataset.nghe) { cb.dataset.nghe = '1'; cb.addEventListener('change', () => { if (sel) sel.disabled = cb.checked; }); }
@@ -6211,7 +6221,7 @@
             const startBtn = document.getElementById('race-start-btn');
             if (startBtn) startBtn.disabled = raceState === 'countdown' || raceState === 'running';
             if (startBtn) startBtn.classList.toggle('opacity-50', startBtn.disabled);
-            ['race-count', 'race-penalty', 'race-drive', 'race-turbo', 'race-shuffle'].forEach(id => { const el = document.getElementById(id); if (el) el.disabled = raceState === 'countdown' || raceState === 'running'; });
+            ['race-count', 'race-penalty', 'race-drive', 'race-turbo', 'race-shuffle'].forEach(id => { const el = document.getElementById(id); if (el) el.disabled = raceState === 'countdown' || raceState === 'running' || (id === 'race-shuffle' && deGiuThuTu()); });
             const cb3 = document.getElementById('race-3muc'), rc = document.getElementById('race-count');
             if (cb3 && rc && cb3.checked && !cb3.disabled) rc.disabled = true;   // đua 3 mức: chạy hết các câu của đề
             renderRaceTrack();

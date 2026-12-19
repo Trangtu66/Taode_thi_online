@@ -15,7 +15,7 @@
 <script src="https://unpkg.com/mqtt@5.3.4/dist/mqtt.min.js"></script>
 <script src="cau_hinh.js"></script>
 <script src="mon_hien.js"></script>
-<script src="chon_de.js?v=20261126b"></script>
+<script src="chon_de.js?v=20261219a"></script>
 <script src="game3d_chung.js?v=20261126a"></script>
 <!-- Giọng nói tiếng Việt (25/11/2026): điện thoại HS nói kết quả, màn hình GV đọc đáp án – am_thanh/giong/ -->
 <script src="giong_noi.js?v=20261125b"></script>
@@ -562,7 +562,7 @@ const GV = {
       const n = t => all.filter(q => q.type === t).length;
       $('nMcq').textContent = n('mcq'); $('nTf').textContent = n('tf'); $('nShort').textContent = n('short');
       $('useMcq').checked = n('mcq') > 0; $('useTf').checked = n('tf') > 0; $('useShort').checked = n('short') > 0;
-      $('setOpts').classList.remove('hidden'); this.ve3Muc();
+      $('setOpts').classList.remove('hidden'); this.ve3Muc(); this.veTron();
       this.setStatus(`✅ Đã nạp <b>${esc(this.title)}</b>: ${all.length} câu.`, 'ok');
       this.updateStart();
     } catch (e) {
@@ -696,6 +696,14 @@ const GV = {
     const m = qs.map(mucNd);
     return !m.includes(-1) && [0, 1, 2].every(k => m.includes(k));
   },
+  // Đề ôn tập cuối kì (19/12/2026): giữ thứ tự Phần I → II → III, không đảo câu (nhớ lựa chọn cũ để trả lại khi nạp đề khác)
+  giuThuTu() { return !!(this.de && window.ChonDe && ChonDe.giuThuTu && ChonDe.giuThuTu(this.de, this.title)); },
+  veTron() {
+    const cb = $('shuf'), giu = this.giuThuTu();
+    if (giu && !cb.dataset.giu) { cb.dataset.giu = cb.checked ? '1' : '0'; cb.checked = false; }
+    else if (!giu && cb.dataset.giu) { cb.checked = cb.dataset.giu === '1'; delete cb.dataset.giu; }
+    cb.disabled = giu; cb.parentNode.title = giu ? 'Đề ôn tập cuối kì: giữ thứ tự Phần I (4 lựa chọn) → Phần II (Đúng/Sai) → Phần III (Trả lời ngắn).' : '';
+  },
   ve3Muc() { $('m3Lbl').classList.toggle('hidden', !this.co3Muc(this.all || [])); },
   mucCua(i) { if (!this.muc3 || i < 0) return -1; const k = this.muc3.findIndex(e => i < e); return k < 0 ? 2 : k; },
   diemMuc(p, k) {   // điểm mức của HS (thang 10): tổng phần đúng của các câu trong mức / số câu của mức
@@ -728,7 +736,7 @@ const GV = {
   startGame() {
     const types = this.selTypes();
     this.qs = this.all.filter(q => types.includes(q.type));
-    if ($('shuf').checked) for (let i = this.qs.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [this.qs[i], this.qs[j]] = [this.qs[j], this.qs[i]]; }
+    if ($('shuf').checked && !this.giuThuTu()) for (let i = this.qs.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [this.qs[i], this.qs[j]] = [this.qs[j], this.qs[i]]; }
     if ($('shufOpt').checked) this.qs = this.qs.map(q => {   // đảo vị trí A–D mỗi trận (đề game công khai ở Tự chơi, thứ tự cố định → HS nhớ chữ cái)
       if (q.type !== 'mcq') return q;
       const p = q.opts.map((_, i) => i);

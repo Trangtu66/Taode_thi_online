@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script src="chon_de.js?v=20261126b"></script>
+<script src="chon_de.js?v=20261219a"></script>
 <!-- Sân 3D và âm thanh DÙNG CHUNG với các game trình chiếu (dau_truong.html, nhip_do.html) -->
 <script src="game3d_chung.js?v=20261126a"></script>
 <script src="bell3d.js?v=20261123c"></script>
@@ -416,7 +416,9 @@ let V = null;               // ván đang chơi
 // Đua xe chơi 3 mức với mọi đề có ghi mức độ từng câu (như trước); game khác chỉ chơi 3 mức với Đề 3 mức.
 let MUC3 = null;
 const laDe3Muc = () => !!(DE && ((DE.meta && (DE.meta.de3Muc || DE.meta.duaXe3Muc)) || /(Đề|Đua xe) 3 mức/.test(DE_TEN)));
-const choi3Muc = () => (GAME === 'race' || laDe3Muc()) ? chiaMuc(CAU_DE) : null;
+// Đề ôn tập cuối kì (19/12/2026): giữ thứ tự Phần I → II → III, Đua xe cũng không xếp lại theo 3 mức
+const giuThuTuDe = () => !!(DE && window.ChonDe && ChonDe.giuThuTu && ChonDe.giuThuTu(DE, DE_TEN));
+const choi3Muc = () => (laDe3Muc() || (GAME === 'race' && !giuThuTuDe())) ? chiaMuc(CAU_DE) : null;
 const XONG_3_MUC = { bell:'em RUNG CHUÔNG VÀNG!', tug:'em thắng Máy cả trận kéo co!', nhip:'em giữ nhịp tới cuối!', bom:'em là chuyên gia gỡ bom!',
   farm:'vụ mùa bội thu!', rpg:'em là anh hùng đấu trường!', thoat:'cả đội thoát hiểm thành công!', may:'em đã lên tới đỉnh mây!',
   khoe:'em lên bục nhận huy chương!', mua:'vũ công xuất sắc!' };
@@ -642,6 +644,7 @@ function veTenDe(){
   const ds = CAU_DE; if (!ds.length) return;
   const dem = t => ds.filter(c => c.type === t).length, m = choi3Muc();
   const goiY = m ? `<br>🏁 Chơi 3 mức: Mức 1 ${m[0].length} câu Biết → Mức 2 ${m[1].length} câu Hiểu → Mức 3 ${m[2].length} câu Vận dụng`
+    : giuThuTuDe() ? '<br>📋 Đề ôn tập cuối kì: chơi đúng thứ tự Phần I (4 lựa chọn) → Phần II (Đúng/Sai) → Phần III (Trả lời ngắn).'
     : GAME === 'race' ? '<br>🏁 Đề này không ghi mức độ từng câu nên Đua xe chơi một chặng. Chọn đề “🏁 Đề 3 mức” để chơi 3 mức.'
     : GAME ? '<br>Chọn đề “🏁 Đề 3 mức” để chơi 3 mức (Biết → Hiểu → Vận dụng).' : '';
   $('de-ten').innerHTML = `${esc(DE_TEN)}<small>${ds.length} câu · ${dem('mcq')} trắc nghiệm · ${dem('tf')} Đúng/Sai · ${dem('short')} trả lời ngắn${goiY}</small>`;
