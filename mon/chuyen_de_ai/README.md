@@ -4,6 +4,16 @@ Nội dung cốt lõi 12 tiết/lớp/năm học theo Khung nội dung giáo d�
 
 Trang danh mục: https://trangtu66.github.io/Taode_thi_online/chuyen_de_ai.html
 
+<!-- SACH_AI_BAT_DAU -->
+## Tài liệu học tập (dạng SGK) cho học sinh
+
+Mỗi khối một cuốn, đủ 12 tiết: Khởi động – Khám phá – Luyện tập – Vận dụng – Ghi nhớ – Tự đánh giá, có tranh minh họa, sơ đồ, bảng thuật ngữ và quy tắc an toàn khi dùng AI.
+
+- [Tài liệu học tập Giáo dục AI lớp 10 (Word)](tai_lieu_hoc_tap/TaiLieuHocTap_GiaoDucAI_Lop10.docx)
+- [Tài liệu học tập Giáo dục AI lớp 11 (Word)](tai_lieu_hoc_tap/TaiLieuHocTap_GiaoDucAI_Lop11.docx)
+- [Tài liệu học tập Giáo dục AI lớp 12 (Word)](tai_lieu_hoc_tap/TaiLieuHocTap_GiaoDucAI_Lop12.docx)
+
+<!-- SACH_AI_KET_THUC -->
 ## Lớp 10
 
 ```mermaid

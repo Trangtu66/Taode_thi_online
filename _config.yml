@@ -7,6 +7,7 @@ exclude:
   - mon/cong_nghe/khbd
   - mon/chuyen_de_ai/ke_hoach
   - mon/chuyen_de_ai/khbd
+  - mon/chuyen_de_ai/tai_lieu_hoc_tap
   - mon/dia_li/khbd
   - mon/gdkt_pl/khbd
   - mon/hoa_hoc/khbd
