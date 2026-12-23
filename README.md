@@ -974,31 +974,35 @@ graph TD
 ```mermaid
 %%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
 graph TD
-    G["🎯<BR/>ÔN TẬP<BR/>CUỐI KÌ I"]:::root
-    G --> A["① Chương I –<br/>II"]:::n1
-    G --> B["② Chương III –<br/>Tam giác"]:::n2
-    G --> C["③ Chương IV –<br/>Vectơ"]:::n3
-    G --> D["④ Chương V –<br/>Thống kê"]:::n4
+    G["🎯<br/>ÔN TẬP<br/>CUỐI KÌ I"]:::root
+    G --> A["① Chương I – II"]:::n1
+    G --> B["② Chương III – Tam giác"]:::n2
+    G --> C["③ Chương IV – Vectơ"]:::n3
+    G --> D["④ Chương V – Thống kê"]:::n4
+    G --> E["⑤ Cấu trúc đề (90 phút)"]:::n5
 
-    A --> A1["Mệnh đề, phủ định"]:::l1
-    A --> A2["★ Phép toán tập<br/>hợp"]:::l1
-    A --> A3["Miền nghiệm BPT, hệ<br/>BPT"]:::l1
-    A --> A4["★ Max – min<br/>F = ax +<br/>by"]:::l1
+    A --> A1["Mệnh đề, phủ định, mệnh đề đảo"]:::l1
+    A --> A2["★ Tập hợp, tập con, tập rỗng"]:::l1
+    A --> A3["Miền nghiệm BPT, hệ BPT"]:::l1
+    A --> A4["★ Bài toán lãi lớn nhất, chi phí nhỏ nhất"]:::l1
 
-    B --> B1["★ GTLG góc 0°<br/>– 180°"]:::l2
-    B --> B2["★ Định lí côsin,<br/>sin"]:::l2
-    B --> B3["Diện tích, R, đường<br/>cao"]:::l2
-    B --> B4["Đo đạc thực tế"]:::l2
+    B --> B1["★ GTLG góc 0° – 180°"]:::l2
+    B --> B2["★ Định lí côsin, sin"]:::l2
+    B --> B3["Diện tích tam giác, R"]:::l2
 
-    C --> C1["Quy tắc ba điểm,<br/>HBH, hiệu"]:::l3
-    C --> C2["★ Toạ độ vectơ,<br/>trung điểm, trọng tâm"]:::l3
-    C --> C3["★ Tích vô hướng,<br/>vuông góc"]:::l3
-    C --> C4["Góc giữa hai vectơ"]:::l3
+    C --> C1["Quy tắc ba điểm, HBH, trọng tâm"]:::l3
+    C --> C2["★ Toạ độ vectơ, trung điểm"]:::l3
+    C --> C3["★ Tích vô hướng, vuông góc"]:::l3
+    C --> C4["Hợp lực (bài toán lực)"]:::l3
 
-    D --> D1["Số gần đúng, quy<br/>tròn"]:::l4
-    D --> D2["★ Trung bình, trung<br/>vị, tứ phân vị,<br/>mốt"]:::l4
-    D --> D3["★ R, ΔQ, s²,<br/>s"]:::l4
-    D --> D4["Giá trị bất thường"]:::l4
+    D --> D1["Số gần đúng, sai số"]:::l4
+    D --> D2["★ Trung bình, trung vị, tứ phân vị"]:::l4
+    D --> D3["★ R, ΔQ, s², s"]:::l4
+
+    E --> E1["I: 12 câu – 3,0 đ"]:::l5
+    E --> E2["II: 2 câu Đ/S – 2,0 đ"]:::l5
+    E --> E3["III: 4 câu trả lời ngắn – 2,0 đ"]:::l5
+    E --> E4["★ IV: 4 câu tự luận – 3,0 đ"]:::l5
 
     classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
     classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
