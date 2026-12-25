@@ -11,3 +11,6 @@
 @media (max-width: 640px) {
   .nav-game-menu { left: auto; right: 0; }
 }
+/* Mục "🎓 LMS" (Học trực tuyến): máy tính chỉ ghi LMS cho vừa thanh menu, điện thoại ghi đủ */
+.nav-lms .lms-dai { display: none; }
+@media (max-width: 1180px) { .nav-lms .lms-dai { display: inline; } }
