@@ -1056,6 +1056,7 @@ function initStudentFlow(examObj){
   if(ketQuaApi()) jsonp({action:"dsLop"}, 15000).then(d=>{
     document.getElementById("ds-lop").innerHTML = (d.lop||[]).map(l=>`<option value="${escHtml(l)}">`).join("");
   }).catch(()=>{});
+  hocSinhLMS();
   kiemTraDapAn().then(mo=>{ if(!mo) return;
     const bl = docBaiLam();
     document.getElementById("dapan-box").classList.remove("hidden");
@@ -1100,6 +1101,7 @@ function computeMaxPoints(examObj){
 }
 
 document.getElementById("start-btn").addEventListener("click", ()=>{
+  if(_lmsHS){ studentName = _lmsHS.ten; studentLop = _lmsHS.lop; startExam(); return; }   // đã đăng nhập trên trang LMS
   if(EXAM.meta.requireName){
     const nameInput = document.getElementById("student-name");
     const name = nameInput.value.trim();
@@ -1602,6 +1604,16 @@ function ketQuaApi(){
 }
 /* MỚI: học sinh chỉ xem đáp án, lời giải khi GV cho phép (chữa bài).
    GV mở bằng cách thêm tên đề (meta.title) vào window.MO_DAP_AN trong cau_hinh.js ("*" = mở tất cả). */
+/* Bài LMS: học sinh đăng nhập MỘT LẦN trên trang LMS (localStorage "lms_hs" = {ten, lop}, họ tên đã đối chiếu danh sách lớp)
+   → vào bài trắc nghiệm chương / bài kiểm tra không phải nhập lại họ tên, lớp. */
+let _lmsHS = null;
+function hocSinhLMS(){
+  if(!/^LMS /.test(maBai())) return;
+  try{ const h = JSON.parse(localStorage.getItem("lms_hs") || "null"); if(h && h.ten && h.lop) _lmsHS = {ten: String(h.ten), lop: String(h.lop)}; }catch(e){}
+  if(!_lmsHS) return;
+  const f = document.getElementById("landing-name-field");
+  f.innerHTML = `<div style="background:#ecfdf5;border:1px solid #a7f3d0;border-radius:10px;padding:10px 14px;margin-bottom:14px;color:#065f46">👤 <b>${escHtml(_lmsHS.ten)}</b> – Lớp <b>${escHtml(_lmsHS.lop)}</b><br><small>Em đã đăng nhập trên trang Học trực tuyến. Không phải em? <a href="lms_ontapck1_t10.html#dang-nhap">Đổi người học</a></small></div>`;
+}
 let _lmsVuaNop = false;   // bật khi học sinh vừa nộp bài trong phiên này (không lưu lại)
 function duocXemDapAn(){   // mở sẵn trong cau_hinh.js (dự phòng). Ghi "Tên đề|2026-10-24 10:30" = tự khoá sau thời điểm đó
   if(/^LMS /.test(maBai()) && _lmsVuaNop) return true;   // bài LMS: chỉ xem đáp án ngay sau khi nộp; mở lại đề / tải lại trang là tự khoá

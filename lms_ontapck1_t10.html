@@ -6,6 +6,7 @@
 <title>Ôn tập cuối kì I – Toán 10</title>
 <meta name="description" content="Học trực tuyến: video tóm tắt lý thuyết, bài tập từng chương và bài kiểm tra tổng hợp ôn tập cuối kì I Toán 10.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script src="cau_hinh.js"></script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
 <style>
@@ -74,6 +75,19 @@ th{background:var(--nhat);color:var(--nhan2)}
 .dieu-huong{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:6px}
 footer{text-align:center;color:var(--phu);font-size:13px;padding:0 16px 28px}
 .chua-co{background:var(--cam-nhat);color:var(--cam);border-radius:10px;padding:14px;font-size:15px}
+/* đăng nhập một lần cho cả LMS */
+.nguoi{grid-column:1/-1;display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:14px;color:#dbe9ff}
+.nguoi b{color:#fff}.nguoi button{all:unset;cursor:pointer;color:#cfe3ff;text-decoration:underline;font-size:13.5px}
+.nguoi button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#dn{position:fixed;inset:0;z-index:50;background:rgba(8,20,40,.55);display:none;align-items:center;justify-content:center;padding:16px}
+#dn.mo{display:flex}
+#dn .hop{background:var(--the);color:var(--chu);border-radius:16px;max-width:420px;width:100%;padding:22px;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+#dn h2{margin:0 0 4px;font-size:21px;color:var(--nhan2)}#dn p{margin:0 0 14px;color:var(--phu);font-size:14.5px}
+#dn label{display:block;font-weight:600;font-size:14.5px;margin:10px 0 4px}
+#dn input{width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--vien);border-radius:10px;background:var(--nen);color:var(--chu)}
+#dn input:focus{outline:none;border-color:var(--nhan)}
+#dn .loi{color:var(--do);font-size:14px;min-height:20px;margin-top:8px}
+#dn .xn{background:var(--xanh-nhat);border-radius:10px;padding:12px 14px;margin:6px 0 4px;font-size:15.5px}
 @media (max-width:860px){
   .dau{grid-template-columns:1fr;padding:12px 16px 14px}
   .tien::before{display:none}
@@ -92,6 +106,7 @@ footer{text-align:center;color:var(--phu);font-size:13px;padding:0 16px 28px}
     <div><h1>Ôn tập cuối kì I – Toán 10</h1>
     <p>Mỗi chương: xem video tóm tắt → đọc lý thuyết → làm 5 câu trắc nghiệm (10 điểm). Cuối cùng làm bài kiểm tra tổng hợp.</p></div>
     <div class="tien"><div class="thanh" role="progressbar" aria-label="Tiến độ học" aria-valuemin="0" aria-valuemax="100" id="thanh"><i id="thanh-i"></i></div><b id="tien-chu">0%</b></div>
+    <div class="nguoi" id="nguoi" hidden></div>
   </div>
 </header>
 
@@ -99,6 +114,15 @@ footer{text-align:center;color:var(--phu);font-size:13px;padding:0 16px 28px}
   <nav id="nav" aria-label="Các chương"></nav>
   <main id="noi-dung" tabindex="-1"></main>
 </div>
+<div id="dn" role="dialog" aria-modal="true" aria-labelledby="dn-t"><form class="hop" id="dn-form" novalidate>
+  <h2 id="dn-t">Đăng nhập vào học</h2>
+  <p>Em chỉ đăng nhập một lần. Các bài tập chương và bài kiểm tra sẽ tự dùng họ tên, lớp này.</p>
+  <div id="dn-nhap"><label for="dn-ten">Họ và tên</label><input id="dn-ten" autocomplete="name" placeholder="Ví dụ: Nguyễn Văn An">
+  <label for="dn-lop">Lớp</label><input id="dn-lop" maxlength="12" autocomplete="off" placeholder="Ví dụ: 10A1"></div>
+  <div id="dn-xn" hidden></div>
+  <div class="loi" id="dn-loi" role="alert"></div>
+  <div class="hang" id="dn-nut"><button class="nut" type="submit" id="dn-vao">Vào học</button></div>
+</form></div>
 <footer>THPT VT – Hệ thống học tập trực tuyến · Điểm bài làm được gửi cho giáo viên khi em nộp bài.</footer>
 
 <script>
@@ -173,7 +197,7 @@ function veChuong(c){
     <p style="margin:0 0 6px">5 câu trắc nghiệm 4 phương án: 3 câu Nhận biết, 2 câu Thông hiểu · mỗi câu 2 điểm · 10 phút.</p>
     ${oDiem(k)}
     <div class="hang"><a class="nut" href="${c.de}" target="_blank" rel="noopener">${k?"Làm lại bài tập":"Làm bài tập chương "+c.la} ↗</a></div>
-    <p class="chu-thich">Bài mở ở thẻ mới: em nhập họ tên, lớp rồi làm bài. Nộp xong quay lại trang này, điểm tự cập nhật. Đáp án, lời giải hiện khi giáo viên mở chữa bài.</p></section>
+    <p class="chu-thich">Bài mở ở thẻ mới, không phải nhập lại họ tên. Nộp xong em xem ngay đáp án, lời giải; quay lại trang này điểm tự cập nhật.</p></section>
   <div class="dieu-huong">${i>0?`<a class="nut phu" href="#c${i}">← Chương ${CHUONG[i-1].la}</a>`:"<span></span>"}
     ${i<CHUONG.length-1?`<a class="nut phu" href="#c${i+2}">Chương ${CHUONG[i+1].la} →</a>`:`<a class="nut phu" href="#kt">Bài kiểm tra →</a>`}</div>`;
 }
@@ -191,7 +215,7 @@ function veKT(){
     <ul class="ds-chuong">${CHUONG.map(c=>{ const kk = kq(c.ma); return `<li><i class="cham ${xongChuong(c)?"ok":""}"></i><a href="#c${c.so}">Chương ${c.la}. ${esc(c.ten)}</a><span>${kk?fmt(kk.max)+" điểm":"chưa làm bài tập"}</span></li>`; }).join("")}</ul>
     ${oDiem(k)}
     <div class="hang"><a class="nut" href="${KT.de}" target="_blank" rel="noopener">${k?"Làm lại bài kiểm tra":"Bắt đầu làm bài kiểm tra"} ↗</a></div>
-    <p class="chu-thich">Bài mở ở thẻ mới, tính giờ 90 phút. Kết quả được gửi cho giáo viên khi em nộp bài.</p></section>`;
+    <p class="chu-thich">Bài mở ở thẻ mới, không phải nhập lại họ tên, tính giờ 90 phút. Kết quả được gửi cho giáo viên khi em nộp bài.</p></section>`;
 }
 
 function hien(){
@@ -215,6 +239,61 @@ function hien(){
 window.addEventListener("hashchange", ()=>{ hien(); document.getElementById("noi-dung").focus({preventScroll:true}); window.scrollTo({top:0}); });
 window.addEventListener("storage", e=>{ if(e.key && e.key.indexOf("lms_kq_")===0) hien(); });
 document.addEventListener("visibilitychange", ()=>{ if(document.hidden) return; const v = document.getElementById("vd"); if(!v || v.paused) hien(); });
+/* ── Đăng nhập một lần: lưu "lms_hs" = {ten, lop}; trang làm bài (lam_bai.html) đọc lại, không hỏi nữa ── */
+const HS = ()=> LS.get("lms_hs", null);
+function veNguoi(){
+  const h = HS(), el = document.getElementById("nguoi");
+  if(!h){ el.hidden = true; return; }
+  el.hidden = false; el.innerHTML = `👤 <b>${esc(h.ten)}</b> – Lớp <b>${esc(h.lop)}</b> <button type="button" id="doi-hs">Đổi người học</button>`;
+  document.getElementById("doi-hs").onclick = moDN;
+}
+function jp(params, ms){   // JSONP tới máy chủ kết quả (Code.gs) – trả nguyên dữ liệu
+  return new Promise((res, rej)=>{
+    const api = window.KQ_API || ""; if(!/^https:\/\/script\.google(usercontent)?\.com\//.test(api)) return rej();
+    const cb = "cb_" + Math.random().toString(36).slice(2), sc = document.createElement("script");
+    const t = setTimeout(()=>{ xong(); rej(); }, ms || 12000);
+    function xong(){ clearTimeout(t); delete window[cb]; sc.remove(); }
+    window[cb] = d => { xong(); res(d || {}); }; sc.onerror = ()=>{ xong(); rej(); };
+    sc.src = api + "?" + new URLSearchParams({...params, callback: cb}); document.body.appendChild(sc);
+  });
+}
+let _cho = null;   // {ten, lop} chờ học sinh xác nhận họ tên chuẩn
+function moDN(){
+  const h = HS() || {}; _cho = null;
+  document.getElementById("dn-ten").value = h.ten || ""; document.getElementById("dn-lop").value = h.lop || "";
+  document.getElementById("dn-nhap").hidden = false; document.getElementById("dn-xn").hidden = true;
+  document.getElementById("dn-vao").textContent = "Vào học"; document.getElementById("dn-loi").textContent = "";
+  document.getElementById("dn").classList.add("mo"); setTimeout(()=> document.getElementById("dn-ten").focus(), 50);
+}
+function luuHS(ten, lop){ LS.set("lms_hs", {ten, lop, ts: Date.now()}); document.getElementById("dn").classList.remove("mo"); veNguoi(); }
+document.getElementById("dn-form").addEventListener("submit", ev=>{
+  ev.preventDefault();
+  const loi = document.getElementById("dn-loi"), nut = document.getElementById("dn-vao");
+  if(_cho){ luuHS(_cho.ten, _cho.lop); return; }
+  const ten = document.getElementById("dn-ten").value.trim().replace(/\s+/g, " ");
+  const lp = document.getElementById("dn-lop").value.trim().toUpperCase().replace(/\s+/g, "");
+  if(!ten){ loi.textContent = "Em nhập đầy đủ họ và tên."; document.getElementById("dn-ten").focus(); return; }
+  if(!lp){ loi.textContent = "Em nhập lớp (ví dụ 10A1)."; document.getElementById("dn-lop").focus(); return; }
+  loi.textContent = ""; nut.disabled = true; nut.textContent = "Đang kiểm tra…";
+  jp({action: "ktHS", lop: lp, ten}).then(d=>{
+    nut.disabled = false; nut.textContent = "Vào học";
+    if(d.coDS && !d.ok){ loi.textContent = d.loi || "Không tìm thấy họ tên trong danh sách lớp."; return; }
+    if(d.coDS && d.ten){   // lớp có danh sách: học sinh xác nhận đúng họ tên chuẩn để điểm ghép đúng sổ
+      _cho = {ten: d.ten, lop: lp};
+      document.getElementById("dn-nhap").hidden = true;
+      const xn = document.getElementById("dn-xn"); xn.hidden = false;
+      xn.innerHTML = `<div class="xn">Họ tên: <b>${esc(d.ten)}</b><br>Lớp: <b>${esc(lp)}</b></div><p style="margin:6px 0 0">Đúng là em chứ? <button type="button" class="nut phu" id="dn-lai" style="padding:4px 12px;margin-left:6px">Nhập lại</button></p>`;
+      document.getElementById("dn-lai").onclick = moDN;
+      nut.textContent = "Đúng, vào học"; nut.focus(); return;
+    }
+    luuHS(ten, lp);
+  }).catch(()=>{ nut.disabled = false; nut.textContent = "Vào học"; luuHS(ten, lp); });   // mất mạng: vẫn cho học
+});
+window.addEventListener("storage", e=>{ if(e.key === "lms_hs") veNguoi(); });
+if(location.hash === "#dang-nhap"){ history.replaceState(null, "", "#" + LS.get("lms_ck1_t10_dang", "c1")); moDN(); }
+else if(!HS()) moDN();
+veNguoi();
+
 if(!location.hash){ const d = LS.get("lms_ck1_t10_dang", "c1"); history.replaceState(null, "", "#" + d); }
 hien();
 </script>
