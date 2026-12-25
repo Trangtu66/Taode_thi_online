@@ -120,18 +120,6 @@
   "ngay": "25/12/2026"
  },
  {
-  "khoi": 11,
-  "phan": "LMS_OnTapCK1_Chuong1",
-  "ten": "ÔN TẬP CUỐI KÌ I – TOÁN 11 – TÓM TẮT LÝ THUYẾT CHƯƠNG I. HÀM SỐ LƯỢNG GIÁC VÀ PHƯƠNG TRÌNH LƯỢNG GIÁC",
-  "file": "VIDEO_BaiGiang_TOAN11_LMS_OnTapCK1_Chuong1.mp4",
-  "url": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN11_LMS_OnTapCK1_Chuong1.mp4",
-  "srt": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN11_LMS_OnTapCK1_Chuong1.srt",
-  "srt_vtt": "mon/toan/video_bai_giang/lop11/VIDEO_BaiGiang_TOAN11_LMS_OnTapCK1_Chuong1.vtt",
-  "pptx": "",
-  "phut": 3,
-  "ngay": "25/12/2026"
- },
- {
   "khoi": 12,
   "phan": "LMS_OnTapCK1_Chuong2",
   "ten": "ÔN TẬP CUỐI KÌ I – TOÁN 12 – TÓM TẮT LÝ THUYẾT CHƯƠNG II. VECTƠ VÀ HỆ TRỤC TỌA ĐỘ TRONG KHÔNG GIAN",
@@ -199,6 +187,18 @@
   "url": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN11_LMS_OnTapCK1_Chuong4.mp4",
   "srt": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN11_LMS_OnTapCK1_Chuong4.srt",
   "srt_vtt": "mon/toan/video_bai_giang/lop11/VIDEO_BaiGiang_TOAN11_LMS_OnTapCK1_Chuong4.vtt",
+  "pptx": "",
+  "phut": 3,
+  "ngay": "25/12/2026"
+ },
+ {
+  "khoi": 11,
+  "phan": "LMS_OnTapCK1_Chuong1",
+  "ten": "ÔN TẬP CUỐI KÌ I – TOÁN 11 – TÓM TẮT LÝ THUYẾT CHƯƠNG I. HÀM SỐ LƯỢNG GIÁC VÀ PHƯƠNG TRÌNH LƯỢNG GIÁC",
+  "file": "VIDEO_BaiGiang_TOAN11_LMS_OnTapCK1_Chuong1.mp4",
+  "url": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN11_LMS_OnTapCK1_Chuong1.mp4",
+  "srt": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN11_LMS_OnTapCK1_Chuong1.srt",
+  "srt_vtt": "mon/toan/video_bai_giang/lop11/VIDEO_BaiGiang_TOAN11_LMS_OnTapCK1_Chuong1.vtt",
   "pptx": "",
   "phut": 3,
   "ngay": "25/12/2026"
