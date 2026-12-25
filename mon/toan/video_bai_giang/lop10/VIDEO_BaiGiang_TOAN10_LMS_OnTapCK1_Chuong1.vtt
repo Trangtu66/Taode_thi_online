@@ -1,0 +1,133 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.472
+Chào các em.
+
+2
+00:00:02.822 --> 00:00:06.278
+Đây là video tóm tắt lý thuyết chương một.
+
+3
+00:00:06.628 --> 00:00:12.004
+Chương một gồm hai bài: mệnh đề, tập hợp và các phép toán trên tập hợp.
+
+4
+00:00:12.354 --> 00:00:15.834
+Chúng ta cùng nhìn lại những kiến thức trọng tâm.
+
+5
+00:00:18.184 --> 00:00:23.512
+Mệnh đề là một câu khẳng định đúng hoặc sai, và không thể vừa đúng vừa sai.
+
+6
+00:00:23.862 --> 00:00:27.654
+Câu hỏi hay câu cảm thán không phải là mệnh đề.
+
+7
+00:00:28.504 --> 00:00:32.392
+Câu x + 2 > 5 là mệnh đề chứa biến.
+
+8
+00:00:32.742 --> 00:00:38.070
+Thay ích bởi một giá trị cụ thể, ta mới được một mệnh đề đúng hoặc sai.
+
+9
+00:00:38.920 --> 00:00:42.832
+Mệnh đề phủ định của P kí hiệu là P gạch trên.
+
+10
+00:00:43.182 --> 00:00:47.118
+Hai mệnh đề này luôn có tính đúng sai trái ngược nhau.
+
+11
+00:00:49.468 --> 00:00:54.676
+Mệnh đề P ⇒ Q chỉ sai trong một trường hợp: P đúng mà Q sai.
+
+12
+00:00:55.026 --> 00:00:59.586
+Đổi chỗ hai vế, ta được mệnh đề đảo Q ⇒ P.
+
+13
+00:01:00.436 --> 00:01:05.356
+Mệnh đề tương đương P ⇔ Q đúng khi cả hai chiều kéo theo đều đúng.
+
+14
+00:01:05.706 --> 00:01:10.026
+Khi đó ta nói P là điều kiện cần và đủ để có Q.
+
+15
+00:01:10.876 --> 00:01:19.132
+Khi phủ định, lượng từ với mọi đổi thành tồn tại, lượng từ tồn tại đổi thành với mọi, đồng thời phủ định luôn tính chất phía sau.
+
+16
+00:01:21.482 --> 00:01:24.362
+Kí hiệu thuộc dùng cho phần tử.
+
+17
+00:01:24.712 --> 00:01:28.000
+Tập rỗng là tập không có phần tử nào.
+
+18
+00:01:28.350 --> 00:01:34.158
+Ta cho một tập hợp bằng cách liệt kê các phần tử, hoặc chỉ ra tính chất đặc trưng của chúng.
+
+19
+00:01:35.008 --> 00:01:39.880
+Tập A là tập con của B khi mọi phần tử của A đều thuộc B.
+
+20
+00:01:40.230 --> 00:01:44.502
+Một tập có en phần tử thì có hai mũ en tập con.
+
+21
+00:01:45.352 --> 00:01:52.024
+Các tập số lồng nhau theo thứ tự: số tự nhiên, số nguyên, số hữu tỉ, số thực.
+
+22
+00:01:52.374 --> 00:01:57.414
+Tập con của tập số thực thường viết dưới dạng khoảng, đoạn và nửa khoảng.
+
+23
+00:01:59.764 --> 00:02:03.580
+Giao của hai tập gồm các phần tử thuộc cả hai tập.
+
+24
+00:02:03.930 --> 00:02:08.250
+Hợp của hai tập gồm các phần tử thuộc ít nhất một trong hai tập.
+
+25
+00:02:09.100 --> 00:02:13.540
+Hiệu A ∖ B gồm các phần tử thuộc A nhưng không thuộc B.
+
+26
+00:02:13.890 --> 00:02:19.482
+Nếu A là tập con của E thì phần bù của A trong E chính là E ∖ A.
+
+27
+00:02:20.332 --> 00:02:28.732
+Khi tìm giao, hợp, hiệu của các khoảng và đoạn, các em biểu diễn trên trục số, rồi chú ý từng đầu mút có được lấy hay không.
+
+28
+00:02:31.082 --> 00:02:35.522
+Sai lầm hay gặp là nhầm kí hiệu thuộc và kí hiệu tập con.
+
+29
+00:02:35.872 --> 00:02:39.832
+Thuộc dùng cho phần tử, tập con dùng cho tập hợp.
+
+30
+00:02:40.682 --> 00:02:45.626
+Phủ định của lớn hơn là nhỏ hơn hoặc bằng, phủ định của bằng là khác.
+
+31
+00:02:45.976 --> 00:02:48.472
+Đừng quên đổi lượng từ.
+
+32
+00:02:50.822 --> 00:02:54.206
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+33
+00:02:54.556 --> 00:03:00.364
+Bây giờ các em làm năm câu trắc nghiệm của chương ngay bên dưới video để tự kiểm tra nhé.
