@@ -42,6 +42,7 @@ main{max-width:1320px;margin:auto;padding:22px 24px 40px}
 .nut{margin-top:auto;align-self:flex-start;display:inline-flex;gap:8px;align-items:center;border-radius:10px;padding:10px 18px;font-weight:600;text-decoration:none;background:var(--nhan);color:#fff}
 .nut:hover{filter:brightness(1.08)}.nut:focus-visible{outline:3px solid var(--nhan2);outline-offset:2px}
 :root[data-theme="dark"] .nut,:root:not([data-theme="light"]) .nut{color:#fff}
+.khoa{margin-top:auto;align-self:flex-start;font-weight:600;font-size:14.5px;color:var(--phu);background:var(--nhat);border-radius:10px;padding:9px 14px}
 .trong{border:2px dashed var(--vien);border-radius:16px;padding:18px;color:var(--phu);font-size:14.5px;background:transparent}
 footer{text-align:center;color:var(--phu);font-size:13px;padding:0 16px 28px}
 @media (max-width:640px){.dau{padding:12px 16px 0}main{padding:18px 16px 32px}.luoi{grid-template-columns:1fr}.tab button{padding:9px 14px}}
@@ -63,9 +64,13 @@ footer{text-align:center;color:var(--phu);font-size:13px;padding:0 16px 28px}
 const KHOA = [{"khoi": 10, "loai": "cuoiky", "ten": "Ôn tập cuối kì I", "mo_ta": "Chương I – V (Bài 1 – 14): mệnh đề, tập hợp; BPT bậc nhất hai ẩn; hệ thức lượng; vectơ; số đặc trưng.", "pham_vi": "Chương I – Chương V (Bài 1 – Bài 14)", "so_chuong": 5, "trang": "lms_ontapck1_t10.html", "khoa": "ck1_t10", "kt": "LMS Ôn tập cuối kì I – Toán 10 – Bài kiểm tra tổng hợp", "thu_tu": 1}, {"khoi": 11, "loai": "cuoiky", "ten": "Ôn tập cuối kì I", "mo_ta": "Chương I – V (Bài 1 – 17): lượng giác; dãy số, cấp số; số đặc trưng ghép nhóm; quan hệ song song; giới hạn, liên tục.", "pham_vi": "Chương I – Chương V (Bài 1 – Bài 17)", "so_chuong": 5, "trang": "lms_ontapck1_t11.html", "khoa": "ck1_t11", "kt": "LMS Ôn tập cuối kì I – Toán 11 – Bài kiểm tra tổng hợp", "thu_tu": 1}, {"khoi": 12, "loai": "cuoiky", "ten": "Ôn tập cuối kì I", "mo_ta": "Chương I – III (Bài 1 – 10): ứng dụng đạo hàm; vectơ và tọa độ trong không gian; số đặc trưng đo độ phân tán.", "pham_vi": "Chương I – Chương III (Bài 1 – Bài 10)", "so_chuong": 3, "trang": "lms_ontapck1_t12.html", "khoa": "ck1_t12", "kt": "LMS Ôn tập cuối kì I – Toán 12 – Bài kiểm tra tổng hợp", "thu_tu": 1}];
 const NHOM = [{"loai": "chuong", "ten": "Theo chương"}, {"loai": "giuaky", "ten": "Giữa kì"}, {"loai": "cuoiky", "ten": "Cuối kì"}];
 const KHOI = [10, 11, 12];
+/* Khối của lớp (10A1 → 10) và giáo viên (phiên GV trên trang chủ: vt_guest_session.role ≠ HS) */
+const khoiLop = l => { const m = /^(10|11|12)/.exec(String(l || "").toUpperCase().replace(/\s+/g, "")); return m ? +m[1] : 0; };
+const laGV = () => { try{ const s = JSON.parse(localStorage.getItem("vt_guest_session") || "null"); return !!(s && s.role && s.role !== "HS"); }catch(e){ return false; } };
 const LS = k => { try{ return JSON.parse(localStorage.getItem(k) || "null"); }catch(e){ return null; } };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmt = x => (Math.round(x*100)/100).toString().replace(".", ",");
+const HS = LS("lms_hs"), KHOI_HS = HS ? khoiLop(HS.lop) : 0, GV = laGV();
 
 function the(k){
   const td = LS("lms_" + k.khoa + "_tiendo") || {}, kt = LS("lms_kq_" + k.kt);
@@ -76,10 +81,10 @@ function the(k){
   return `<article class="the"><span class="loai">${esc(loai)}</span><h3>${esc(k.ten)}</h3>
     <p>${esc(k.mo_ta || k.pham_vi)}</p><p>${k.so_chuong} chương · bài kiểm tra 12 – 4 – 6</p>
     <div class="dong"><span>Đã học ${p}%</span>${kq}</div><div class="thanh"><i style="width:${p}%"></i></div>
-    <a class="nut" href="${esc(k.trang)}">${p || kt ? "Học tiếp" : "Vào học"} →</a></article>`;
+    ${KHOI_HS && KHOI_HS !== k.khoi && !GV ? `<span class="khoa">🔒 Dành cho học sinh lớp ${k.khoi}</span>` : `<a class="nut" href="${esc(k.trang)}">${p || kt ? "Học tiếp" : "Vào học"} →</a>`}</article>`;
 }
 function hien(){
-  const id = (location.hash || "#t10").slice(1), khoi = KHOI.find(x => "t"+x === id) || 10;
+  const id = (location.hash || "#t" + (KHOI_HS || 10)).slice(1), khoi = KHOI.find(x => "t"+x === id) || KHOI_HS || 10;
   document.getElementById("tab").innerHTML = KHOI.map(x => `<button role="tab" aria-selected="${x===khoi}" data-k="${x}">Toán ${x} <small>(${KHOA.filter(k=>k.khoi===x).length})</small></button>`).join("");
   document.querySelectorAll("#tab button").forEach(b => b.onclick = () => { location.hash = "t" + b.dataset.k; });
   document.getElementById("noi-dung").innerHTML = NHOM.map(g => {

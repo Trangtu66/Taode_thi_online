@@ -1193,6 +1193,10 @@ function shuffleMcqOptions(examObj){
 
 function startExam(tam){
   // tam: bài làm dở đã lưu tạm (phục hồi sau khi tải lại trang) – giữ đúng thứ tự câu, phương án đã đảo lúc đầu
+  if(!tam && lmsSaiKhoi(studentLop)){   // nhập lớp khác khối ngay ở trang làm bài
+    const e = document.getElementById("lop-error"); e.textContent = `Bài này dành cho học sinh lớp ${EXAM.meta.lms.khoi}.`; e.classList.add("show");
+    document.getElementById("student-lop").classList.add("error"); return;
+  }
   _lmsVuaNop = false;   // lượt làm mới: khoá lại đáp án bài LMS
   // bài LMS mà học sinh chưa đăng nhập trên trang LMS: nhập tên ở đây một lần là các bài LMS sau không hỏi lại
   if(/^LMS /.test(maBai()) && !_lmsHS && studentName && studentLop) try{ localStorage.setItem("lms_hs", JSON.stringify({ten: studentName, lop: studentLop, ts: Date.now()})); }catch(e){}
@@ -1610,11 +1614,24 @@ function ketQuaApi(){
 /* Bài LMS: học sinh đăng nhập MỘT LẦN trên trang LMS (localStorage "lms_hs" = {ten, lop}, họ tên đã đối chiếu danh sách lớp)
    → vào bài trắc nghiệm chương / bài kiểm tra không phải nhập lại họ tên, lớp. */
 let _lmsHS = null;
+/* Khối của lớp (10A1 → 10) và giáo viên (phiên GV trên trang chủ: vt_guest_session.role ≠ HS) */
+const lmsKhoiLop = l => { const m = /^(10|11|12)/.exec(String(l || "").toUpperCase().replace(/\s+/g, "")); return m ? +m[1] : 0; };
+const lmsLaGV = () => { try{ const s = JSON.parse(localStorage.getItem("vt_guest_session") || "null"); return !!(s && s.role && s.role !== "HS"); }catch(e){ return false; } };
+/* bài LMS của khối khác lớp học sinh → không cho làm (giáo viên vẫn làm thử được) */
+function lmsSaiKhoi(lop){
+  const L = EXAM.meta.lms || {}, k = lmsKhoiLop(lop);
+  return /^LMS /.test(maBai()) && L.khoi && k && k !== L.khoi && !lmsLaGV() ? k : 0;
+}
 function hocSinhLMS(){
   if(!/^LMS /.test(maBai())) return;
   try{ const h = JSON.parse(localStorage.getItem("lms_hs") || "null"); if(h && h.ten && h.lop) _lmsHS = {ten: String(h.ten), lop: String(h.lop), trang: /^lms_[\w]+\.html$/.test(h.trang || "") ? h.trang : ""}; }catch(e){}
   if(!_lmsHS) return;
   const f = document.getElementById("landing-name-field");
+  const sai = lmsSaiKhoi(_lmsHS.lop);
+  if(sai){
+    f.innerHTML = `<div style="background:#fef2f2;border:1px solid #fecaca;border-radius:10px;padding:12px 14px;margin-bottom:14px;color:#991b1b">🔒 Bài này dành cho học sinh lớp ${EXAM.meta.lms.khoi}. Em đang đăng nhập <b>${escHtml(_lmsHS.lop)}</b>.<br><a href="lms.html#t${sai}">Về khóa học Toán ${sai} của em</a></div>`;
+    document.getElementById("start-btn").classList.add("hidden"); _lmsHS = null; return;
+  }
   f.innerHTML = `<div style="background:#ecfdf5;border:1px solid #a7f3d0;border-radius:10px;padding:10px 14px;margin-bottom:14px;color:#065f46">👤 <b>${escHtml(_lmsHS.ten)}</b> – Lớp <b>${escHtml(_lmsHS.lop)}</b><br><small>Em đã đăng nhập trên trang Học trực tuyến. Không phải em? <a href="${escHtml(_lmsHS.trang || "lms_ontapck1_t10.html")}#dang-nhap">Đổi người học</a></small></div>`;
 }
 /* Bài LMS: nút Về trang học · Làm lại · Học tiếp (meta.lms do lms_ck1.py ghi). Chỉ bài kiểm tra cuối khóa (meta.lms.dat > 0)
