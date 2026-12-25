@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ôn tập cuối kì I – Toán 10</title>
+<meta name="description" content="Học trực tuyến: video tóm tắt lý thuyết, bài tập từng chương và bài kiểm tra tổng hợp ôn tập cuối kì I Toán 10.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<style>
+:root{--nen:#f3f6fb;--the:#fff;--chu:#13233a;--phu:#5b6b82;--vien:#dbe3ef;--nhan:#1565c0;--nhan2:#0b3a75;--nhat:#e8f1fd;
+  --xanh:#15803d;--xanh-nhat:#e7f6ec;--cam:#b45309;--cam-nhat:#fff5e6;--do:#b91c1c;--do-nhat:#fdecec;--bong:0 2px 10px rgba(16,40,80,.07)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--nen:#0d1521;--the:#152131;--chu:#e5edf7;--phu:#9fb0c6;--vien:#26384f;
+  --nhan:#7fb2ff;--nhan2:#b9d4ff;--nhat:#1a2c45;--xanh:#5fd08a;--xanh-nhat:#14301f;--cam:#f4b35e;--cam-nhat:#33270f;--do:#ff8a8a;--do-nhat:#3a1a1a;--bong:none}}
+:root[data-theme="dark"]{--nen:#0d1521;--the:#152131;--chu:#e5edf7;--phu:#9fb0c6;--vien:#26384f;
+  --nhan:#7fb2ff;--nhan2:#b9d4ff;--nhat:#1a2c45;--xanh:#5fd08a;--xanh-nhat:#14301f;--cam:#f4b35e;--cam-nhat:#33270f;--do:#ff8a8a;--do-nhat:#3a1a1a;--bong:none}
+*{box-sizing:border-box}
+body{margin:0;background:var(--nen);color:var(--chu);font:16px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+a{color:var(--nhan)}
+header{background:linear-gradient(100deg,#0b3a75,#1565c0 60%,#1e88e5);color:#fff}
+.dau{max-width:1180px;margin:auto;padding:18px 16px 20px}
+.dau .ve{color:#cfe3ff;text-decoration:none;font-size:14px}
+.dau h1{margin:6px 0 4px;font-size:clamp(22px,4vw,30px);line-height:1.25}
+.dau p{margin:0;color:#dbe9ff;font-size:15px}
+.tien{margin-top:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.thanh{flex:1;min-width:180px;height:10px;background:rgba(255,255,255,.25);border-radius:6px;overflow:hidden}
+.thanh i{display:block;height:100%;width:0;background:#7ee2a8;border-radius:6px;transition:width .4s}
+.tien b{font-size:15px}
+.khung{max-width:1180px;margin:auto;padding:18px 16px 40px;display:grid;grid-template-columns:270px 1fr;gap:20px;align-items:start}
+nav{position:sticky;top:12px;background:var(--the);border:1px solid var(--vien);border-radius:14px;padding:8px;box-shadow:var(--bong)}
+nav button{all:unset;box-sizing:border-box;display:flex;gap:10px;align-items:center;width:100%;padding:10px 12px;border-radius:10px;cursor:pointer;font-size:15px;line-height:1.35}
+nav button:hover{background:var(--nhat)}
+nav button[aria-current="true"]{background:var(--nhat);color:var(--nhan2);font-weight:600}
+nav button:focus-visible{outline:2px solid var(--nhan);outline-offset:1px}
+nav .so{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--nhat);color:var(--nhan2);font-weight:700;font-size:13px}
+nav .xong .so{background:var(--xanh);color:#fff}
+nav .ten{flex:1}nav small{display:block;color:var(--phu);font-weight:400;font-size:12.5px}
+nav hr{border:0;border-top:1px solid var(--vien);margin:6px 4px}
+main{min-width:0}main:focus{outline:none}
+.tieu{margin:0 0 4px;font-size:clamp(20px,3vw,26px);color:var(--nhan2);line-height:1.3}
+.bai{color:var(--phu);margin:0 0 16px;font-size:14.5px}
+.the{background:var(--the);border:1px solid var(--vien);border-radius:14px;padding:18px;margin-bottom:16px;box-shadow:var(--bong)}
+.the h3{margin:0 0 12px;font-size:18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.buoc{flex:none;background:var(--nhan);color:#fff;border-radius:20px;padding:1px 11px;font-size:13px;font-weight:600}
+.trang-thai{margin-left:auto;font-size:13px;font-weight:600;padding:2px 10px;border-radius:20px;background:var(--nhat);color:var(--phu)}
+.trang-thai.ok{background:var(--xanh-nhat);color:var(--xanh)}
+video{width:100%;border-radius:10px;background:#000;aspect-ratio:16/9;display:block}
+.muc{border:1px solid var(--vien);border-radius:12px;margin-bottom:10px;overflow:hidden}
+.muc summary{cursor:pointer;padding:11px 14px;font-weight:600;background:var(--nhat);color:var(--nhan2);list-style-position:inside}
+.muc ul{margin:0;padding:10px 18px 12px 34px}.muc li{margin:6px 0}
+.ghinho{border-left:4px solid var(--cam);background:var(--cam-nhat);border-radius:8px;padding:10px 14px;margin-top:12px}
+.ghinho b:first-child{color:var(--cam)}
+.ghinho ul{margin:6px 0 0;padding-left:20px}
+.nut{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:10px;padding:10px 18px;font:600 15px system-ui,"Segoe UI",sans-serif;cursor:pointer;text-decoration:none;background:var(--nhan);color:#fff}
+.nut:hover{filter:brightness(1.08)}.nut:focus-visible{outline:3px solid var(--nhan2);outline-offset:2px}
+.nut.phu{background:transparent;color:var(--nhan);border:1.5px solid var(--nhan)}
+.nut.ok{background:var(--xanh)}
+:root[data-theme="dark"] .nut:not(.phu),:root:not([data-theme="light"]) .nut:not(.phu){color:#fff}
+.hang{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.diem{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin:4px 0 6px}
+.diem .o{background:var(--nhat);border-radius:12px;padding:8px 14px;min-width:120px}
+.diem .o small{display:block;color:var(--phu);font-size:12.5px}.diem .o b{font-size:22px;color:var(--nhan2)}
+.diem .o.tot b{color:var(--xanh)}.diem .o.vua b{color:var(--cam)}.diem .o.kem b{color:var(--do)}
+.chu-thich{color:var(--phu);font-size:14px;margin:8px 0 0}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{border:1px solid var(--vien);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--nhat);color:var(--nhan2)}
+.bang{overflow-x:auto}
+.ds-chuong{list-style:none;padding:0;margin:8px 0 0}.ds-chuong li{display:flex;gap:8px;align-items:center;padding:6px 0;border-bottom:1px dashed var(--vien)}
+.ds-chuong li span{margin-left:auto;font-size:13.5px;color:var(--phu)}
+.cham{width:10px;height:10px;border-radius:50%;background:var(--vien);flex:none}.cham.ok{background:var(--xanh)}
+.dieu-huong{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:6px}
+footer{text-align:center;color:var(--phu);font-size:13px;padding:0 16px 28px}
+.chua-co{background:var(--cam-nhat);color:var(--cam);border-radius:10px;padding:14px;font-size:15px}
+@media (max-width:860px){
+  .khung{grid-template-columns:1fr;gap:12px}
+  nav{position:static;display:flex;overflow-x:auto;gap:4px;padding:6px;-webkit-overflow-scrolling:touch}
+  nav button{width:auto;flex:none;padding:8px 10px}nav small{display:none}nav hr{display:none}
+  .the{padding:14px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="dau">
+    <a class="ve" href="index.html">← Trang chủ Học tập trực tuyến</a>
+    <h1>Ôn tập cuối kì I – Toán 10</h1>
+    <p>Mỗi chương: xem video tóm tắt → đọc lý thuyết → làm 5 câu trắc nghiệm (10 điểm). Cuối cùng làm bài kiểm tra tổng hợp.</p>
+    <div class="tien"><div class="thanh" role="progressbar" aria-label="Tiến độ học" aria-valuemin="0" aria-valuemax="100" id="thanh"><i id="thanh-i"></i></div><b id="tien-chu">0%</b></div>
+  </div>
+</header>
+
+<div class="khung">
+  <nav id="nav" aria-label="Các chương"></nav>
+  <main id="noi-dung" tabindex="-1"></main>
+</div>
+<footer>THPT VT – Hệ thống học tập trực tuyến · Điểm bài làm được gửi cho giáo viên khi em nộp bài.</footer>
+
+<script>
+const CHUONG = [{"so": 1, "la": "I", "ten": "Mệnh đề và tập hợp", "bai": "Bài 1. Mệnh đề – Bài 2. Tập hợp và các phép toán trên tập hợp", "muc": [{"t": "1. Mệnh đề – Mệnh đề chứa biến", "y": ["<b>Mệnh đề</b> là câu khẳng định <b>đúng</b> hoặc <b>sai</b>; một mệnh đề không thể vừa đúng vừa sai.", "<b>Mệnh đề chứa biến</b> $P(x)$: chưa khẳng định được đúng sai; thay $x$ bởi giá trị cụ thể thì được mệnh đề. Ví dụ: “$x+2&gt;5$”.", "<b>Phủ định</b> của $P$ là $\\overline{P}$: $P$ đúng thì $\\overline{P}$ sai, $P$ sai thì $\\overline{P}$ đúng."]}, {"t": "2. Kéo theo – Tương đương – Lượng từ", "y": ["$P\\Rightarrow Q$ (“Nếu $P$ thì $Q$”) <b>chỉ sai</b> khi $P$ đúng và $Q$ sai. Mệnh đề đảo của $P\\Rightarrow Q$ là $Q\\Rightarrow P$.", "$P\\Leftrightarrow Q$ đúng khi cả $P\\Rightarrow Q$ và $Q\\Rightarrow P$ cùng đúng (“$P$ là điều kiện cần và đủ để có $Q$”).", "Phủ định của “$\\forall x\\in X,\\ P(x)$” là “$\\exists x\\in X,\\ \\overline{P(x)}$”; phủ định của “$\\exists x\\in X,\\ P(x)$” là “$\\forall x\\in X,\\ \\overline{P(x)}$”."]}, {"t": "3. Tập hợp – Tập con – Các tập hợp số", "y": ["$a\\in A$: $a$ thuộc $A$; $a\\notin A$: $a$ không thuộc $A$. Tập rỗng $\\varnothing$ không có phần tử nào. Cho tập hợp bằng cách <b>liệt kê</b> hoặc <b>chỉ ra tính chất đặc trưng</b>.", "$A\\subset B$ khi mọi phần tử của $A$ đều thuộc $B$. Tập có $n$ phần tử có $2^n$ tập con. $A=B \\Leftrightarrow A\\subset B$ và $B\\subset A$.", "$\\mathbb N\\subset\\mathbb Z\\subset\\mathbb Q\\subset\\mathbb R$. Khoảng $(a;b)$, đoạn $[a;b]$, nửa khoảng $[a;b)$, $(a;b]$, $(-\\infty;a]$, $[a;+\\infty)$…"]}, {"t": "4. Các phép toán trên tập hợp", "y": ["<b>Giao:</b> $A\\cap B=\\{x\\mid x\\in A$ và $x\\in B\\}$. &nbsp; <b>Hợp:</b> $A\\cup B=\\{x\\mid x\\in A$ hoặc $x\\in B\\}$.", "<b>Hiệu:</b> $A\\setminus B=\\{x\\mid x\\in A$ và $x\\notin B\\}$. &nbsp; <b>Phần bù:</b> nếu $A\\subset E$ thì $C_EA=E\\setminus A$.", "Với khoảng, đoạn: biểu diễn trên <b>trục số</b> rồi đọc kết quả; chú ý đầu mút lấy (ngoặc vuông) hay không lấy (ngoặc tròn)."]}], "chuy": ["Kí hiệu $\\in$ dùng giữa <b>phần tử</b> và tập hợp; $\\subset$ dùng giữa <b>hai tập hợp</b>: viết $1\\in A$, $\\{1\\}\\subset A$.", "Phủ định của “$&gt;$” là “$\\le$”, của “$=$” là “$\\ne$”; nhớ đổi cả lượng từ $\\forall \\leftrightarrow \\exists$."], "video": "", "vtt": "", "phut": 0, "de": "lms_ck1_t10_c1.html", "ma": "LMS Ôn tập cuối kì I – Toán 10 – Chương I. Mệnh đề và tập hợp"}, {"so": 2, "la": "II", "ten": "Bất phương trình và hệ bất phương trình bậc nhất hai ẩn", "bai": "Bài 3. Bất phương trình bậc nhất hai ẩn – Bài 4. Hệ bất phương trình bậc nhất hai ẩn", "muc": [{"t": "1. Bất phương trình bậc nhất hai ẩn", "y": ["Dạng $ax+by&lt;c$ (hoặc $&gt;$, $\\le$, $\\ge$), trong đó $a,b$ <b>không đồng thời bằng 0</b>.", "Cặp số $(x_0;y_0)$ thỏa mãn $ax_0+by_0&lt;c$ là một <b>nghiệm</b>. Tập hợp các điểm $(x_0;y_0)$ như vậy là <b>miền nghiệm</b>."]}, {"t": "2. Biểu diễn miền nghiệm", "y": ["<b>Bước 1.</b> Vẽ đường thẳng $d:\\ ax+by=c$.", "<b>Bước 2.</b> Lấy điểm $M(x_0;y_0)\\notin d$ (thường lấy $O(0;0)$), tính $ax_0+by_0$ và so sánh với $c$.", "<b>Bước 3.</b> Nếu $ax_0+by_0&lt;c$ thì nửa mặt phẳng bờ $d$ <b>chứa</b> $M$ là miền nghiệm; ngược lại là nửa mặt phẳng <b>không chứa</b> $M$. Dấu $&lt;,&gt;$: <b>không kể</b> bờ $d$; dấu $\\le,\\ge$: <b>kể cả</b> bờ."]}, {"t": "3. Hệ bất phương trình – Ứng dụng", "y": ["<b>Miền nghiệm của hệ</b> là phần giao các miền nghiệm của từng bất phương trình (gạch bỏ phần không thuộc miền nghiệm).", "Biểu thức $F=ax+by$ đạt <b>GTLN, GTNN</b> trên miền nghiệm đa giác tại <b>một trong các đỉnh</b> của đa giác.", "Các bước: đặt ẩn → lập hệ → biểu diễn miền nghiệm → tìm tọa độ các đỉnh → tính $F$ tại các đỉnh → so sánh, kết luận."]}], "chuy": ["Kiểm tra điểm thử phải là điểm <b>không nằm trên</b> đường thẳng $d$; nếu $d$ đi qua $O$ thì chọn điểm khác, ví dụ $(1;0)$.", "Bất phương trình bậc nhất hai ẩn <b>không chứa</b> $x^2$, $xy$, $\\dfrac1x$,…"], "video": "", "vtt": "", "phut": 0, "de": "lms_ck1_t10_c2.html", "ma": "LMS Ôn tập cuối kì I – Toán 10 – Chương II. Bất phương trình và hệ bất phương trình bậc nhất hai ẩn"}, {"so": 3, "la": "III", "ten": "Hệ thức lượng trong tam giác", "bai": "Bài 5. Giá trị lượng giác của một góc từ 0° đến 180° – Bài 6. Hệ thức lượng trong tam giác", "muc": [{"t": "1. Giá trị lượng giác của góc từ 0° đến 180°", "y": ["$M(x_0;y_0)$ trên nửa đường tròn đơn vị, $\\widehat{xOM}=\\alpha$: $\\sin\\alpha=y_0$, $\\cos\\alpha=x_0$, $\\tan\\alpha=\\dfrac{y_0}{x_0}\\ (\\alpha\\ne90^\\circ)$, $\\cot\\alpha=\\dfrac{x_0}{y_0}\\ (\\alpha\\ne0^\\circ,180^\\circ)$.", "<b>Góc bù nhau:</b> $\\sin(180^\\circ-\\alpha)=\\sin\\alpha$; $\\cos(180^\\circ-\\alpha)=-\\cos\\alpha$; $\\tan(180^\\circ-\\alpha)=-\\tan\\alpha$; $\\cot(180^\\circ-\\alpha)=-\\cot\\alpha$.", "$\\sin\\alpha\\ge0$ với mọi $0^\\circ\\le\\alpha\\le180^\\circ$; góc tù có $\\cos,\\tan,\\cot$ âm. Đặc biệt: $\\sin30^\\circ=\\tfrac12$, $\\cos60^\\circ=\\tfrac12$, $\\sin60^\\circ=\\tfrac{\\sqrt3}{2}$, $\\cos120^\\circ=-\\tfrac12$, $\\tan135^\\circ=-1$."]}, {"t": "2. Định lí côsin – Định lí sin", "y": ["<b>Định lí côsin:</b> $a^2=b^2+c^2-2bc\\cos A$. &nbsp; Hệ quả: $\\cos A=\\dfrac{b^2+c^2-a^2}{2bc}$.", "<b>Định lí sin:</b> $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}=\\dfrac{c}{\\sin C}=2R$ ($R$: bán kính đường tròn ngoại tiếp).", "<b>Giải tam giác:</b> biết hai cạnh và góc xen giữa hoặc ba cạnh → dùng định lí côsin; biết một cạnh và hai góc → dùng định lí sin và $A+B+C=180^\\circ$."]}, {"t": "3. Công thức tính diện tích tam giác", "y": ["$S=\\dfrac12bc\\sin A=\\dfrac12ca\\sin B=\\dfrac12ab\\sin C$.", "$S=\\dfrac{abc}{4R}=pr$, với $p=\\dfrac{a+b+c}{2}$ là nửa chu vi, $r$ là bán kính đường tròn nội tiếp.", "<b>Công thức Heron:</b> $S=\\sqrt{p(p-a)(p-b)(p-c)}$."]}], "chuy": ["Định lí côsin là dấu <b>trừ</b>: $a^2=b^2+c^2-2bc\\cos A$; với góc tù $\\cos A&lt;0$ nên $a^2&gt;b^2+c^2$.", "Tính xong $a^2$ nhớ <b>khai căn</b>; diện tích nhớ nhân $\\dfrac12$."], "video": "", "vtt": "", "phut": 0, "de": "lms_ck1_t10_c3.html", "ma": "LMS Ôn tập cuối kì I – Toán 10 – Chương III. Hệ thức lượng trong tam giác"}, {"so": 4, "la": "IV", "ten": "Vectơ", "bai": "Bài 7 – Bài 11. Vectơ, tổng – hiệu, tích với một số, tọa độ, tích vô hướng", "muc": [{"t": "1. Các khái niệm mở đầu", "y": ["Vectơ $\\overrightarrow{AB}$: điểm đầu $A$, điểm cuối $B$; độ dài $|\\overrightarrow{AB}|=AB$. Vectơ-không $\\vec0$ có điểm đầu trùng điểm cuối.", "Hai vectơ <b>cùng phương</b> khi giá song song hoặc trùng nhau; cùng phương thì cùng hướng hoặc ngược hướng.", "$\\vec a=\\vec b$ khi $\\vec a,\\vec b$ <b>cùng hướng</b> và <b>cùng độ dài</b>."]}, {"t": "2. Tổng, hiệu và tích của vectơ với một số", "y": ["<b>Quy tắc ba điểm:</b> $\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$. <b>Hình bình hành</b> $ABCD$: $\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{AC}$. <b>Hiệu:</b> $\\overrightarrow{OB}-\\overrightarrow{OA}=\\overrightarrow{AB}$.", "$I$ trung điểm $AB$: $\\overrightarrow{IA}+\\overrightarrow{IB}=\\vec0$, $\\overrightarrow{MA}+\\overrightarrow{MB}=2\\overrightarrow{MI}$. $G$ trọng tâm $\\triangle ABC$: $\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}=\\vec0$.", "$k\\vec a$: cùng hướng $\\vec a$ nếu $k&gt;0$, ngược hướng nếu $k&lt;0$, $|k\\vec a|=|k|\\,|\\vec a|$. $\\vec b$ cùng phương $\\vec a\\ (\\vec a\\ne\\vec0) \\Leftrightarrow \\vec b=k\\vec a$; $A,B,C$ thẳng hàng $\\Leftrightarrow \\overrightarrow{AB}=k\\overrightarrow{AC}$."]}, {"t": "3. Vectơ trong mặt phẳng tọa độ", "y": ["$\\vec u=(x;y)\\Leftrightarrow\\vec u=x\\vec i+y\\vec j$; $|\\vec u|=\\sqrt{x^2+y^2}$. $A(x_A;y_A)$, $B(x_B;y_B)$: $\\overrightarrow{AB}=(x_B-x_A;\\,y_B-y_A)$.", "$\\vec u\\pm\\vec v=(x\\pm x';\\,y\\pm y')$, $k\\vec u=(kx;\\,ky)$. Trung điểm $I\\left(\\tfrac{x_A+x_B}{2};\\tfrac{y_A+y_B}{2}\\right)$, trọng tâm $G\\left(\\tfrac{x_A+x_B+x_C}{3};\\tfrac{y_A+y_B+y_C}{3}\\right)$."]}, {"t": "4. Tích vô hướng của hai vectơ", "y": ["$\\vec a\\cdot\\vec b=|\\vec a|\\,|\\vec b|\\cos(\\vec a,\\vec b)$; $\\ \\vec a\\perp\\vec b\\Leftrightarrow\\vec a\\cdot\\vec b=0$; $\\ \\vec a^{\\,2}=|\\vec a|^2$.", "Biểu thức tọa độ: $\\vec a=(x;y)$, $\\vec b=(x';y')$: $\\vec a\\cdot\\vec b=xx'+yy'$, $\\cos(\\vec a,\\vec b)=\\dfrac{xx'+yy'}{\\sqrt{x^2+y^2}\\,\\sqrt{x'^2+y'^2}}$."]}], "chuy": ["$\\overrightarrow{AB}-\\overrightarrow{AC}=\\overrightarrow{CB}$ (không phải $\\overrightarrow{BC}$); tọa độ $\\overrightarrow{AB}$ là <b>cuối trừ đầu</b>.", "Tọa độ trọng tâm phải <b>chia 3</b>; tích vô hướng là một <b>số</b>, không phải vectơ."], "video": "", "vtt": "", "phut": 0, "de": "lms_ck1_t10_c4.html", "ma": "LMS Ôn tập cuối kì I – Toán 10 – Chương IV. Vectơ"}, {"so": 5, "la": "V", "ten": "Các số đặc trưng của mẫu số liệu không ghép nhóm", "bai": "Bài 12. Số gần đúng và sai số – Bài 13. Các số đặc trưng đo xu thế trung tâm – Bài 14. Các số đặc trưng đo độ phân tán", "muc": [{"t": "1. Số gần đúng và sai số", "y": ["$a$ là số gần đúng của số đúng $\\bar a$. <b>Sai số tuyệt đối</b> $\\Delta_a=|\\bar a-a|$; nếu $\\Delta_a\\le d$ thì $d$ là <b>độ chính xác</b>, viết $\\bar a=a\\pm d$.", "<b>Sai số tương đối</b> $\\delta_a=\\dfrac{\\Delta_a}{|a|}\\le\\dfrac{d}{|a|}$; $\\delta_a$ càng nhỏ thì phép đo càng chính xác.", "Quy tròn đến một hàng thì sai số tuyệt đối không vượt quá <b>nửa đơn vị</b> hàng đó. Biết độ chính xác $d$: quy tròn đến hàng thấp nhất mà $d$ nhỏ hơn 1 đơn vị của hàng đó."]}, {"t": "2. Số đặc trưng đo xu thế trung tâm", "y": ["<b>Số trung bình:</b> $\\bar x=\\dfrac{x_1+x_2+\\dots+x_n}{n}$; bảng tần số: $\\bar x=\\dfrac{m_1x_1+\\dots+m_kx_k}{n}$.", "<b>Trung vị</b> $M_e$: sắp xếp tăng dần; $n$ lẻ lấy số ở giữa, $n$ chẵn lấy trung bình cộng hai số ở giữa. <b>Mốt</b>: giá trị có tần số lớn nhất.", "<b>Tứ phân vị:</b> $Q_2=M_e$; $Q_1$ là trung vị của nửa dưới, $Q_3$ là trung vị của nửa trên (khi $n$ lẻ, hai nửa <b>không chứa</b> $Q_2$)."]}, {"t": "3. Số đặc trưng đo độ phân tán", "y": ["<b>Khoảng biến thiên</b> $R=x_{\\max}-x_{\\min}$. <b>Khoảng tứ phân vị</b> $\\Delta_Q=Q_3-Q_1$.", "<b>Phương sai</b> $s^2=\\dfrac{(x_1-\\bar x)^2+\\dots+(x_n-\\bar x)^2}{n}=\\dfrac{x_1^2+\\dots+x_n^2}{n}-\\bar x^{\\,2}$; <b>độ lệch chuẩn</b> $s=\\sqrt{s^2}$.", "<b>Giá trị bất thường:</b> $x&gt;Q_3+1{,}5\\Delta_Q$ hoặc $x&lt;Q_1-1{,}5\\Delta_Q$."]}], "chuy": ["Trung vị, tứ phân vị <b>ít bị ảnh hưởng</b> bởi giá trị bất thường; số trung bình, khoảng biến thiên, phương sai thì bị ảnh hưởng nhiều.", "Phương sai có đơn vị là <b>bình phương</b> đơn vị số liệu; nhớ <b>sắp xếp</b> mẫu trước khi tìm trung vị, tứ phân vị."], "video": "", "vtt": "", "phut": 0, "de": "lms_ck1_t10_c5.html", "ma": "LMS Ôn tập cuối kì I – Toán 10 – Chương V. Các số đặc trưng của mẫu số liệu không ghép nhóm"}];
+const KT = {"de": "lms_ck1_t10_kt.html", "ma": "LMS Ôn tập cuối kì I – Toán 10 – Bài kiểm tra tổng hợp"};
+const SO = ["một","hai","ba","bốn","năm"];
+const LS = {
+  get(k, d){ try{ const v = localStorage.getItem(k); return v===null ? d : JSON.parse(v); }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+};
+const KHOA = "lms_ck1_t10_tiendo";
+let TD = LS.get(KHOA, {});          // {c1:{video:true, lt:true}}
+const luu = ()=> LS.set(KHOA, TD);
+const td = c => (TD["c"+c] = TD["c"+c] || {});
+const kq = ma => LS.get("lms_kq_" + ma, null);   // trang làm bài ghi {d, max, lan, ts}
+const esc = s => String(s).replace(/[&<>"]/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]));
+const fmt = x => (Math.round(x*100)/100).toString().replace(".", ",");
+const lop = d => d>=8 ? "tot" : d>=5 ? "vua" : "kem";
+
+function xongChuong(c){ const t = td(c.so), k = kq(c.ma); return !!(t.video && t.lt && k); }
+function tienDo(){
+  let n = 0, tong = CHUONG.length*3 + 1;
+  CHUONG.forEach(c=>{ const t = td(c.so); n += (t.video?1:0) + (t.lt?1:0) + (kq(c.ma)?1:0); });
+  if(kq(KT.ma)) n++;
+  const p = Math.round(n*100/tong);
+  document.getElementById("thanh-i").style.width = p + "%";
+  document.getElementById("thanh").setAttribute("aria-valuenow", p);
+  document.getElementById("tien-chu").textContent = p + "% hoàn thành";
+}
+
+function veNav(dang){
+  const nav = document.getElementById("nav");
+  nav.innerHTML = CHUONG.map(c=>{
+    const k = kq(c.ma);
+    return `<button data-id="c${c.so}" class="${xongChuong(c)?"xong":""}" aria-current="${dang==="c"+c.so}">
+      <span class="so">${xongChuong(c)?"✓":c.la}</span><span class="ten">Chương ${c.la}<small>${esc(c.ten)}${k?" · "+fmt(k.max)+" đ":""}</small></span></button>`;
+  }).join("") + `<hr><button data-id="kt" class="${kq(KT.ma)?"xong":""}" aria-current="${dang==="kt"}"><span class="so">${kq(KT.ma)?"✓":"KT"}</span>
+      <span class="ten">Bài kiểm tra<small>12 – 4 – 6 · thang điểm của Bộ</small></span></button>`;
+  nav.querySelectorAll("button").forEach(b=> b.onclick = ()=>{ location.hash = b.dataset.id; });
+  const cur = nav.querySelector('[aria-current="true"]');   // điện thoại: thanh chương cuộn ngang tới chương đang học
+  if(cur && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = cur.offsetLeft - 8;
+}
+
+function toan(el){
+  if(window.renderMathInElement) renderMathInElement(el, {delimiters:[{left:"$",right:"$",display:false}], throwOnError:false});
+  else setTimeout(()=>toan(el), 150);
+}
+
+function oDiem(k){
+  if(!k) return `<p class="chu-thich">Em chưa làm bài này.</p>`;
+  return `<div class="diem"><div class="o ${lop(k.max)}"><small>Điểm cao nhất</small><b>${fmt(k.max)}</b>/10</div>
+    <div class="o ${lop(k.d)}"><small>Lần gần nhất</small><b>${fmt(k.d)}</b>/10</div><div class="o"><small>Số lần làm</small><b>${k.lan||1}</b></div></div>`;
+}
+
+function veChuong(c){
+  const t = td(c.so), k = kq(c.ma), i = c.so - 1;
+  const video = c.video
+    ? `<video id="vd" controls preload="metadata" playsinline src="${esc(c.video)}"><track kind="subtitles" srclang="vi" label="Tiếng Việt" src="${esc(c.vtt)}" default></video>
+       <p class="chu-thich">Video có lời giảng và phụ đề${c.phut?" · khoảng "+c.phut+" phút":""}. Xem hết video để đánh dấu hoàn thành.</p>`
+    : `<div class="chua-co">Video tóm tắt chương này đang được cập nhật. Em đọc phần tóm tắt lý thuyết bên dưới trước nhé.</div>`;
+  const muc = c.muc.map((m, j)=>`<details class="muc" ${j===0?"open":""}><summary>${m.t}</summary><ul>${m.y.map(y=>`<li>${y}</li>`).join("")}</ul></details>`).join("");
+  return `<h2 class="tieu">Chương ${c.la}. ${esc(c.ten)}</h2><p class="bai">${esc(c.bai)}</p>
+  <section class="the" aria-labelledby="h-vd"><h3 id="h-vd"><span class="buoc">Bước 1</span>Video tóm tắt lý thuyết
+    <span class="trang-thai ${t.video?"ok":""}" id="tt-vd">${t.video?"✓ Đã xem":"Chưa xem"}</span></h3>${video}
+    ${c.video && !t.video ? `<div class="hang"><button class="nut phu" id="nut-vd">Đánh dấu đã xem video</button></div>` : ""}</section>
+  <section class="the" aria-labelledby="h-lt"><h3 id="h-lt"><span class="buoc">Bước 2</span>Tóm tắt lý thuyết
+    <span class="trang-thai ${t.lt?"ok":""}" id="tt-lt">${t.lt?"✓ Đã đọc":"Chưa đọc"}</span></h3>${muc}
+    <div class="ghinho"><b>Ghi nhớ – sai lầm thường gặp</b><ul>${c.chuy.map(x=>`<li>${x}</li>`).join("")}</ul></div>
+    <div class="hang"><button class="nut ${t.lt?"ok":""}" id="nut-lt">${t.lt?"✓ Em đã đọc xong":"Em đã đọc xong lý thuyết"}</button></div></section>
+  <section class="the" aria-labelledby="h-bt"><h3 id="h-bt"><span class="buoc">Bước 3</span>Bài tập trắc nghiệm
+    <span class="trang-thai ${k?"ok":""}">${k?"✓ Đã làm":"Chưa làm"}</span></h3>
+    <p style="margin:0 0 6px">5 câu trắc nghiệm 4 phương án: 3 câu Nhận biết, 2 câu Thông hiểu · mỗi câu 2 điểm · 10 phút.</p>
+    ${oDiem(k)}
+    <div class="hang"><a class="nut" href="${c.de}" target="_blank" rel="noopener">${k?"Làm lại bài tập":"Làm bài tập chương "+c.la} ↗</a></div>
+    <p class="chu-thich">Bài mở ở thẻ mới: em nhập họ tên, lớp rồi làm bài. Nộp xong quay lại trang này, điểm tự cập nhật. Đáp án, lời giải hiện khi giáo viên mở chữa bài.</p></section>
+  <div class="dieu-huong">${i>0?`<a class="nut phu" href="#c${i}">← Chương ${CHUONG[i-1].la}</a>`:"<span></span>"}
+    ${i<CHUONG.length-1?`<a class="nut phu" href="#c${i+2}">Chương ${CHUONG[i+1].la} →</a>`:`<a class="nut phu" href="#kt">Bài kiểm tra →</a>`}</div>`;
+}
+
+function veKT(){
+  const k = kq(KT.ma), du = CHUONG.filter(xongChuong).length;
+  return `<h2 class="tieu">Bài kiểm tra tổng hợp</h2><p class="bai">Phạm vi Chương I – Chương V (Bài 1 – Bài 14) · 90 phút · thang điểm 10 chấm như thang điểm của Bộ</p>
+  <section class="the"><h3>Cấu trúc bài kiểm tra</h3><div class="bang"><table>
+    <tr><th>Phần</th><th>Dạng câu hỏi</th><th>Số câu</th><th>Điểm</th><th>Cách chấm</th></tr>
+    <tr><td>I</td><td>Trắc nghiệm nhiều phương án lựa chọn</td><td>12</td><td>3</td><td>Mỗi câu đúng 0,25 điểm</td></tr>
+    <tr><td>II</td><td>Trắc nghiệm đúng sai (mỗi câu 4 ý)</td><td>4</td><td>4</td><td>Đúng 1 ý: 0,1 · 2 ý: 0,25 · 3 ý: 0,5 · 4 ý: 1 điểm</td></tr>
+    <tr><td>III</td><td>Trắc nghiệm trả lời ngắn</td><td>6</td><td>3</td><td>Mỗi câu đúng 0,5 điểm</td></tr></table></div>
+    <p class="chu-thich">Phần III chỉ ghi đáp số dạng số (số thập phân dùng dấu phẩy, ví dụ 17,3).</p></section>
+  <section class="the"><h3>Em đã sẵn sàng chưa?</h3><p style="margin:0">Em đã hoàn thành <b>${du}/5</b> chương. Nên học xong cả 5 chương trước khi làm bài kiểm tra.</p>
+    <ul class="ds-chuong">${CHUONG.map(c=>{ const kk = kq(c.ma); return `<li><i class="cham ${xongChuong(c)?"ok":""}"></i><a href="#c${c.so}">Chương ${c.la}. ${esc(c.ten)}</a><span>${kk?fmt(kk.max)+" điểm":"chưa làm bài tập"}</span></li>`; }).join("")}</ul>
+    ${oDiem(k)}
+    <div class="hang"><a class="nut" href="${KT.de}" target="_blank" rel="noopener">${k?"Làm lại bài kiểm tra":"Bắt đầu làm bài kiểm tra"} ↗</a></div>
+    <p class="chu-thich">Bài mở ở thẻ mới, tính giờ 90 phút. Kết quả được gửi cho giáo viên khi em nộp bài.</p></section>`;
+}
+
+function hien(){
+  const id = (location.hash || "#c1").slice(1);
+  const c = CHUONG.find(x=>"c"+x.so===id);
+  const main = document.getElementById("noi-dung");
+  main.innerHTML = c ? veChuong(c) : veKT();
+  veNav(c ? id : "kt"); tienDo(); toan(main);
+  LS.set("lms_ck1_t10_dang", id);
+  if(c){
+    const t = td(c.so), vd = document.getElementById("vd");
+    const danhDau = ()=>{ if(t.video) return; t.video = true; luu(); hien(); };
+    if(vd){
+      vd.addEventListener("timeupdate", ()=>{ if(vd.duration && vd.currentTime/vd.duration > .9) danhDau(); });
+      vd.addEventListener("ended", danhDau);
+    }
+    const nv = document.getElementById("nut-vd"); if(nv) nv.onclick = danhDau;
+    document.getElementById("nut-lt").onclick = ()=>{ t.lt = !t.lt; luu(); hien(); };
+  }
+}
+window.addEventListener("hashchange", ()=>{ hien(); document.getElementById("noi-dung").focus({preventScroll:true}); window.scrollTo({top:0}); });
+window.addEventListener("storage", e=>{ if(e.key && e.key.indexOf("lms_kq_")===0) hien(); });
+document.addEventListener("visibilitychange", ()=>{ if(document.hidden) return; const v = document.getElementById("vd"); if(!v || v.paused) hien(); });
+if(!location.hash){ const d = LS.get("lms_ck1_t10_dang", "c1"); history.replaceState(null, "", "#" + d); }
+hien();
+</script>
+</body>
+</html>

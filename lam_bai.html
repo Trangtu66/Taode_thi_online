@@ -1549,6 +1549,11 @@ function submitExam(auto){
   document.getElementById("score-sub").textContent = (auto ? "Hết giờ — bài tự động nộp" : "Đã nộp bài thành công")
     + (diemTL ? ` · Điểm phần trắc nghiệm (thang ${soVN(maxTN)} điểm), chưa tính phần tự luận (${soVN(diemTL)} điểm) – giáo viên chấm và cộng sau.` : "");
 
+  /* Bài của trang học trực tuyến LMS (tên đề bắt đầu "LMS "): lưu điểm trên máy để trang LMS hiện tiến độ, điểm cao nhất */
+  if(/^LMS /.test(maBai())) try{
+    const k = "lms_kq_" + maBai(), cu = JSON.parse(localStorage.getItem(k) || "null"), d = +scaledTotal.toFixed(2);
+    localStorage.setItem(k, JSON.stringify({d, max: cu ? Math.max(cu.max || 0, d) : d, lan: (cu && cu.lan || 0) + 1, ts: Date.now()}));
+  }catch(e){}
   // MỚI: gửi kết quả về Google Sheet của GV (địa chỉ đặt trong cau_hinh.js) và mở bảng xếp hạng
   if(ketQuaApi()){
     guiKetQua(scaledTotal, total, maxPoints, partResults, auto);
