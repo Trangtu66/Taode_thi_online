@@ -1194,6 +1194,8 @@ function shuffleMcqOptions(examObj){
 function startExam(tam){
   // tam: bài làm dở đã lưu tạm (phục hồi sau khi tải lại trang) – giữ đúng thứ tự câu, phương án đã đảo lúc đầu
   _lmsVuaNop = false;   // lượt làm mới: khoá lại đáp án bài LMS
+  // bài LMS mà học sinh chưa đăng nhập trên trang LMS: nhập tên ở đây một lần là các bài LMS sau không hỏi lại
+  if(/^LMS /.test(maBai()) && !_lmsHS && studentName && studentLop) try{ localStorage.setItem("lms_hs", JSON.stringify({ten: studentName, lop: studentLop, ts: Date.now()})); }catch(e){}
   if(!(tam && apThuTu(EXAM, tam.thuTu))){ tam = null; shuffleMcqOptions(EXAM); }
   _ans = sealAnswers(EXAM); // gọi SAU shuffle để đáp án khớp với thứ tự phương án đã đảo
   examStartTs = tam ? tam.ts : Date.now();
