@@ -1,0 +1,81 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.472
+Chào các em.
+
+2
+00:00:02.822 --> 00:00:06.374
+Đây là video tóm tắt lý thuyết chương ba.
+
+3
+00:00:06.724 --> 00:00:15.508
+Chương ba gồm hai bài về mẫu số liệu ghép nhóm và các số đặc trưng đo xu thế trung tâm: số trung bình, trung vị, tứ phân vị và mốt.
+
+4
+00:00:17.858 --> 00:00:23.810
+Mẫu số liệu ghép nhóm chia số liệu thành các nhóm nửa khoảng, mỗi nhóm có một tần số.
+
+5
+00:00:24.160 --> 00:00:27.904
+Giá trị đại diện của nhóm là trung điểm của nhóm.
+
+6
+00:00:28.754 --> 00:00:37.178
+Nếu số liệu là số nguyên được ghép thành nhóm, ta hiệu chỉnh mỗi nhóm bằng cách lùi đầu mút trái không phẩy năm và tiến đầu mút phải không phẩy năm.
+
+7
+00:00:39.528 --> 00:00:45.336
+Số trung bình bằng tổng các tích giữa tần số và giá trị đại diện, chia cho cỡ mẫu.
+
+8
+00:00:46.186 --> 00:00:53.410
+Số trung bình đại diện tốt khi số liệu tương đối đồng đều, nhưng bị ảnh hưởng bởi các giá trị quá lớn hoặc quá nhỏ.
+
+9
+00:00:55.760 --> 00:01:02.144
+Để tính trung vị, các em tìm nhóm đầu tiên có tần số tích lũy lớn hơn hoặc bằng en phần hai.
+
+10
+00:01:02.494 --> 00:01:06.190
+Sau đó áp dụng công thức nội suy trong nhóm đó.
+
+11
+00:01:07.040 --> 00:01:13.064
+Tứ phân vị thứ nhất và thứ ba tính tương tự, với en phần tư và ba en phần tư.
+
+12
+00:01:13.414 --> 00:01:16.702
+Tứ phân vị thứ hai chính là trung vị.
+
+13
+00:01:19.052 --> 00:01:22.316
+Mốt nằm trong nhóm có tần số lớn nhất.
+
+14
+00:01:22.666 --> 00:01:28.114
+Công thức dùng tần số của nhóm đó và của hai nhóm đứng liền trước, liền sau.
+
+15
+00:01:28.964 --> 00:01:35.516
+Nếu nhóm chứa mốt là nhóm đầu hoặc nhóm cuối, ta coi tần số của nhóm không tồn tại bên cạnh bằng không.
+
+16
+00:01:35.866 --> 00:01:38.794
+Mốt cho biết giá trị hay gặp nhất.
+
+17
+00:01:41.144 --> 00:01:48.584
+Khi tìm trung vị và tứ phân vị, các em dựa vào tần số tích lũy, và chỉ cộng tần số của các nhóm đứng trước.
+
+18
+00:01:49.434 --> 00:01:54.282
+Số trung bình tính bằng giá trị đại diện, không dùng đầu mút của nhóm.
+
+19
+00:01:56.632 --> 00:02:00.016
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+20
+00:02:00.366 --> 00:02:06.174
+Bây giờ các em làm năm câu trắc nghiệm của chương ngay bên dưới video để tự kiểm tra nhé.
