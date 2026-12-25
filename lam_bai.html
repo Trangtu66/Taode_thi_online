@@ -1191,6 +1191,7 @@ function shuffleMcqOptions(examObj){
 
 function startExam(tam){
   // tam: bài làm dở đã lưu tạm (phục hồi sau khi tải lại trang) – giữ đúng thứ tự câu, phương án đã đảo lúc đầu
+  _lmsVuaNop = false;   // lượt làm mới: khoá lại đáp án bài LMS
   if(!(tam && apThuTu(EXAM, tam.thuTu))){ tam = null; shuffleMcqOptions(EXAM); }
   _ans = sealAnswers(EXAM); // gọi SAU shuffle để đáp án khớp với thứ tự phương án đã đảo
   examStartTs = tam ? tam.ts : Date.now();
@@ -1565,6 +1566,7 @@ function submitExam(auto){
   }
 
   luuBaiLam(partResults, scaledTotal);
+  _lmsVuaNop = true;
   document.getElementById("review-list").innerHTML = "";
   document.getElementById("dapan-khoa").classList.remove("hidden");
   const thu = ()=>{ document.getElementById("kt-dapan-msg").textContent = "Đang kiểm tra…";
@@ -1600,8 +1602,9 @@ function ketQuaApi(){
 }
 /* MỚI: học sinh chỉ xem đáp án, lời giải khi GV cho phép (chữa bài).
    GV mở bằng cách thêm tên đề (meta.title) vào window.MO_DAP_AN trong cau_hinh.js ("*" = mở tất cả). */
+let _lmsVuaNop = false;   // bật khi học sinh vừa nộp bài trong phiên này (không lưu lại)
 function duocXemDapAn(){   // mở sẵn trong cau_hinh.js (dự phòng). Ghi "Tên đề|2026-10-24 10:30" = tự khoá sau thời điểm đó
-  if(/^LMS /.test(maBai())) return true;   // bài tự học trên trang LMS: chấm xong xem đáp án, lời giải ngay
+  if(/^LMS /.test(maBai()) && _lmsVuaNop) return true;   // bài LMS: chỉ xem đáp án ngay sau khi nộp; mở lại đề / tải lại trang là tự khoá
   const ds = window.MO_DAP_AN || [], now = Date.now();
   return ds.some(x => {
     const [ten, han] = String(x).split("|");
