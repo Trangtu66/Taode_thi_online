@@ -156,8 +156,8 @@ function oDiem(k){
 function veChuong(c){
   const t = td(c.so), k = kq(c.ma), i = c.so - 1;
   const video = c.video
-    ? `<video id="vd" controls preload="metadata" playsinline src="${esc(c.video)}"></video>
-       <p class="chu-thich">Video có lời giảng và phụ đề${c.phut?" · khoảng "+c.phut+" phút":""}. Xem hết video để đánh dấu hoàn thành.</p>`
+    ? `<video id="vd" controls preload="metadata" playsinline src="${esc(c.video)}">${c.vtt?`<track kind="subtitles" srclang="vi" label="Tiếng Việt" src="${esc(c.vtt)}">`:""}</video>
+       <p class="chu-thich">Video có lời giảng${c.phut?" · khoảng "+c.phut+" phút":""}. Cần phụ đề: bấm nút CC (hoặc ⋮ → Phụ đề) trên thanh video. Xem hết video để đánh dấu hoàn thành.</p>`
     : `<div class="chua-co">Video tóm tắt chương này đang được cập nhật. Em đọc phần tóm tắt lý thuyết bên dưới trước nhé.</div>`;
   const muc = c.muc.map((m, j)=>`<details class="muc" ${j===0?"open":""}><summary>${m.t}</summary><ul>${m.y.map(y=>`<li>${y}</li>`).join("")}</ul></details>`).join("");
   return `<h2 class="tieu">Chương ${c.la}. ${esc(c.ten)}</h2><p class="bai">${esc(c.bai)}</p>
