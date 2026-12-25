@@ -918,6 +918,10 @@ window.DANH_SACH_BAI = [
   { khoi: 12, nhom: "Giáo dục AI 12 · Củng cố", ten: "Bài 5. Công cụ phát triển AI và cách đánh giá hiệu quả hệ thống", ma: "Củng cố – Giáo dục AI 12 · Bài 5: Công cụ phát triển AI và cách đánh giá hiệu quả hệ thống", link: "ai_cc_bai5_k12.html" },
   { khoi: 12, nhom: "Giáo dục AI 12 · Củng cố", ten: "Bài 6. Lựa chọn phương án thiết kế và vận hành hệ thống AI", ma: "Củng cố – Giáo dục AI 12 · Bài 6: Lựa chọn phương án thiết kế và vận hành hệ thống AI", link: "ai_cc_bai6_k12.html" },
   { khoi: 12, nhom: "Giáo dục AI 12 · Củng cố", ten: "Bài 7. Vai trò và hợp tác trong phát triển sản phẩm AI", ma: "Củng cố – Giáo dục AI 12 · Bài 7: Vai trò và hợp tác trong phát triển sản phẩm AI", link: "ai_cc_bai7_k12.html" },
+  { khoi: 12, nhom: "Toán 12", ten: "LMS ôn tập CK1 – Chương I", ma: "LMS Ôn tập cuối kì I – Toán 12 – Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị của hàm số", link: "lms_ck1_t12_c1.html" },
+  { khoi: 12, nhom: "Toán 12", ten: "LMS ôn tập CK1 – Chương II", ma: "LMS Ôn tập cuối kì I – Toán 12 – Chương II. Vectơ và hệ trục tọa độ trong không gian", link: "lms_ck1_t12_c2.html" },
+  { khoi: 12, nhom: "Toán 12", ten: "LMS ôn tập CK1 – Chương III", ma: "LMS Ôn tập cuối kì I – Toán 12 – Chương III. Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm", link: "lms_ck1_t12_c3.html" },
+  { khoi: 12, nhom: "Toán 12", ten: "LMS ôn tập CK1 – Bài kiểm tra", ma: "LMS Ôn tập cuối kì I – Toán 12 – Bài kiểm tra tổng hợp", link: "lms_ck1_t12_kt.html" },
   { khoi: 12, nhom: "Địa lí 12 · Củng cố", ten: "Bài 19 (TH). Vẽ và phân tích biểu đồ công nghiệp", ma: "Củng cố – Địa lí 12 · Bài 19 (TH): Vẽ và phân tích biểu đồ công nghiệp", link: "dia_cc_bai19_k12.html" }
   // Mỗi khi có bài củng cố mới, thêm một dòng { khoi: ..., nhom: ..., ten: ..., ma: ..., link: ... } (nhớ dấu phẩy ở dòng trước).
 ];

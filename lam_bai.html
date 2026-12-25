@@ -1559,6 +1559,7 @@ function submitExam(auto){
     const k = "lms_kq_" + maBai(), cu = JSON.parse(localStorage.getItem(k) || "null"), d = +scaledTotal.toFixed(2);
     localStorage.setItem(k, JSON.stringify({d, max: cu ? Math.max(cu.max || 0, d) : d, lan: (cu && cu.lan || 0) + 1, ts: Date.now()}));
   }catch(e){}
+  if(/^LMS /.test(maBai())) lmsKetQua(scaledTotal);
   // MỚI: gửi kết quả về Google Sheet của GV (địa chỉ đặt trong cau_hinh.js) và mở bảng xếp hạng
   if(ketQuaApi()){
     guiKetQua(scaledTotal, total, maxPoints, partResults, auto);
@@ -1611,10 +1612,29 @@ function ketQuaApi(){
 let _lmsHS = null;
 function hocSinhLMS(){
   if(!/^LMS /.test(maBai())) return;
-  try{ const h = JSON.parse(localStorage.getItem("lms_hs") || "null"); if(h && h.ten && h.lop) _lmsHS = {ten: String(h.ten), lop: String(h.lop)}; }catch(e){}
+  try{ const h = JSON.parse(localStorage.getItem("lms_hs") || "null"); if(h && h.ten && h.lop) _lmsHS = {ten: String(h.ten), lop: String(h.lop), trang: /^lms_[\w]+\.html$/.test(h.trang || "") ? h.trang : ""}; }catch(e){}
   if(!_lmsHS) return;
   const f = document.getElementById("landing-name-field");
-  f.innerHTML = `<div style="background:#ecfdf5;border:1px solid #a7f3d0;border-radius:10px;padding:10px 14px;margin-bottom:14px;color:#065f46">👤 <b>${escHtml(_lmsHS.ten)}</b> – Lớp <b>${escHtml(_lmsHS.lop)}</b><br><small>Em đã đăng nhập trên trang Học trực tuyến. Không phải em? <a href="lms_ontapck1_t10.html#dang-nhap">Đổi người học</a></small></div>`;
+  f.innerHTML = `<div style="background:#ecfdf5;border:1px solid #a7f3d0;border-radius:10px;padding:10px 14px;margin-bottom:14px;color:#065f46">👤 <b>${escHtml(_lmsHS.ten)}</b> – Lớp <b>${escHtml(_lmsHS.lop)}</b><br><small>Em đã đăng nhập trên trang Học trực tuyến. Không phải em? <a href="${escHtml(_lmsHS.trang || "lms_ontapck1_t10.html")}#dang-nhap">Đổi người học</a></small></div>`;
+}
+/* Bài LMS: nút Về trang học · Làm lại · Học tiếp (meta.lms do lms_ck1.py ghi). Chỉ bài kiểm tra cuối khóa (meta.lms.dat > 0)
+   mới xét ĐẠT / KHÔNG ĐẠT khóa học; bài tập chương chỉ báo điểm. */
+function lmsKetQua(d){
+  const L = EXAM.meta.lms || {}, xet = L.dat > 0, dat = xet && d >= L.dat, cu = document.getElementById("lms-kq"); if(cu) cu.remove();
+  const trang = /^lms_[\w]+\.html$/.test(L.trang || "") ? L.trang : "";
+  const el = document.createElement("div"); el.className = "card"; el.id = "lms-kq";
+  el.style.cssText = "text-align:center;border:2px solid " + (!xet ? "#bfdbfe;background:#eff6ff" : dat ? "#86efac;background:#f0fdf4" : "#fca5a5;background:#fef2f2");
+  el.innerHTML = (xet
+    ? `<div style="font-size:13px;letter-spacing:1px;color:var(--ink-soft);text-transform:uppercase">Kết quả khóa học</div>
+       <h3 style="margin:2px 0 6px;font-size:26px;color:${dat ? "#15803d" : "#b91c1c"}">${dat ? "✅ ĐẠT" : "❌ KHÔNG ĐẠT"}</h3>
+       <p style="margin:0 0 12px;color:var(--ink-soft)">${dat ? `Chúc mừng em! Bài kiểm tra cuối khóa đạt từ ${soVN(L.dat)} điểm trở lên.` : `Bài kiểm tra cuối khóa cần từ ${soVN(L.dat)} điểm trở lên. Em ôn lại các chương rồi làm lại bài kiểm tra nhé.`}</p>`
+    : `<p style="margin:0 0 12px;color:var(--ink-soft)">Em được <b>${soVN(d)}</b> điểm. Xem lời giải bên dưới, rồi học tiếp hoặc làm lại để củng cố.</p>`) + `
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+      ${trang ? `<a class="btn-ghost" style="text-decoration:none;padding:11px 18px" href="${escHtml(trang + (L.ve || ""))}">← Về trang học</a>` : ""}
+      <button class="btn-ghost" type="button" style="padding:11px 18px" onclick="location.reload()">↻ Làm lại</button>
+      ${trang && L.tiep ? `<a class="btn-primary" style="text-decoration:none" href="${escHtml(trang + L.tiep)}">${escHtml(L.tiepTen || "Học tiếp")} →</a>` : ""}
+    </div>`;
+  const hero = document.querySelector("#screen-results .score-hero"); hero.parentNode.insertBefore(el, hero.nextSibling);
 }
 let _lmsVuaNop = false;   // bật khi học sinh vừa nộp bài trong phiên này (không lưu lại)
 function duocXemDapAn(){   // mở sẵn trong cau_hinh.js (dự phòng). Ghi "Tên đề|2026-10-24 10:30" = tự khoá sau thời điểm đó
@@ -1737,7 +1757,7 @@ function guiKetQua(score10, total, maxPoints, partResults, auto){
   const gui = (lan)=> fetch(api, {method:"POST", mode:"no-cors", headers:{"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify(payload)})
     .then(()=>{
       statusEl.textContent = "✓ Đã gửi kết quả cho giáo viên.";
-      if(!rieng){
+      if(!rieng && !/^LMS /.test(maBai())){   // bài LMS: không xếp hạng
         document.getElementById("rank-card").classList.remove("hidden");
         document.getElementById("rank-link").href = rankUrl;
       }
