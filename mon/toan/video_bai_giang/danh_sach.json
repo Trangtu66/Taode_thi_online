@@ -106,5 +106,17 @@
   "pptx": "",
   "phut": 3,
   "ngay": "25/12/2026"
+ },
+ {
+  "khoi": 12,
+  "phan": "LMS_OnTapCK1_Chuong1",
+  "ten": "ÔN TẬP CUỐI KÌ I – TOÁN 12 – TÓM TẮT LÝ THUYẾT CHƯƠNG I. ỨNG DỤNG ĐẠO HÀM ĐỂ KHẢO SÁT VÀ VẼ ĐỒ THỊ CỦA HÀM SỐ",
+  "file": "VIDEO_BaiGiang_TOAN12_LMS_OnTapCK1_Chuong1.mp4",
+  "url": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN12_LMS_OnTapCK1_Chuong1.mp4",
+  "srt": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN12_LMS_OnTapCK1_Chuong1.srt",
+  "srt_vtt": "mon/toan/video_bai_giang/lop12/VIDEO_BaiGiang_TOAN12_LMS_OnTapCK1_Chuong1.vtt",
+  "pptx": "",
+  "phut": 2,
+  "ngay": "25/12/2026"
  }
 ]
