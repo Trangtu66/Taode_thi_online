@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Học trực tuyến LMS – Toán</title>
+<meta name="description" content="Hệ thống học trực tuyến LMS môn Toán: khóa học theo chương, ôn tập giữa kì, cuối kì cho Toán 10, 11, 12.">
+<style>
+:root{--nen:#f3f6fb;--the:#fff;--chu:#13233a;--phu:#5b6b82;--vien:#dbe3ef;--nhan:#1565c0;--nhan2:#0b3a75;--nhat:#e8f1fd;
+  --xanh:#15803d;--xanh-nhat:#e7f6ec;--cam:#b45309;--cam-nhat:#fff5e6;--do:#b91c1c;--do-nhat:#fdecec;--bong:0 2px 10px rgba(16,40,80,.07)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--nen:#0d1521;--the:#152131;--chu:#e5edf7;--phu:#9fb0c6;--vien:#26384f;
+  --nhan:#7fb2ff;--nhan2:#b9d4ff;--nhat:#1a2c45;--xanh:#5fd08a;--xanh-nhat:#14301f;--cam:#f4b35e;--cam-nhat:#33270f;--do:#ff8a8a;--do-nhat:#3a1a1a;--bong:none}}
+:root[data-theme="dark"]{--nen:#0d1521;--the:#152131;--chu:#e5edf7;--phu:#9fb0c6;--vien:#26384f;
+  --nhan:#7fb2ff;--nhan2:#b9d4ff;--nhat:#1a2c45;--xanh:#5fd08a;--xanh-nhat:#14301f;--cam:#f4b35e;--cam-nhat:#33270f;--do:#ff8a8a;--do-nhat:#3a1a1a;--bong:none}
+*{box-sizing:border-box}
+body{margin:0;background:var(--nen);color:var(--chu);font:16px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+a{color:var(--nhan)}
+header{background:linear-gradient(100deg,#0b3a75,#1565c0 60%,#1e88e5);color:#fff}
+.dau{max-width:1320px;margin:auto;padding:14px 24px 0}
+.dau .ve{color:#cfe3ff;text-decoration:none;font-size:13.5px}.dau .ve:hover{color:#fff}
+.dau h1{margin:4px 0 2px;font-size:clamp(22px,3.2vw,30px);line-height:1.25}
+.dau p{margin:0;color:#dbe9ff;font-size:15px}
+.nguoi{margin-top:6px;font-size:14px;color:#dbe9ff}.nguoi b{color:#fff}
+.tab{display:flex;gap:6px;margin-top:16px;overflow-x:auto}
+.tab button{all:unset;cursor:pointer;padding:10px 20px;border-radius:12px 12px 0 0;font-weight:700;color:#dbe9ff;white-space:nowrap}
+.tab button:hover{color:#fff;background:rgba(255,255,255,.1)}
+.tab button[aria-selected="true"]{background:var(--nen);color:var(--nhan2)}
+.tab button:focus-visible{outline:2px solid #fff;outline-offset:-2px}
+main{max-width:1320px;margin:auto;padding:22px 24px 40px}
+.nhom{margin-bottom:26px}
+.nhom h2{font-size:19px;margin:0 0 12px;color:var(--nhan2);display:flex;align-items:center;gap:10px}
+.nhom h2 small{font-size:13.5px;font-weight:400;color:var(--phu)}
+.luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.the{background:var(--the);border:1px solid var(--vien);border-radius:16px;padding:18px;box-shadow:var(--bong);display:flex;flex-direction:column;gap:8px}
+.the .loai{align-self:flex-start;font-size:12.5px;font-weight:700;padding:2px 10px;border-radius:20px;background:var(--nhat);color:var(--nhan2)}
+.the h3{margin:0;font-size:18px;line-height:1.35}
+.the p{margin:0;color:var(--phu);font-size:14.5px}
+.thanh{height:8px;background:var(--nhat);border-radius:6px;overflow:hidden}.thanh i{display:block;height:100%;background:var(--xanh);border-radius:6px}
+.dong{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13.5px;color:var(--phu)}
+.kq{font-weight:700;font-size:12.5px;padding:1px 9px;border-radius:10px}
+.kq.dat{background:var(--xanh-nhat);color:var(--xanh)}.kq.khong{background:var(--do-nhat);color:var(--do)}.kq.cho{background:var(--nhat);color:var(--phu)}
+.nut{margin-top:auto;align-self:flex-start;display:inline-flex;gap:8px;align-items:center;border-radius:10px;padding:10px 18px;font-weight:600;text-decoration:none;background:var(--nhan);color:#fff}
+.nut:hover{filter:brightness(1.08)}.nut:focus-visible{outline:3px solid var(--nhan2);outline-offset:2px}
+:root[data-theme="dark"] .nut,:root:not([data-theme="light"]) .nut{color:#fff}
+.trong{border:2px dashed var(--vien);border-radius:16px;padding:18px;color:var(--phu);font-size:14.5px;background:transparent}
+footer{text-align:center;color:var(--phu);font-size:13px;padding:0 16px 28px}
+@media (max-width:640px){.dau{padding:12px 16px 0}main{padding:18px 16px 32px}.luoi{grid-template-columns:1fr}.tab button{padding:9px 14px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="dau">
+    <a class="ve" href="index.html">← Trang chủ Học tập trực tuyến</a>
+    <h1>🎓 Học trực tuyến LMS – Toán</h1>
+    <p>Mỗi khóa học: video tóm tắt → lý thuyết trọng tâm → bài tập từng chương → bài kiểm tra cuối khóa (xét Đạt / Không đạt).</p>
+    <div class="nguoi" id="nguoi"></div>
+    <div class="tab" role="tablist" aria-label="Chọn khối" id="tab"></div>
+  </div>
+</header>
+<main id="noi-dung" tabindex="-1"></main>
+<footer>THPT VT – Hệ thống học tập trực tuyến LMS</footer>
+<script>
+const KHOA = [{"khoi": 10, "loai": "cuoiky", "ten": "Ôn tập cuối kì I", "mo_ta": "Chương I – V (Bài 1 – 14): mệnh đề, tập hợp; BPT bậc nhất hai ẩn; hệ thức lượng; vectơ; số đặc trưng.", "pham_vi": "Chương I – Chương V (Bài 1 – Bài 14)", "so_chuong": 5, "trang": "lms_ontapck1_t10.html", "khoa": "ck1_t10", "kt": "LMS Ôn tập cuối kì I – Toán 10 – Bài kiểm tra tổng hợp", "thu_tu": 1}, {"khoi": 12, "loai": "cuoiky", "ten": "Ôn tập cuối kì I", "mo_ta": "Chương I – III (Bài 1 – 10): ứng dụng đạo hàm; vectơ và tọa độ trong không gian; số đặc trưng đo độ phân tán.", "pham_vi": "Chương I – Chương III (Bài 1 – Bài 10)", "so_chuong": 3, "trang": "lms_ontapck1_t12.html", "khoa": "ck1_t12", "kt": "LMS Ôn tập cuối kì I – Toán 12 – Bài kiểm tra tổng hợp", "thu_tu": 1}];
+const NHOM = [{"loai": "chuong", "ten": "Theo chương"}, {"loai": "giuaky", "ten": "Giữa kì"}, {"loai": "cuoiky", "ten": "Cuối kì"}];
+const KHOI = [10, 11, 12];
+const LS = k => { try{ return JSON.parse(localStorage.getItem(k) || "null"); }catch(e){ return null; } };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt = x => (Math.round(x*100)/100).toString().replace(".", ",");
+
+function the(k){
+  const td = LS("lms_" + k.khoa + "_tiendo") || {}, kt = LS("lms_kq_" + k.kt);
+  let n = 0; for(let i = 1; i <= k.so_chuong; i++){ const t = td["c"+i] || {}; n += (t.video?1:0) + (t.lt?1:0); }
+  const p = Math.round(n * 100 / (k.so_chuong * 2 || 1));
+  const kq = !kt ? `<span class="kq cho">Chưa có kết quả</span>` : kt.max >= 5 ? `<span class="kq dat">Đạt · ${fmt(kt.max)} đ</span>` : `<span class="kq khong">Không đạt · ${fmt(kt.max)} đ</span>`;
+  const loai = (NHOM.find(x => x.loai === k.loai) || {}).ten || "";
+  return `<article class="the"><span class="loai">${esc(loai)}</span><h3>${esc(k.ten)}</h3>
+    <p>${esc(k.mo_ta || k.pham_vi)}</p><p>${k.so_chuong} chương · bài kiểm tra 12 – 4 – 6</p>
+    <div class="dong"><span>Đã học ${p}%</span>${kq}</div><div class="thanh"><i style="width:${p}%"></i></div>
+    <a class="nut" href="${esc(k.trang)}">${p || kt ? "Học tiếp" : "Vào học"} →</a></article>`;
+}
+function hien(){
+  const id = (location.hash || "#t10").slice(1), khoi = KHOI.find(x => "t"+x === id) || 10;
+  document.getElementById("tab").innerHTML = KHOI.map(x => `<button role="tab" aria-selected="${x===khoi}" data-k="${x}">Toán ${x} <small>(${KHOA.filter(k=>k.khoi===x).length})</small></button>`).join("");
+  document.querySelectorAll("#tab button").forEach(b => b.onclick = () => { location.hash = "t" + b.dataset.k; });
+  document.getElementById("noi-dung").innerHTML = NHOM.map(g => {
+    const ds = KHOA.filter(k => k.khoi === khoi && k.loai === g.loai);
+    return `<section class="nhom"><h2>${esc(g.ten)} <small>${ds.length ? ds.length + " khóa học" : ""}</small></h2>
+      ${ds.length ? `<div class="luoi">${ds.map(the).join("")}</div>` : `<div class="trong">Sắp có khóa học ${esc(g.ten.toLowerCase())} cho Toán ${khoi}.</div>`}</section>`;
+  }).join("");
+  const h = LS("lms_hs");
+  document.getElementById("nguoi").innerHTML = h && h.ten ? `👤 <b>${esc(h.ten)}</b> – Lớp <b>${esc(h.lop)}</b>` : "";
+}
+window.addEventListener("hashchange", hien);
+document.addEventListener("visibilitychange", () => { if(!document.hidden) hien(); });
+hien();
+</script>
+</body>
+</html>
