@@ -1363,7 +1363,7 @@ function renderQuizBody(){
             <button type="button" class="sa-sign" data-p="${pi}" data-q="${qi}" title="Đổi dấu âm/dương (bàn phím điện thoại có thể không có dấu -)">±</button>
           </div>
           <div class="hint">Tối đa 4 kí tự (kể cả dấu “-” và dấu phẩy), ví dụ: 3,08 · -0,3 · 250. Gõ dấu chấm sẽ tự đổi thành dấu phẩy.</div>
-          <div class="sa-warn" id="sa-warn-${pi}-${qi}" hidden>⚠️ Quy chế Bộ GD&amp;ĐT: Đáp án dạng thức III không được vượt quá 4 ký tự bao gồm cả dấu (-) và (,)</div>
+          <div class="sa-warn" id="sa-warn-${pi}-${qi}" hidden>⚠️ Đã đủ 4 kí tự – theo quy chế Bộ GD&amp;ĐT, đáp án Phần III tối đa 4 kí tự (kể cả dấu “-” và dấu phẩy).</div>
         </div>`;
       }
       else if(part.type==="essay"){
@@ -1414,7 +1414,7 @@ function renderQuizBody(){
       const luu = ()=>{
         const s = saClean(inp.value);
         if(s!==inp.value) inp.value = s;
-        if(warn) warn.hidden = s.length < SA_MAX;
+        if(warn && s.length < SA_MAX) warn.hidden = true;   // chỉ nhắc khi cố gõ kí tự thứ 5 (đủ 4 kí tự là hợp lệ)
         studentAnswers[pi][qi] = s;
         updateProgress();
       };
@@ -1422,7 +1422,8 @@ function renderQuizBody(){
       inp.addEventListener("keydown", e=>{
         if(e.key.length===1 && !e.ctrlKey && !e.metaKey && !e.altKey
            && inp.value.length>=SA_MAX && inp.selectionStart===inp.selectionEnd){
-          e.preventDefault(); if(warn) warn.hidden = false;
+          e.preventDefault();
+          if(warn){ warn.hidden = false; clearTimeout(warn._t); warn._t = setTimeout(()=>{ warn.hidden = true; }, 3500); }
         }
       });
       inp.addEventListener("input", luu);
