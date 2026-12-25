@@ -1601,6 +1601,7 @@ function ketQuaApi(){
 /* MỚI: học sinh chỉ xem đáp án, lời giải khi GV cho phép (chữa bài).
    GV mở bằng cách thêm tên đề (meta.title) vào window.MO_DAP_AN trong cau_hinh.js ("*" = mở tất cả). */
 function duocXemDapAn(){   // mở sẵn trong cau_hinh.js (dự phòng). Ghi "Tên đề|2026-10-24 10:30" = tự khoá sau thời điểm đó
+  if(/^LMS /.test(maBai())) return true;   // bài tự học trên trang LMS: chấm xong xem đáp án, lời giải ngay
   const ds = window.MO_DAP_AN || [], now = Date.now();
   return ds.some(x => {
     const [ten, han] = String(x).split("|");

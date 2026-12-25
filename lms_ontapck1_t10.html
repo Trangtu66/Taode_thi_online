@@ -19,16 +19,17 @@
 body{margin:0;background:var(--nen);color:var(--chu);font:16px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
 a{color:var(--nhan)}
 header{background:linear-gradient(100deg,#0b3a75,#1565c0 60%,#1e88e5);color:#fff}
-.dau{max-width:1180px;margin:auto;padding:18px 16px 20px}
-.dau .ve{color:#cfe3ff;text-decoration:none;font-size:14px}
-.dau h1{margin:6px 0 4px;font-size:clamp(22px,4vw,30px);line-height:1.25}
-.dau p{margin:0;color:#dbe9ff;font-size:15px}
-.tien{margin-top:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.dau{max-width:1520px;margin:auto;padding:12px 24px 14px;display:grid;grid-template-columns:1fr minmax(260px,380px);gap:6px 32px;align-items:center}
+.dau .ve{color:#cfe3ff;text-decoration:none;font-size:13.5px;grid-column:1/-1}.dau .ve:hover{color:#fff}
+.dau h1{margin:0 0 2px;font-size:clamp(21px,3vw,28px);line-height:1.25}
+.dau p{margin:0;color:#dbe9ff;font-size:14.5px}
+.tien{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:10px 14px}
+.tien::before{content:"Tiến độ";font-size:13.5px;color:#dbe9ff;white-space:nowrap}
 .thanh{flex:1;min-width:180px;height:10px;background:rgba(255,255,255,.25);border-radius:6px;overflow:hidden}
 .thanh i{display:block;height:100%;width:0;background:#7ee2a8;border-radius:6px;transition:width .4s}
-.tien b{font-size:15px}
-.khung{max-width:1180px;margin:auto;padding:18px 16px 40px;display:grid;grid-template-columns:270px 1fr;gap:20px;align-items:start}
-nav{position:sticky;top:12px;background:var(--the);border:1px solid var(--vien);border-radius:14px;padding:8px;box-shadow:var(--bong)}
+.tien b{font-size:15px;white-space:nowrap}
+.khung{max-width:1520px;margin:auto;padding:18px 24px 40px;display:grid;grid-template-columns:290px 1fr;gap:24px;align-items:start}
+nav{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow-y:auto;background:var(--the);border:1px solid var(--vien);border-radius:14px;padding:8px;box-shadow:var(--bong)}
 nav button{all:unset;box-sizing:border-box;display:flex;gap:10px;align-items:center;width:100%;padding:10px 12px;border-radius:10px;cursor:pointer;font-size:15px;line-height:1.35}
 nav button:hover{background:var(--nhat)}
 nav button[aria-current="true"]{background:var(--nhat);color:var(--nhan2);font-weight:600}
@@ -45,7 +46,8 @@ main{min-width:0}main:focus{outline:none}
 .buoc{flex:none;background:var(--nhan);color:#fff;border-radius:20px;padding:1px 11px;font-size:13px;font-weight:600}
 .trang-thai{margin-left:auto;font-size:13px;font-weight:600;padding:2px 10px;border-radius:20px;background:var(--nhat);color:var(--phu)}
 .trang-thai.ok{background:var(--xanh-nhat);color:var(--xanh)}
-video{width:100%;border-radius:10px;background:#000;aspect-ratio:16/9;display:block}
+/* video vừa trọn màn hình đầu (laptop 768px vẫn thấy đủ thanh điều khiển); nền trùng màu viền video */
+video{width:min(100%,calc((100vh - 300px)*16/9));min-width:min(100%,480px);margin:0 auto;border-radius:10px;background:#0b1f44;aspect-ratio:16/9;display:block}
 .muc{border:1px solid var(--vien);border-radius:12px;margin-bottom:10px;overflow:hidden}
 .muc summary{cursor:pointer;padding:11px 14px;font-weight:600;background:var(--nhat);color:var(--nhan2);list-style-position:inside}
 .muc ul{margin:0;padding:10px 18px 12px 34px}.muc li{margin:6px 0}
@@ -73,7 +75,10 @@ th{background:var(--nhat);color:var(--nhan2)}
 footer{text-align:center;color:var(--phu);font-size:13px;padding:0 16px 28px}
 .chua-co{background:var(--cam-nhat);color:var(--cam);border-radius:10px;padding:14px;font-size:15px}
 @media (max-width:860px){
-  .khung{grid-template-columns:1fr;gap:12px}
+  .dau{grid-template-columns:1fr;padding:12px 16px 14px}
+  .tien::before{display:none}
+  .khung{grid-template-columns:1fr;gap:12px;padding:14px 16px 32px}
+  nav{max-height:none}
   nav{position:static;display:flex;overflow-x:auto;gap:4px;padding:6px;-webkit-overflow-scrolling:touch}
   nav button{width:auto;flex:none;padding:8px 10px}nav small{display:none}nav hr{display:none}
   .the{padding:14px}
@@ -84,8 +89,8 @@ footer{text-align:center;color:var(--phu);font-size:13px;padding:0 16px 28px}
 <header>
   <div class="dau">
     <a class="ve" href="index.html">← Trang chủ Học tập trực tuyến</a>
-    <h1>Ôn tập cuối kì I – Toán 10</h1>
-    <p>Mỗi chương: xem video tóm tắt → đọc lý thuyết → làm 5 câu trắc nghiệm (10 điểm). Cuối cùng làm bài kiểm tra tổng hợp.</p>
+    <div><h1>Ôn tập cuối kì I – Toán 10</h1>
+    <p>Mỗi chương: xem video tóm tắt → đọc lý thuyết → làm 5 câu trắc nghiệm (10 điểm). Cuối cùng làm bài kiểm tra tổng hợp.</p></div>
     <div class="tien"><div class="thanh" role="progressbar" aria-label="Tiến độ học" aria-valuemin="0" aria-valuemax="100" id="thanh"><i id="thanh-i"></i></div><b id="tien-chu">0%</b></div>
   </div>
 </header>
@@ -151,7 +156,7 @@ function oDiem(k){
 function veChuong(c){
   const t = td(c.so), k = kq(c.ma), i = c.so - 1;
   const video = c.video
-    ? `<video id="vd" controls preload="metadata" playsinline src="${esc(c.video)}"><track kind="subtitles" srclang="vi" label="Tiếng Việt" src="${esc(c.vtt)}" default></video>
+    ? `<video id="vd" controls preload="metadata" playsinline src="${esc(c.video)}"></video>
        <p class="chu-thich">Video có lời giảng và phụ đề${c.phut?" · khoảng "+c.phut+" phút":""}. Xem hết video để đánh dấu hoàn thành.</p>`
     : `<div class="chua-co">Video tóm tắt chương này đang được cập nhật. Em đọc phần tóm tắt lý thuyết bên dưới trước nhé.</div>`;
   const muc = c.muc.map((m, j)=>`<details class="muc" ${j===0?"open":""}><summary>${m.t}</summary><ul>${m.y.map(y=>`<li>${y}</li>`).join("")}</ul></details>`).join("");
