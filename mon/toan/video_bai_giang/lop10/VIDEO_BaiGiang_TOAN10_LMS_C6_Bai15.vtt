@@ -1,0 +1,89 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.472
+Chào các em.
+
+2
+00:00:02.822 --> 00:00:06.638
+Đây là video tóm tắt lý thuyết bài mười lăm.
+
+3
+00:00:06.988 --> 00:00:14.308
+Bài mười lăm giới thiệu khái niệm hàm số, tập xác định, đồ thị và sự đồng biến, nghịch biến của hàm số.
+
+4
+00:00:16.658 --> 00:00:23.498
+Nếu với mỗi giá trị ích thuộc tập đê, ta xác định được duy nhất một số y, thì ta có một hàm số.
+
+5
+00:00:23.848 --> 00:00:26.608
+Tập đê gọi là tập xác định.
+
+6
+00:00:27.458 --> 00:00:32.210
+Tập giá trị gồm mọi giá trị ép của ích khi ích chạy trên tập xác định.
+
+7
+00:00:32.560 --> 00:00:38.416
+Với hàm số cho bằng công thức, tập xác định là tập các giá trị ích làm biểu thức có nghĩa.
+
+8
+00:00:39.266 --> 00:00:44.858
+Ví dụ, hàm căn bậc hai của ích trừ một có tập xác định từ một đến dương vô cực.
+
+9
+00:00:45.208 --> 00:00:49.792
+Hàm một phần ích trừ hai có tập xác định là mọi số thực khác hai.
+
+10
+00:00:52.142 --> 00:00:58.646
+Đồ thị hàm số là tập hợp tất cả các điểm có tọa độ ích và ép của ích, với ích thuộc tập xác định.
+
+11
+00:00:59.496 --> 00:01:06.552
+Một điểm thuộc đồ thị khi và chỉ khi hoành độ thuộc tập xác định và tung độ bằng giá trị hàm số tại hoành độ đó.
+
+12
+00:01:08.902 --> 00:01:15.142
+Hàm số đồng biến trên ca nếu ích một nhỏ hơn ích hai thì ép của ích một nhỏ hơn ép của ích hai.
+
+13
+00:01:15.492 --> 00:01:18.612
+Đồ thị đi lên từ trái sang phải.
+
+14
+00:01:19.462 --> 00:01:25.726
+Hàm số nghịch biến trên ca nếu ích một nhỏ hơn ích hai thì ép của ích một lớn hơn ép của ích hai.
+
+15
+00:01:26.076 --> 00:01:29.268
+Đồ thị đi xuống từ trái sang phải.
+
+16
+00:01:31.618 --> 00:01:34.858
+Khi tìm tập xác định, nhớ ba điều.
+
+17
+00:01:35.208 --> 00:01:37.368
+Mẫu phải khác không.
+
+18
+00:01:37.718 --> 00:01:40.718
+Biểu thức dưới căn bậc hai không âm.
+
+19
+00:01:41.068 --> 00:01:44.740
+Căn nằm ở mẫu thì biểu thức dưới căn phải dương.
+
+20
+00:01:45.590 --> 00:01:51.182
+Hàm số bậc nhất đồng biến khi hệ số a dương, nghịch biến khi hệ số a âm.
+
+21
+00:01:53.532 --> 00:01:56.916
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+22
+00:01:57.266 --> 00:02:03.146
+Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
