@@ -1,7 +1,7 @@
 /* Mục "🎮 Trò chơi" trên thanh menu chung (sau Góc Giáo viên): Rung chuông vàng, Kéo co kiến thức */
 .nav-game { position: relative; display: inline-flex; }
-.nav-game > a.nav-game-btn { background: rgba(251, 191, 36, .25); font-weight: 700; opacity: 1; }
-.nav-game > a.nav-game-btn:hover { background: rgba(251, 191, 36, .4); }
+.nav-game > a.nav-game-btn { background: rgba(255, 255, 255, .14); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .22); font-weight: 700; opacity: 1; }
+.nav-game > a.nav-game-btn:hover, .nav-game:focus-within > a.nav-game-btn { background: rgba(255, 255, 255, .26); }
 .nav-game-menu { display: none; position: absolute; left: auto; right: 0; top: 100%; width: max-content; max-width: calc(100vw - 24px); padding-top: 6px; z-index: 1000; }
 .nav-game:hover .nav-game-menu, .nav-game:focus-within .nav-game-menu { display: block; }
 .nav-game-menu .box { position: static; inset: auto; transform: none; min-width: 240px; background: #fff; border-radius: 12px; box-shadow: 0 12px 32px rgba(15, 23, 42, .25); padding: 6px; display: flex; flex-direction: column; gap: 2px; }
@@ -13,4 +13,6 @@
 }
 /* Mục "🎓 LMS" (Học trực tuyến): máy tính chỉ ghi LMS cho vừa thanh menu, điện thoại ghi đủ */
 .nav-lms .lms-dai { display: none; }
-@media (max-width: 1180px) { .nav-lms .lms-dai { display: inline; } }
+@media (max-width: 760px) { .nav-lms .lms-dai { display: inline; } }
+/* Màn hình 1100–1280px: nút menu gọn lại để logo + menu nằm một dòng (trang có thêm Quản trị) */
+@media (min-width: 1100px) and (max-width: 1280px) { header.top .in:not(:has(.nav-toggle)) .nav { gap: 2px; } header.top .in:not(:has(.nav-toggle)) .nav > a, header.top .in:not(:has(.nav-toggle)) .nav-game > a.nav-game-btn { padding: 7px 8px; font-size: 13.5px; } }

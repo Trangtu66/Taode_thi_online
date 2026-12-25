@@ -46,7 +46,7 @@ html { scroll-padding-top:80px; }
 .nav-toggle { display:none; margin-left:auto; border:1px solid rgba(255,255,255,.3); background:rgba(255,255,255,.1); color:#fff; border-radius:10px;
   padding:7px 12px; font:inherit; font-size:14px; font-weight:700; cursor:pointer; align-items:center; gap:6px; }
 .nav-toggle svg { width:18px; height:18px; }
-@media (max-width:1180px){
+@media (max-width:1320px){
   .top .in { flex-wrap:wrap; }
   .nav-toggle { display:inline-flex; }
   .nav { display:none; width:100%; flex-direction:column; align-items:stretch; margin:6px 0 2px; padding-top:8px; border-top:1px solid rgba(255,255,255,.15); }
@@ -55,6 +55,7 @@ html { scroll-padding-top:80px; }
   .nav-game { display:block; } .nav-game > a.nav-game-btn { display:block; }
   .nav-game-menu { position:static; padding-top:4px; }
   .nav-game-menu .box { min-width:0; }
+  .nav-lms .lms-dai { display:inline; }
 }
 /* Khung tiêu đề trang con */
 .page-hero { position:relative; overflow:hidden; color:#fff; background:
