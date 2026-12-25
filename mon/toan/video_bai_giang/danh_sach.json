@@ -48,18 +48,6 @@
   "ngay": "25/12/2026"
  },
  {
-  "khoi": 12,
-  "phan": "LMS_OnTapCK1_Chuong3",
-  "ten": "ÔN TẬP CUỐI KÌ I – TOÁN 12 – TÓM TẮT LÝ THUYẾT CHƯƠNG III. CÁC SỐ ĐẶC TRƯNG ĐO MỨC ĐỘ PHÂN TÁN CỦA MẪU SỐ LIỆU GHÉP NHÓM",
-  "file": "VIDEO_BaiGiang_TOAN12_LMS_OnTapCK1_Chuong3.mp4",
-  "url": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN12_LMS_OnTapCK1_Chuong3.mp4",
-  "srt": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN12_LMS_OnTapCK1_Chuong3.srt",
-  "srt_vtt": "mon/toan/video_bai_giang/lop12/VIDEO_BaiGiang_TOAN12_LMS_OnTapCK1_Chuong3.vtt",
-  "pptx": "",
-  "phut": 2,
-  "ngay": "25/12/2026"
- },
- {
   "khoi": 11,
   "phan": "LMS_OnTapCK1_Chuong1",
   "ten": "ÔN TẬP CUỐI KÌ I – TOÁN 11 – TÓM TẮT LÝ THUYẾT CHƯƠNG I. HÀM SỐ LƯỢNG GIÁC VÀ PHƯƠNG TRÌNH LƯỢNG GIÁC",
@@ -201,6 +189,18 @@
   "srt_vtt": "mon/toan/video_bai_giang/lop12/VIDEO_BaiGiang_TOAN12_LMS_OnTapCK1_Chuong2.vtt",
   "pptx": "",
   "phut": 3,
+  "ngay": "25/12/2026"
+ },
+ {
+  "khoi": 12,
+  "phan": "LMS_OnTapCK1_Chuong3",
+  "ten": "ÔN TẬP CUỐI KÌ I – TOÁN 12 – TÓM TẮT LÝ THUYẾT CHƯƠNG III. CÁC SỐ ĐẶC TRƯNG ĐO MỨC ĐỘ PHÂN TÁN CỦA MẪU SỐ LIỆU GHÉP NHÓM",
+  "file": "VIDEO_BaiGiang_TOAN12_LMS_OnTapCK1_Chuong3.mp4",
+  "url": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN12_LMS_OnTapCK1_Chuong3.mp4",
+  "srt": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN12_LMS_OnTapCK1_Chuong3.srt",
+  "srt_vtt": "mon/toan/video_bai_giang/lop12/VIDEO_BaiGiang_TOAN12_LMS_OnTapCK1_Chuong3.vtt",
+  "pptx": "",
+  "phut": 2,
   "ngay": "25/12/2026"
  }
 ]
