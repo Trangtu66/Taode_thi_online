@@ -64,7 +64,7 @@ window.LMS_KHOA = [
     "ma": "LMS Ôn tập cuối kì I – Toán 10 – Chương V. Các số đặc trưng của mẫu số liệu không ghép nhóm"
    }
   ],
-  "kt": "LMS Ôn tập cuối kì I – Toán 10 – Bài kiểm tra tổng hợp",
+  "kt": "LMS Ôn tập cuối kì I – Toán 10 – Bài kiểm tra tổng hợp (theo ma trận cuối kì I)",
   "dat": 5
  },
  {
@@ -100,7 +100,7 @@ window.LMS_KHOA = [
     "ma": "LMS Ôn tập cuối kì I – Toán 11 – Chương V. Giới hạn. Hàm số liên tục"
    }
   ],
-  "kt": "LMS Ôn tập cuối kì I – Toán 11 – Bài kiểm tra tổng hợp",
+  "kt": "LMS Ôn tập cuối kì I – Toán 11 – Bài kiểm tra tổng hợp (theo ma trận cuối kì I)",
   "dat": 5
  },
  {
