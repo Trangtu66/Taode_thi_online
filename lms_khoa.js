@@ -33,6 +33,37 @@ window.LMS_KHOA = [
  },
  {
   "khoi": 10,
+  "loai": "chuong",
+  "ten": "Chương VII. Phương pháp tọa độ trong mặt phẳng",
+  "don_vi": "bài",
+  "trang": "lms_c7_t10.html",
+  "chuong": [
+   {
+    "la": "19",
+    "ten": "Phương trình đường thẳng",
+    "ma": "LMS Chương VII. Phương pháp tọa độ trong mặt phẳng – Toán 10 – Bài 19. Phương trình đường thẳng"
+   },
+   {
+    "la": "20",
+    "ten": "Vị trí tương đối giữa hai đường thẳng. Góc và khoảng cách",
+    "ma": "LMS Chương VII. Phương pháp tọa độ trong mặt phẳng – Toán 10 – Bài 20. Vị trí tương đối giữa hai đường thẳng. Góc và khoảng cách"
+   },
+   {
+    "la": "21",
+    "ten": "Đường tròn trong mặt phẳng tọa độ",
+    "ma": "LMS Chương VII. Phương pháp tọa độ trong mặt phẳng – Toán 10 – Bài 21. Đường tròn trong mặt phẳng tọa độ"
+   },
+   {
+    "la": "22",
+    "ten": "Ba đường conic",
+    "ma": "LMS Chương VII. Phương pháp tọa độ trong mặt phẳng – Toán 10 – Bài 22. Ba đường conic"
+   }
+  ],
+  "kt": "LMS Chương VII. Phương pháp tọa độ trong mặt phẳng – Toán 10 – Bài khảo sát cuối chương",
+  "dat": 5
+ },
+ {
+  "khoi": 10,
   "loai": "cuoiky",
   "ten": "Ôn tập cuối kì I",
   "don_vi": "chương",
@@ -96,6 +127,47 @@ window.LMS_KHOA = [
    }
   ],
   "kt": "LMS Chương VI. Hàm số mũ và hàm số lôgarit – Toán 11 – Bài khảo sát cuối chương",
+  "dat": 5
+ },
+ {
+  "khoi": 11,
+  "loai": "chuong",
+  "ten": "Chương VII. Quan hệ vuông góc trong không gian",
+  "don_vi": "bài",
+  "trang": "lms_c7_t11.html",
+  "chuong": [
+   {
+    "la": "22",
+    "ten": "Hai đường thẳng vuông góc",
+    "ma": "LMS Chương VII. Quan hệ vuông góc trong không gian – Toán 11 – Bài 22. Hai đường thẳng vuông góc"
+   },
+   {
+    "la": "23",
+    "ten": "Đường thẳng vuông góc với mặt phẳng",
+    "ma": "LMS Chương VII. Quan hệ vuông góc trong không gian – Toán 11 – Bài 23. Đường thẳng vuông góc với mặt phẳng"
+   },
+   {
+    "la": "24",
+    "ten": "Phép chiếu vuông góc. Góc giữa đường thẳng và mặt phẳng",
+    "ma": "LMS Chương VII. Quan hệ vuông góc trong không gian – Toán 11 – Bài 24. Phép chiếu vuông góc. Góc giữa đường thẳng và mặt phẳng"
+   },
+   {
+    "la": "25",
+    "ten": "Hai mặt phẳng vuông góc",
+    "ma": "LMS Chương VII. Quan hệ vuông góc trong không gian – Toán 11 – Bài 25. Hai mặt phẳng vuông góc"
+   },
+   {
+    "la": "26",
+    "ten": "Khoảng cách",
+    "ma": "LMS Chương VII. Quan hệ vuông góc trong không gian – Toán 11 – Bài 26. Khoảng cách"
+   },
+   {
+    "la": "27",
+    "ten": "Thể tích",
+    "ma": "LMS Chương VII. Quan hệ vuông góc trong không gian – Toán 11 – Bài 27. Thể tích"
+   }
+  ],
+  "kt": "LMS Chương VII. Quan hệ vuông góc trong không gian – Toán 11 – Bài khảo sát cuối chương",
   "dat": 5
  },
  {
