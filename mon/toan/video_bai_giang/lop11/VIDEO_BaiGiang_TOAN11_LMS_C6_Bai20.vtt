@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.862
+Chào các em.
+
+2
+00:00:03.212 --> 00:00:07.709
+Đây là video tóm tắt lý thuyết bài hai mươi.
+
+3
+00:00:08.059 --> 00:00:18.028
+Bài hai mươi tìm hiểu hàm số mũ, hàm số lô-ga-rít, tập xác định, sự biến thiên và hình dạng đồ thị của hai hàm số này.
+
+4
+00:00:20.378 --> 00:00:30.945
+Hàm số mũ y bằng a mũ ích, với a dương khác một, có tập xác định là tập số thực, tập giá trị là khoảng từ không đến dương vô cực.
+
+5
+00:00:31.795 --> 00:00:35.945
+Khi a lớn hơn một, hàm số đồng biến.
+
+6
+00:00:36.295 --> 00:00:41.038
+Khi a nằm giữa không và một, hàm số nghịch biến.
+
+7
+00:00:41.888 --> 00:00:49.438
+Đồ thị hàm số mũ luôn đi qua điểm không một và điểm một a, và luôn nằm phía trên trục hoành.
+
+8
+00:00:51.788 --> 00:01:02.012
+Hàm số lô-ga-rít y bằng lô-ga-rít cơ số a của ích có tập xác định là khoảng từ không đến dương vô cực, tập giá trị là tập số thực.
+
+9
+00:01:02.862 --> 00:01:07.174
+Khi a lớn hơn một, hàm số lô-ga-rít đồng biến.
+
+10
+00:01:07.524 --> 00:01:12.268
+Khi a nằm giữa không và một, hàm số nghịch biến.
+
+11
+00:01:13.118 --> 00:01:21.065
+Đồ thị hàm số lô-ga-rít đi qua điểm một không và điểm a một, và luôn nằm bên phải trục tung.
+
+12
+00:01:23.415 --> 00:01:31.001
+Đồ thị hàm số mũ và hàm số lô-ga-rít cùng cơ số đối xứng nhau qua đường thẳng y bằng ích.
+
+13
+00:01:31.851 --> 00:01:42.359
+Hàm số mũ mô tả nhiều hiện tượng thực tế như lãi kép, sự tăng dân số, sự phân rã chất phóng xạ hay nồng độ thuốc trong máu giảm dần.
+
+14
+00:01:44.709 --> 00:01:54.129
+Tìm tập xác định của hàm số lô-ga-rít, các em giải điều kiện biểu thức dưới dấu lô-ga-rít lớn hơn không, không lấy dấu bằng.
+
+15
+00:01:54.979 --> 00:01:58.932
+Đồng biến hay nghịch biến phụ thuộc cơ số.
+
+16
+00:01:59.282 --> 00:02:05.965
+Cơ số một phần hai thì cả hàm số mũ lẫn hàm số lô-ga-rít đều nghịch biến.
+
+17
+00:02:08.315 --> 00:02:12.415
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+18
+00:02:12.765 --> 00:02:20.138
+Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
