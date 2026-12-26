@@ -43,6 +43,7 @@
   }
   .wrap{max-width:920px;margin:0 auto;padding:28px 18px 80px;}
   /* Bài LMS (GV 26/12): trên laptop dùng gần trọn bề ngang, chữ câu hỏi – đáp án lớn dễ đọc */
+  body.lms .katex{white-space:nowrap;}   /* LMS: công thức nằm trọn một hàng, mọi màn hình (GV 25/12) */
   @media (min-width:900px){
     body.lms .wrap{max-width:min(1440px,94vw);padding-top:22px;}
     body.lms .q-content{font-size:20px;line-height:1.6;}
