@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.872
+Chào các em.
+
+2
+00:00:03.222 --> 00:00:08.052
+Đây là video tóm tắt lý thuyết bài hai mươi sáu.
+
+3
+00:00:08.402 --> 00:00:18.037
+Bài hai mươi sáu làm quen với phép thử ngẫu nhiên, không gian mẫu, biến cố, và cách tính xác suất theo định nghĩa cổ điển.
+
+4
+00:00:20.387 --> 00:00:25.627
+Phép thử ngẫu nhiên là hoạt động mà ta không biết trước kết quả.
+
+5
+00:00:25.977 --> 00:00:33.606
+Tập hợp tất cả các kết quả có thể xảy ra gọi là không gian mẫu, kí hiệu ô mê ga.
+
+6
+00:00:34.456 --> 00:00:39.053
+Mỗi biến cố là một tập con của không gian mẫu.
+
+7
+00:00:39.403 --> 00:00:45.529
+Mỗi phần tử của biến cố gọi là một kết quả thuận lợi cho biến cố đó.
+
+8
+00:00:46.379 --> 00:00:57.000
+Chẳng hạn, gieo một con xúc xắc thì không gian mẫu có sáu kết quả, còn biến cố xuất hiện mặt chẵn gồm ba kết quả hai, bốn, sáu.
+
+9
+00:00:59.350 --> 00:01:05.949
+Biến cố đối của biến cố a gồm các kết quả của không gian mẫu không thuộc a.
+
+10
+00:01:06.299 --> 00:01:10.863
+Nó xảy ra khi và chỉ khi a không xảy ra.
+
+11
+00:01:11.713 --> 00:01:18.124
+Không gian mẫu là biến cố chắc chắn, còn tập rỗng là biến cố không thể.
+
+12
+00:01:20.474 --> 00:01:30.194
+Khi các kết quả có cùng khả năng xảy ra, xác suất của biến cố bằng số kết quả thuận lợi chia cho số phần tử của không gian mẫu.
+
+13
+00:01:31.044 --> 00:01:34.703
+Xác suất luôn nằm từ không đến một.
+
+14
+00:01:35.053 --> 00:01:45.240
+Biến cố chắc chắn có xác suất bằng một, biến cố không thể có xác suất bằng không, và xác suất biến cố đối bằng một trừ xác suất biến cố.
+
+15
+00:01:46.090 --> 00:01:55.339
+Theo nguyên lí xác suất bé, một biến cố có xác suất rất nhỏ thì trong một lần thử, thực tế coi như nó không xảy ra.
+
+16
+00:01:57.689 --> 00:02:07.284
+Định nghĩa cổ điển chỉ dùng được khi các kết quả có cùng khả năng xảy ra, như đồng xu, xúc xắc cân đối hay chọn ngẫu nhiên.
+
+17
+00:02:08.134 --> 00:02:16.740
+Khi gieo hai con xúc xắc, mỗi kết quả là một cặp có thứ tự, nên không gian mẫu có ba mươi sáu phần tử.
+
+18
+00:02:19.090 --> 00:02:23.190
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+19
+00:02:23.540 --> 00:02:30.913
+Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
