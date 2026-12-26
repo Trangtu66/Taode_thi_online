@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.862
+Chào các em.
+
+2
+00:00:03.212 --> 00:00:07.718
+Đây là video tóm tắt lý thuyết bài mười bốn.
+
+3
+00:00:08.068 --> 00:00:18.818
+Bài mười bốn tìm hiểu vectơ pháp tuyến, phương trình tổng quát của mặt phẳng, cách lập phương trình mặt phẳng và công thức khoảng cách từ một điểm đến mặt phẳng.
+
+4
+00:00:21.168 --> 00:00:29.040
+Vectơ en khác vectơ không, có giá vuông góc với mặt phẳng, gọi là một vectơ pháp tuyến.
+
+5
+00:00:29.390 --> 00:00:35.507
+Nhân vectơ đó với một số khác không, ta vẫn được vectơ pháp tuyến.
+
+6
+00:00:36.357 --> 00:00:47.935
+Mặt phẳng có phương trình tổng quát a ích cộng bê i cộng xê dét cộng đê bằng không, và nhận vectơ có tọa độ a, bê, xê làm vectơ pháp tuyến.
+
+7
+00:00:48.785 --> 00:00:56.101
+Nếu biết cặp vectơ chỉ phương của mặt phẳng, tích có hướng của chúng là một vectơ pháp tuyến.
+
+8
+00:00:58.451 --> 00:01:10.130
+Mặt phẳng đi qua một điểm và có vectơ pháp tuyến cho trước: lấy từng tọa độ của vectơ pháp tuyến nhân với hiệu tọa độ tương ứng, cộng lại và cho bằng không.
+
+9
+00:01:10.980 --> 00:01:18.929
+Mặt phẳng qua ba điểm không thẳng hàng có vectơ pháp tuyến là tích có hướng của hai vectơ nối ba điểm đó.
+
+10
+00:01:19.779 --> 00:01:29.564
+Mặt phẳng cắt ba trục tọa độ tại ba điểm khác gốc có phương trình theo đoạn chắn: ích chia a cộng i chia bê cộng dét chia xê bằng một.
+
+11
+00:01:31.914 --> 00:01:37.835
+Hai mặt phẳng song song hoặc trùng nhau khi hai vectơ pháp tuyến cùng phương.
+
+12
+00:01:38.185 --> 00:01:43.746
+Hai mặt phẳng vuông góc khi tích vô hướng hai vectơ pháp tuyến bằng không.
+
+13
+00:01:44.596 --> 00:01:54.725
+Khoảng cách từ một điểm đến mặt phẳng bằng giá trị tuyệt đối của biểu thức khi thay tọa độ điểm vào vế trái, chia cho độ dài vectơ pháp tuyến.
+
+14
+00:01:57.075 --> 00:02:03.778
+Vectơ pháp tuyến lấy hệ số của ích, i, dét, không lấy hệ số tự do.
+
+15
+00:02:04.128 --> 00:02:08.081
+Biến nào vắng mặt thì hệ số bằng không.
+
+16
+00:02:08.931 --> 00:02:15.128
+Công thức khoảng cách có giá trị tuyệt đối ở tử và căn bậc hai ở mẫu.
+
+17
+00:02:15.478 --> 00:02:20.923
+Nhớ rằng mặt phẳng tọa độ ô ích i có phương trình dét bằng không.
+
+18
+00:02:23.273 --> 00:02:27.373
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+19
+00:02:27.723 --> 00:02:35.097
+Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
