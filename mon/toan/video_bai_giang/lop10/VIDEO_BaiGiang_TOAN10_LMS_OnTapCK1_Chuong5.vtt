@@ -1,113 +1,113 @@
 WEBVTT
 
 1
-00:00:00.600 --> 00:00:02.472
+00:00:00.600 --> 00:00:02.858
 Chào các em.
 
 2
-00:00:02.822 --> 00:00:06.350
+00:00:03.208 --> 00:00:07.385
 Đây là video tóm tắt lý thuyết chương năm.
 
 3
-00:00:06.700 --> 00:00:14.812
+00:00:07.735 --> 00:00:17.746
 Chương năm gồm số gần đúng và sai số, các số đặc trưng đo xu thế trung tâm và các số đặc trưng đo độ phân tán của mẫu số liệu.
 
 4
-00:00:17.162 --> 00:00:21.554
+00:00:20.096 --> 00:00:25.423
 Sai số tuyệt đối là khoảng cách giữa số đúng và số gần đúng.
 
 5
-00:00:21.904 --> 00:00:26.968
+00:00:25.773 --> 00:00:32.140
 Nếu sai số tuyệt đối không vượt quá d thì ta nói d là độ chính xác.
 
 6
-00:00:27.818 --> 00:00:33.074
+00:00:32.990 --> 00:00:39.567
 Sai số tương đối bằng sai số tuyệt đối chia cho trị tuyệt đối của số gần đúng.
 
 7
-00:00:33.424 --> 00:00:37.576
+00:00:39.917 --> 00:00:44.801
 Sai số tương đối càng nhỏ, phép đo càng chính xác.
 
 8
-00:00:38.426 --> 00:00:44.234
+00:00:45.651 --> 00:00:52.705
 Khi quy tròn đến một hàng, sai số tuyệt đối không vượt quá nửa đơn vị của hàng đó.
 
 9
-00:00:44.584 --> 00:00:51.208
+00:00:53.055 --> 00:01:01.337
 Nếu biết độ chính xác, ta quy tròn đến hàng thấp nhất mà độ chính xác nhỏ hơn một đơn vị của hàng ấy.
 
 10
-00:00:53.558 --> 00:00:57.734
+00:01:03.687 --> 00:01:08.752
 Số trung bình bằng tổng các giá trị chia cho số giá trị.
 
 11
-00:00:58.084 --> 00:01:04.636
+00:01:09.102 --> 00:01:17.284
 Với bảng tần số, ta nhân mỗi giá trị với tần số của nó rồi cộng lại và chia cho cỡ mẫu.
 
 12
-00:01:05.486 --> 00:01:09.974
+00:01:18.134 --> 00:01:23.579
 Muốn tìm trung vị, ta sắp xếp mẫu theo thứ tự không giảm.
 
 13
-00:01:10.324 --> 00:01:16.420
+00:01:23.929 --> 00:01:31.337
 Cỡ mẫu lẻ thì lấy số đứng giữa, cỡ mẫu chẵn thì lấy trung bình cộng hai số đứng giữa.
 
 14
-00:01:16.770 --> 00:01:19.794
+00:01:31.687 --> 00:01:35.346
 Mốt là giá trị xuất hiện nhiều nhất.
 
 15
-00:01:20.644 --> 00:01:23.932
+00:01:36.196 --> 00:01:40.177
 Tứ phân vị thứ hai chính là trung vị.
 
 16
-00:01:24.282 --> 00:01:30.642
+00:01:40.527 --> 00:01:48.256
 Tứ phân vị thứ nhất là trung vị của nửa dưới, tứ phân vị thứ ba là trung vị của nửa trên.
 
 17
-00:01:30.992 --> 00:01:35.144
+00:01:48.606 --> 00:01:53.378
 Khi cỡ mẫu lẻ, hai nửa không chứa số trung vị.
 
 18
-00:01:37.494 --> 00:01:41.646
+00:01:55.728 --> 00:02:00.761
 Khoảng biến thiên bằng giá trị lớn nhất trừ giá trị nhỏ nhất.
 
 19
-00:01:41.996 --> 00:01:46.676
+00:02:01.111 --> 00:02:07.010
 Khoảng tứ phân vị bằng tứ phân vị thứ ba trừ tứ phân vị thứ nhất.
 
 20
-00:01:47.526 --> 00:01:52.230
+00:02:07.860 --> 00:02:13.786
 Phương sai là trung bình cộng các bình phương độ lệch so với số trung bình.
 
 21
-00:01:52.580 --> 00:01:57.980
+00:02:14.136 --> 00:02:20.694
 Độ lệch chuẩn là căn bậc hai của phương sai, có cùng đơn vị với số liệu.
 
 22
-00:01:58.830 --> 00:02:05.118
+00:02:21.544 --> 00:02:29.389
 Một giá trị là bất thường nếu nó lớn hơn tứ phân vị thứ ba cộng một phẩy năm lần khoảng tứ phân vị.
 
 23
-00:02:05.468 --> 00:02:11.876
+00:02:29.739 --> 00:02:37.732
 Giá trị nhỏ hơn tứ phân vị thứ nhất trừ một phẩy năm lần khoảng tứ phân vị cũng là giá trị bất thường.
 
 24
-00:02:14.226 --> 00:02:22.602
+00:02:40.082 --> 00:02:50.269
 Trung vị và tứ phân vị ít bị ảnh hưởng bởi giá trị bất thường, còn số trung bình, khoảng biến thiên và phương sai thì bị ảnh hưởng nhiều.
 
 25
-00:02:23.452 --> 00:02:27.628
+00:02:51.119 --> 00:02:56.183
 Phương sai có đơn vị là bình phương đơn vị của số liệu.
 
 26
-00:02:27.978 --> 00:02:32.826
+00:02:56.533 --> 00:03:02.416
 Trước khi tìm trung vị và tứ phân vị, nhớ sắp xếp mẫu số liệu.
 
 27
-00:02:35.176 --> 00:02:38.560
+00:03:04.766 --> 00:03:08.866
 Các em vừa xem xong phần tóm tắt lý thuyết.
 
 28
-00:02:38.910 --> 00:02:44.718
+00:03:09.216 --> 00:03:16.488
 Bây giờ các em làm năm câu trắc nghiệm của chương ngay bên dưới video để tự kiểm tra nhé.
