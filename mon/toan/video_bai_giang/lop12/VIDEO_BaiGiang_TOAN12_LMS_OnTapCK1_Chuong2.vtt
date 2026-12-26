@@ -1,109 +1,109 @@
 WEBVTT
 
 1
-00:00:00.600 --> 00:00:02.472
+00:00:00.600 --> 00:00:02.862
 Chào các em.
 
 2
-00:00:02.822 --> 00:00:06.398
+00:00:03.212 --> 00:00:07.362
 Đây là video tóm tắt lý thuyết chương hai.
 
 3
-00:00:06.748 --> 00:00:14.332
+00:00:07.712 --> 00:00:16.933
 Chương hai gồm ba bài: vectơ trong không gian, hệ trục tọa độ, và biểu thức tọa độ của các phép toán vectơ.
 
 4
-00:00:14.682 --> 00:00:17.250
+00:00:17.283 --> 00:00:20.387
 Chúng ta cùng ôn lại nhé.
 
 5
-00:00:19.600 --> 00:00:24.952
+00:00:22.737 --> 00:00:29.453
 Các khái niệm và phép toán vectơ trong không gian được định nghĩa giống như trong mặt phẳng.
 
 6
-00:00:25.302 --> 00:00:29.238
+00:00:29.803 --> 00:00:34.574
 Quy tắc ba điểm và quy tắc hình bình hành vẫn dùng được.
 
 7
-00:00:30.088 --> 00:00:38.632
+00:00:35.424 --> 00:00:45.813
 Với hình hộp, tổng ba vectơ cùng xuất phát từ một đỉnh, dọc theo ba cạnh, bằng vectơ đường chéo của hình hộp xuất phát từ đỉnh đó.
 
 8
-00:00:39.482 --> 00:00:44.786
+00:00:46.663 --> 00:00:53.225
 Tích vô hướng của hai vectơ bằng tích hai độ dài nhân với cô sin góc giữa chúng.
 
 9
-00:00:45.136 --> 00:00:49.432
+00:00:53.575 --> 00:00:58.786
 Hai vectơ vuông góc khi và chỉ khi tích vô hướng bằng không.
 
 10
-00:00:51.782 --> 00:00:55.814
+00:01:01.136 --> 00:01:06.026
 Hệ tọa độ trong không gian gồm ba trục đôi một vuông góc.
 
 11
-00:00:56.164 --> 00:01:04.636
+00:01:06.376 --> 00:01:16.678
 Vectơ u bằng ích lần vectơ i, cộng y lần vectơ j, cộng dét lần vectơ k thì u có tọa độ ích, y, dét.
 
 12
-00:01:05.486 --> 00:01:09.830
+00:01:17.528 --> 00:01:22.795
 Tọa độ của điểm M chính là tọa độ của vectơ OM.
 
 13
-00:01:10.180 --> 00:01:16.468
+00:01:23.145 --> 00:01:30.787
 Hình chiếu của M lên mặt phẳng Oxy giữ nguyên hoành độ, tung độ và có cao độ bằng không.
 
 14
-00:01:17.318 --> 00:01:22.118
+00:01:31.637 --> 00:01:37.692
 Tọa độ vectơ AB bằng tọa độ điểm cuối trừ tọa độ điểm đầu.
 
 15
-00:01:24.468 --> 00:01:29.076
+00:01:40.042 --> 00:01:45.631
 Cộng hay trừ hai vectơ thì cộng hay trừ từng tọa độ tương ứng.
 
 16
-00:01:29.426 --> 00:01:33.818
+00:01:45.981 --> 00:01:51.308
 Nhân vectơ với một số thì nhân số đó với từng tọa độ.
 
 17
-00:01:34.668 --> 00:01:38.268
+00:01:52.158 --> 00:01:56.520
 Tích vô hướng bằng tổng các tích tọa độ tương ứng.
 
 18
-00:01:38.618 --> 00:01:43.178
+00:01:56.870 --> 00:02:02.403
 Độ dài vectơ là căn bậc hai của tổng bình phương các tọa độ.
 
 19
-00:01:44.028 --> 00:01:48.132
+00:02:03.253 --> 00:02:08.230
 Tọa độ trung điểm là trung bình cộng tọa độ hai đầu mút.
 
 20
-00:01:48.482 --> 00:01:52.922
+00:02:08.580 --> 00:02:13.967
 Tọa độ trọng tâm tam giác là trung bình cộng tọa độ ba đỉnh.
 
 21
-00:01:53.272 --> 00:01:57.328
+00:02:14.317 --> 00:02:19.235
 Độ dài đoạn AB là độ dài vectơ AB.
 
 22
-00:01:59.678 --> 00:02:03.302
+00:02:21.585 --> 00:02:25.974
 Tọa độ vectơ là điểm cuối trừ điểm đầu.
 
 23
-00:02:03.652 --> 00:02:06.460
+00:02:26.324 --> 00:02:29.722
 Trừ ngược sẽ ra vectơ đối.
 
 24
-00:02:07.310 --> 00:02:12.974
+00:02:30.572 --> 00:02:37.451
 Hai vectơ cùng phương khi tọa độ tỉ lệ, còn vuông góc khi tích vô hướng bằng không.
 
 25
-00:02:13.324 --> 00:02:16.348
+00:02:37.801 --> 00:02:41.460
 Các em đừng nhầm hai điều kiện này.
 
 26
-00:02:18.698 --> 00:02:22.082
+00:02:43.810 --> 00:02:47.910
 Các em vừa xem xong phần tóm tắt lý thuyết.
 
 27
-00:02:22.432 --> 00:02:28.240
+00:02:48.260 --> 00:02:55.532
 Bây giờ các em làm năm câu trắc nghiệm của chương ngay bên dưới video để tự kiểm tra nhé.
