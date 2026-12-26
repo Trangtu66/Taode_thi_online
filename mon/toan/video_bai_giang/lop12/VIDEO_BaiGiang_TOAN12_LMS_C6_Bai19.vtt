@@ -1,0 +1,69 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.861
+Chào các em.
+
+2
+00:00:03.211 --> 00:00:07.706
+Đây là video tóm tắt lý thuyết bài mười chín.
+
+3
+00:00:08.056 --> 00:00:19.060
+Bài mười chín tìm hiểu công thức xác suất toàn phần, công thức Bayes và các ứng dụng như xét nghiệm y tế, lọc thư rác, kiểm tra chất lượng sản phẩm.
+
+4
+00:00:21.410 --> 00:00:34.642
+Công thức xác suất toàn phần: xác suất của a bằng xác suất của bê nhân xác suất của a với điều kiện bê, cộng xác suất của biến cố đối của bê nhân xác suất của a với điều kiện đó.
+
+5
+00:00:35.492 --> 00:00:43.276
+Trên sơ đồ hình cây, xác suất của a bằng tổng xác suất của tất cả các đường đi dẫn tới a.
+
+6
+00:00:44.126 --> 00:00:54.426
+Ví dụ xưởng một làm bảy mươi phần trăm sản phẩm với tỉ lệ lỗi hai phần trăm, xưởng hai làm ba mươi phần trăm với tỉ lệ lỗi năm phần trăm.
+
+7
+00:00:54.776 --> 00:00:59.051
+Tỉ lệ lỗi chung là hai phẩy chín phần trăm.
+
+8
+00:01:01.401 --> 00:01:12.143
+Công thức Bayes cho biết xác suất của bê khi đã biết a xảy ra: lấy xác suất đường đi qua bê dẫn tới a, chia cho xác suất toàn phần của a.
+
+9
+00:01:12.993 --> 00:01:19.638
+Ý nghĩa của công thức Bayes là biết kết quả, tìm lại xác suất của nguyên nhân.
+
+10
+00:01:19.988 --> 00:01:28.512
+Trong ví dụ trên, biết sản phẩm bị lỗi thì xác suất nó do xưởng hai làm ra là mười lăm phần hai mươi chín.
+
+11
+00:01:30.862 --> 00:01:42.045
+Trong xét nghiệm y tế, với bệnh hiếm gặp, dù xét nghiệm khá chính xác, người có kết quả dương tính vẫn chưa chắc đã mắc bệnh, nên cần xét nghiệm lại.
+
+12
+00:01:42.895 --> 00:01:52.335
+Bộ lọc thư rác, việc chẩn đoán lỗi máy hay dự báo thời tiết đều cập nhật xác suất theo công thức Bayes khi có thông tin mới.
+
+13
+00:01:54.685 --> 00:01:59.810
+Khi tính xác suất toàn phần, nhớ cộng đủ cả hai nhánh.
+
+14
+00:02:00.160 --> 00:02:05.399
+Mẫu số trong công thức Bayes chính là xác suất toàn phần đó.
+
+15
+00:02:06.249 --> 00:02:15.625
+Đọc kĩ đề để phân biệt tỉ lệ lỗi của một xưởng với xác suất sản phẩm lỗi là của xưởng đó, hai đại lượng này khác nhau.
+
+16
+00:02:17.975 --> 00:02:22.075
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+17
+00:02:22.425 --> 00:02:29.799
+Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
