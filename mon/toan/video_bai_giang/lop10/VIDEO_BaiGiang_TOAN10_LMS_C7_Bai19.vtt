@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.863
+Chào các em.
+
+2
+00:00:03.213 --> 00:00:07.707
+Đây là video tóm tắt lý thuyết bài mười chín.
+
+3
+00:00:08.057 --> 00:00:17.045
+Bài mười chín tìm hiểu vectơ pháp tuyến, vectơ chỉ phương, phương trình tổng quát và phương trình tham số của đường thẳng.
+
+4
+00:00:19.395 --> 00:00:27.969
+Vectơ en khác vectơ không, có giá vuông góc với đường thẳng, gọi là một vectơ pháp tuyến của đường thẳng.
+
+5
+00:00:28.819 --> 00:00:40.030
+Đường thẳng đi qua một điểm và có vectơ pháp tuyến cho trước: lấy tọa độ vectơ pháp tuyến nhân với hiệu tọa độ tương ứng, cộng lại và cho bằng không.
+
+6
+00:00:40.880 --> 00:00:50.550
+Phương trình tổng quát của đường thẳng có dạng a ích cộng bê i cộng xê bằng không, và vectơ pháp tuyến có tọa độ a, bê.
+
+7
+00:00:52.900 --> 00:01:01.240
+Vectơ u khác vectơ không, có giá song song hoặc trùng với đường thẳng, gọi là một vectơ chỉ phương.
+
+8
+00:01:02.090 --> 00:01:12.785
+Phương trình tham số: hoành độ bằng hoành độ điểm cộng tê nhân tọa độ thứ nhất của vectơ chỉ phương, tung độ tương tự với tọa độ thứ hai.
+
+9
+00:01:15.135 --> 00:01:24.492
+Biết vectơ chỉ phương, ta đổi chỗ hai tọa độ và đổi dấu một tọa độ để được vectơ pháp tuyến, và ngược lại.
+
+10
+00:01:25.342 --> 00:01:32.068
+Đường thẳng đi qua hai điểm a và bê nhận vectơ a bê làm vectơ chỉ phương.
+
+11
+00:01:34.418 --> 00:01:40.856
+Vectơ pháp tuyến lấy hệ số của ích và i, không lấy số hạng tự do.
+
+12
+00:01:41.206 --> 00:01:45.215
+Vectơ chỉ phương lấy hệ số của tê.
+
+13
+00:01:46.065 --> 00:01:56.224
+Đừng nhầm hai loại vectơ: vectơ pháp tuyến vuông góc, vectơ chỉ phương song song với đường thẳng, nên tích vô hướng của chúng bằng không.
+
+14
+00:01:58.574 --> 00:02:02.674
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+15
+00:02:03.024 --> 00:02:10.397
+Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
