@@ -1667,7 +1667,8 @@ function lmsKetQua(d){
     ? `<div style="font-size:13px;letter-spacing:1px;color:var(--ink-soft);text-transform:uppercase">Kết quả khóa học</div>
        <h3 style="margin:2px 0 6px;font-size:26px;color:${dat ? "#15803d" : "#b91c1c"}">${dat ? "✅ ĐẠT" : "❌ KHÔNG ĐẠT"}</h3>
        <p style="margin:0 0 12px;color:var(--ink-soft)">${dat ? `Chúc mừng em! Bài kiểm tra cuối khóa đạt từ ${soVN(L.dat)} điểm trở lên.` : `Bài kiểm tra cuối khóa cần từ ${soVN(L.dat)} điểm trở lên. Em ôn lại các chương rồi làm lại bài kiểm tra nhé.`}</p>`
-    : `<p style="margin:0 0 12px;color:var(--ink-soft)">Em được <b>${soVN(d)}</b> điểm. Xem lời giải bên dưới, rồi học tiếp hoặc làm lại để củng cố.</p>`) + `
+    : `<p style="margin:0 0 12px;color:var(--ink-soft)">Em được <b>${soVN(d)}</b> điểm. Xem lời giải bên dưới, rồi học tiếp hoặc làm lại để củng cố.</p>`) +
+    (xet ? `<p style="margin:0 0 12px;font-size:14px;color:var(--ink-soft)">🔒 Bài kiểm tra chỉ báo điểm. Đáp án, lời giải được thầy cô công bố khi cả lớp đã làm xong.</p>` : "") + `
     <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
       ${trang ? `<a class="btn-ghost" style="text-decoration:none;padding:11px 18px" href="${escHtml(trang + (L.ve || ""))}">← Về trang học</a>` : ""}
       <button class="btn-ghost" type="button" style="padding:11px 18px" onclick="location.reload()">↻ Làm lại</button>
@@ -1677,7 +1678,9 @@ function lmsKetQua(d){
 }
 let _lmsVuaNop = false;   // bật khi học sinh vừa nộp bài trong phiên này (không lưu lại)
 function duocXemDapAn(){   // mở sẵn trong cau_hinh.js (dự phòng). Ghi "Tên đề|2026-10-24 10:30" = tự khoá sau thời điểm đó
-  if(/^LMS /.test(maBai()) && _lmsVuaNop) return true;   // bài LMS: chỉ xem đáp án ngay sau khi nộp; mở lại đề / tải lại trang là tự khoá
+  // Bài tập chương LMS: xem đáp án ngay sau khi nộp (mở lại đề / tải lại trang là tự khoá).
+  // Bài kiểm tra cuối khóa LMS (meta.lms.dat > 0): CHỈ BÁO ĐIỂM – đáp án khoá đến khi GV mở trên Quản lý (GV 26/12: HS nộp trắng xem đáp án rồi chuyền cho lớp)
+  if(/^LMS /.test(maBai()) && _lmsVuaNop && !((EXAM.meta.lms || {}).dat > 0)) return true;
   const ds = window.MO_DAP_AN || [], now = Date.now();
   return ds.some(x => {
     const [ten, han] = String(x).split("|");

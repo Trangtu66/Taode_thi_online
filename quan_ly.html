@@ -108,6 +108,7 @@
   .nhan-lms{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:700;white-space:nowrap}
   .nhan-lms.dat{background:#DCFCE7;color:#166534}.nhan-lms.khong{background:#FEE2E2;color:#991B1B}.nhan-lms.chua{background:#F1F5F9;color:#475569}
   .stat.dat b{color:#15803D}.stat.khong b{color:#B91C1C}
+  .lms-da{display:flex;flex-wrap:wrap;gap:10px;align-items:center;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 12px;background:#F8FAFC}
   .stats{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
   .stat{border:1px solid var(--line);border-radius:10px;padding:8px 14px;min-width:120px;background:#fff}
   .nhanh{color:#c00000;font-weight:700}.stat.canh b{color:#c00000}
@@ -931,6 +932,7 @@ async function lmsTai(k){
         <div class="stat khong"><b>${dem("khong")}</b><span>làm bài KT chưa đạt</span></div>
         <div class="stat"><b>${dem("chua")}</b><span>chưa làm bài kiểm tra</span></div>
         <div class="stat"><b>${ds.filter(h=>h.xong===nc).length}</b><span>làm đủ bài tập (${nc}/${nc} ${esc(k.don_vi)})</span></div></div>
+      <div id="lms-da" class="lms-da"><span class="msg">Đang kiểm tra đáp án bài kiểm tra…</span></div>
       ${!coDS && !NGUON ? '<p class="msg" style="font-size:13px">Chưa có danh sách lớp trong trang tính DanhSachHS nên bảng chỉ gồm học sinh đã nộp bài.</p>' : ""}
       ${NGUON ? '<p class="msg" style="font-size:13px">Đang xem dữ liệu lưu trữ: chỉ có học sinh đã nộp bài.</p>' : ""}
       <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px">${[["","Tất cả",ds.length],["dat","Đạt",dem("dat")],["khong","Không đạt",dem("khong")],["chua","Chưa làm bài KT",dem("chua")]]
@@ -944,9 +946,29 @@ async function lmsTai(k){
           <td><span class="nhan-lms ${h.kq}">${nhan[h.kq]}</span></td></tr>`).join("")}
         </tbody></table></div>` : '<div class="msg" style="padding:16px;text-align:center">Không có học sinh nào trong mục này.</div>'}`;
     out.querySelectorAll("[data-loc]").forEach(b=> b.onclick = ()=>{ LMS_ST.loc = b.dataset.loc; lmsTai(k); });
+    lmsDapAn(k, ds.length - dem("chua"), ds.length, coDS);
     $("lms-xuat").disabled = !ds.length;
     $("capnhat").textContent = "cập nhật lúc " + new Date().toLocaleTimeString("vi-VN", {hour:"2-digit", minute:"2-digit", second:"2-digit"});
   }catch(e){ out.innerHTML = `<span class="err">⚠ ${esc(e)}</span>`; }
+}
+/* Đáp án bài kiểm tra cuối khóa: học sinh nộp chỉ thấy điểm; GV mở khi cả lớp làm xong (tự khoá sau thời hạn – như "Mở / khoá đáp án") */
+async function lmsDapAn(k, daLam, siSo, coDS){
+  const el = $("lms-da"); if(!el) return;
+  let mo = false, han = 0;
+  try{ mo = (await jsonp({action:"dapAn", quiz:k.kt})).mo; if(mo){ const x = ((await jsonp({action:"dapAn"})).ds || []).find(z=> z.quiz===k.kt); han = x && x.han || 0; } }
+  catch(e){ el.innerHTML = `<span class="err">⚠ Không kiểm tra được trạng thái đáp án: ${esc(e)}</span>`; return; }
+  const du = coDS && daLam >= siSo, lop = LMS_ST.lop==="*" ? "khối " + k.khoi : "lớp " + LMS_ST.lop;
+  el.innerHTML = `<div style="flex:1;min-width:240px"><b>${mo ? "🔓 Đáp án bài kiểm tra ĐANG MỞ" : "🔒 Đáp án bài kiểm tra ĐANG KHOÁ"}</b>
+      <div class="msg" style="font-size:13px">${mo ? "Học sinh mở lại bài kiểm tra sẽ xem được bài làm kèm lời giải." + (han ? " Tự khoá lúc " + new Date(han).toLocaleTimeString("vi-VN",{hour:"2-digit",minute:"2-digit"}) + "." : "")
+        : `Học sinh nộp bài chỉ thấy điểm. ${coDS ? `${esc(lop)}: <b>${daLam}/${siSo}</b> em đã làm bài kiểm tra${du ? " – đã đủ, có thể công bố đáp án." : "."}` : ""}`}</div></div>
+    ${mo ? "" : `<label class="msg" style="display:flex;gap:6px;align-items:center">Tự khoá sau <select id="lms-han" style="padding:7px;border-radius:8px"><option value="45" selected>45 phút</option><option value="90">90 phút</option><option value="180">3 giờ</option></select></label>`}
+    <button class="btn" id="lms-doi-da" style="background:${mo ? "#991B1B" : "#166534"}">${mo ? "Khoá đáp án" : "Công bố đáp án"}</button>`;
+  $("lms-doi-da").onclick = async e=>{
+    if(!mo && coDS && !du && !confirm(`Mới có ${daLam}/${siSo} em ${lop} làm bài kiểm tra. Công bố đáp án bây giờ thì các em chưa làm sẽ xem được đáp án. Vẫn công bố?`)) return;
+    e.currentTarget.disabled = true; e.currentTarget.textContent = "Đang lưu…";
+    try{ await jsonp({action:"moDapAn", key:MA, quiz:k.kt, mo: mo ? "0" : "1", phut: ($("lms-han") || {}).value || "45"}); }catch(x){ alert("Không đổi được: " + x); }
+    lmsDapAn(k, daLam, siSo, coDS);
+  };
 }
 function lmsXuat(k){
   const ds = LMS_ST.ds || []; if(!ds.length) return;
