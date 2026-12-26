@@ -1,81 +1,81 @@
 WEBVTT
 
 1
-00:00:00.600 --> 00:00:02.472
+00:00:00.600 --> 00:00:02.863
 Chào các em.
 
 2
-00:00:02.822 --> 00:00:06.374
+00:00:03.213 --> 00:00:07.384
 Đây là video tóm tắt lý thuyết chương ba.
 
 3
-00:00:06.724 --> 00:00:12.460
+00:00:07.734 --> 00:00:14.895
 Chương ba gồm hai bài về các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm.
 
 4
-00:00:12.810 --> 00:00:16.698
+00:00:15.245 --> 00:00:19.957
 Chúng ta cùng ôn lại công thức và ý nghĩa của chúng.
 
 5
-00:00:19.048 --> 00:00:25.384
+00:00:22.307 --> 00:00:30.175
 Khoảng biến thiên của mẫu số liệu ghép nhóm bằng đầu mút phải của nhóm cuối trừ đầu mút trái của nhóm đầu.
 
 6
-00:00:26.234 --> 00:00:32.306
+00:00:31.025 --> 00:00:38.609
 Khoảng biến thiên dễ tính, nhưng bị ảnh hưởng mạnh bởi các giá trị ở hai đầu của mẫu số liệu.
 
 7
-00:00:34.656 --> 00:00:41.520
+00:00:40.959 --> 00:00:49.545
 Để tính tứ phân vị thứ nhất, các em tìm nhóm đầu tiên có tần số tích lũy lớn hơn hoặc bằng en phần tư.
 
 8
-00:00:41.870 --> 00:00:45.566
+00:00:49.895 --> 00:00:54.372
 Sau đó áp dụng công thức nội suy trong nhóm đó.
 
 9
-00:00:46.416 --> 00:00:50.592
+00:00:55.222 --> 00:01:00.287
 Tứ phân vị thứ ba tính tương tự với ba en phần tư.
 
 10
-00:00:50.942 --> 00:00:56.894
+00:01:00.637 --> 00:01:07.865
 Khoảng tứ phân vị bằng Q₃ − Q₁, đo độ phân tán của nửa giữa mẫu số liệu.
 
 11
-00:00:59.244 --> 00:01:04.188
+00:01:10.215 --> 00:01:16.217
 Với mẫu ghép nhóm, ta dùng giá trị đại diện là trung điểm mỗi nhóm.
 
 12
-00:01:04.538 --> 00:01:09.266
+00:01:16.567 --> 00:01:22.525
 Phương sai bằng trung bình cộng các bình phương độ lệch so với số trung bình.
 
 13
-00:01:10.116 --> 00:01:14.604
+00:01:23.375 --> 00:01:28.821
 Phương sai cũng bằng trung bình các bình phương trừ bình phương số trung bình.
 
 14
-00:01:14.954 --> 00:01:20.354
+00:01:29.171 --> 00:01:35.729
 Độ lệch chuẩn là căn bậc hai của phương sai, có cùng đơn vị với số liệu.
 
 15
-00:01:21.204 --> 00:01:25.404
+00:01:36.579 --> 00:01:41.671
 Các số đặc trưng này càng lớn thì số liệu càng phân tán.
 
 16
-00:01:25.754 --> 00:01:30.026
+00:01:42.021 --> 00:01:47.201
 Khoảng tứ phân vị ít bị ảnh hưởng bởi các giá trị bất thường.
 
 17
-00:01:32.376 --> 00:01:38.712
+00:01:49.551 --> 00:01:57.470
 Phương sai trong sách giáo khoa chia cho en và tính bằng giá trị đại diện, không dùng đầu mút của nhóm.
 
 18
-00:01:39.562 --> 00:01:47.698
+00:01:58.320 --> 00:02:08.421
 Khi tìm tứ phân vị, các em dựa vào tần số tích lũy, và nhớ chỉ cộng tần số của các nhóm đứng trước nhóm chứa tứ phân vị.
 
 19
-00:01:50.048 --> 00:01:53.432
+00:02:10.771 --> 00:02:14.871
 Các em vừa xem xong phần tóm tắt lý thuyết.
 
 20
-00:01:53.782 --> 00:01:59.590
+00:02:15.221 --> 00:02:22.494
 Bây giờ các em làm năm câu trắc nghiệm của chương ngay bên dưới video để tự kiểm tra nhé.
