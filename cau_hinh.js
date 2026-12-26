@@ -947,6 +947,9 @@ window.DANH_SACH_BAI = [
   { khoi: 12, nhom: "Toán 12", ten: "LMS Chương V. Phương pháp tọa độ trong không gian – Bài 16", ma: "LMS Chương V. Phương pháp tọa độ trong không gian – Toán 12 – Bài 16. Công thức tính góc trong không gian", link: "lms_c5_t12_c3.html" },
   { khoi: 12, nhom: "Toán 12", ten: "LMS Chương V. Phương pháp tọa độ trong không gian – Bài 17", ma: "LMS Chương V. Phương pháp tọa độ trong không gian – Toán 12 – Bài 17. Phương trình mặt cầu", link: "lms_c5_t12_c4.html" },
   { khoi: 12, nhom: "Toán 12", ten: "LMS Chương V. Phương pháp tọa độ trong không gian – Bài kiểm tra", ma: "LMS Chương V. Phương pháp tọa độ trong không gian – Toán 12 – Bài khảo sát cuối chương", link: "lms_c5_t12_kt.html" },
+  { khoi: 12, nhom: "Toán 12", ten: "LMS Chương VI. Xác suất có điều kiện – Bài 18", ma: "LMS Chương VI. Xác suất có điều kiện – Toán 12 – Bài 18. Xác suất có điều kiện", link: "lms_c6_t12_c1.html" },
+  { khoi: 12, nhom: "Toán 12", ten: "LMS Chương VI. Xác suất có điều kiện – Bài 19", ma: "LMS Chương VI. Xác suất có điều kiện – Toán 12 – Bài 19. Công thức xác suất toàn phần và công thức Bayes", link: "lms_c6_t12_c2.html" },
+  { khoi: 12, nhom: "Toán 12", ten: "LMS Chương VI. Xác suất có điều kiện – Bài kiểm tra", ma: "LMS Chương VI. Xác suất có điều kiện – Toán 12 – Bài khảo sát cuối chương", link: "lms_c6_t12_kt.html" },
   { khoi: 12, nhom: "Địa lí 12 · Củng cố", ten: "Bài 19 (TH). Vẽ và phân tích biểu đồ công nghiệp", ma: "Củng cố – Địa lí 12 · Bài 19 (TH): Vẽ và phân tích biểu đồ công nghiệp", link: "dia_cc_bai19_k12.html" }
   // Mỗi khi có bài củng cố mới, thêm một dòng { khoi: ..., nhom: ..., ten: ..., ma: ..., link: ... } (nhớ dấu phẩy ở dòng trước).
 ];

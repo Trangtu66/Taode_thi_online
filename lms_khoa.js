@@ -193,6 +193,27 @@ window.LMS_KHOA = [
  },
  {
   "khoi": 12,
+  "loai": "chuong",
+  "ten": "Chương VI. Xác suất có điều kiện",
+  "don_vi": "bài",
+  "trang": "lms_c6_t12.html",
+  "chuong": [
+   {
+    "la": "18",
+    "ten": "Xác suất có điều kiện",
+    "ma": "LMS Chương VI. Xác suất có điều kiện – Toán 12 – Bài 18. Xác suất có điều kiện"
+   },
+   {
+    "la": "19",
+    "ten": "Công thức xác suất toàn phần và công thức Bayes",
+    "ma": "LMS Chương VI. Xác suất có điều kiện – Toán 12 – Bài 19. Công thức xác suất toàn phần và công thức Bayes"
+   }
+  ],
+  "kt": "LMS Chương VI. Xác suất có điều kiện – Toán 12 – Bài khảo sát cuối chương",
+  "dat": 5
+ },
+ {
+  "khoi": 12,
   "loai": "cuoiky",
   "ten": "Ôn tập cuối kì I",
   "don_vi": "chương",
