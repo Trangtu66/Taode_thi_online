@@ -16,4 +16,6 @@ exclude:
   - mon/sinh_hoc/khbd
   - mon/tieng_anh/khbd
   - mon/toan/khbd
+  - mon/toan/bai_giang_dien_tu   # .pptx tải thẳng từ kho (raw.githubusercontent.com) – giới hạn Pages 1 GB, 26/12/2026
+  - mon/chuyen_de_ai/bai_giang_dien_tu
   - mon/vat_li/khbd
