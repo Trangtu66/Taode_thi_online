@@ -162,6 +162,37 @@ window.LMS_KHOA = [
  },
  {
   "khoi": 12,
+  "loai": "chuong",
+  "ten": "Chương V. Phương pháp tọa độ trong không gian",
+  "don_vi": "bài",
+  "trang": "lms_c5_t12.html",
+  "chuong": [
+   {
+    "la": "14",
+    "ten": "Phương trình mặt phẳng",
+    "ma": "LMS Chương V. Phương pháp tọa độ trong không gian – Toán 12 – Bài 14. Phương trình mặt phẳng"
+   },
+   {
+    "la": "15",
+    "ten": "Phương trình đường thẳng trong không gian",
+    "ma": "LMS Chương V. Phương pháp tọa độ trong không gian – Toán 12 – Bài 15. Phương trình đường thẳng trong không gian"
+   },
+   {
+    "la": "16",
+    "ten": "Công thức tính góc trong không gian",
+    "ma": "LMS Chương V. Phương pháp tọa độ trong không gian – Toán 12 – Bài 16. Công thức tính góc trong không gian"
+   },
+   {
+    "la": "17",
+    "ten": "Phương trình mặt cầu",
+    "ma": "LMS Chương V. Phương pháp tọa độ trong không gian – Toán 12 – Bài 17. Phương trình mặt cầu"
+   }
+  ],
+  "kt": "LMS Chương V. Phương pháp tọa độ trong không gian – Toán 12 – Bài khảo sát cuối chương",
+  "dat": 5
+ },
+ {
+  "khoi": 12,
   "loai": "cuoiky",
   "ten": "Ôn tập cuối kì I",
   "don_vi": "chương",
