@@ -1,0 +1,81 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.862
+Chào các em.
+
+2
+00:00:03.212 --> 00:00:07.718
+Đây là video tóm tắt lý thuyết bài mười tám.
+
+3
+00:00:08.068 --> 00:00:16.899
+Bài mười tám tìm hiểu xác suất có điều kiện, công thức nhân xác suất và cách dùng sơ đồ hình cây để tính xác suất.
+
+4
+00:00:19.249 --> 00:00:30.269
+Xác suất của biến cố a với điều kiện bê, nghĩa là biết bê đã xảy ra, bằng xác suất để cả a và bê cùng xảy ra chia cho xác suất của bê.
+
+5
+00:00:31.119 --> 00:00:40.924
+Khi các kết quả đồng khả năng, ta coi biến cố bê như một không gian mẫu mới, rồi đếm số kết quả thuận lợi cho a nằm trong bê.
+
+6
+00:00:41.774 --> 00:00:52.866
+Ví dụ gieo một con xúc xắc, biết đã ra mặt chẵn thì chỉ còn ba khả năng hai, bốn, sáu, nên xác suất ra mặt sáu là một phần ba.
+
+7
+00:00:55.216 --> 00:01:05.152
+Công thức nhân: xác suất để hai biến cố cùng xảy ra bằng xác suất của biến cố này nhân với xác suất có điều kiện của biến cố kia.
+
+8
+00:01:06.002 --> 00:01:12.315
+Hai biến cố độc lập khi việc bê xảy ra không làm thay đổi xác suất của a.
+
+9
+00:01:12.665 --> 00:01:17.174
+Khi đó xác suất cùng xảy ra bằng tích hai xác suất.
+
+10
+00:01:18.024 --> 00:01:24.931
+Ví dụ hộp có năm bi đỏ và ba bi xanh, lấy lần lượt hai bi không hoàn lại.
+
+11
+00:01:25.281 --> 00:01:32.129
+Xác suất được hai bi đỏ bằng năm phần tám nhân bốn phần bảy, tức năm phần mười bốn.
+
+12
+00:01:34.479 --> 00:01:41.886
+Trên sơ đồ hình cây, mỗi nhánh ghi một xác suất, các nhánh sau là xác suất có điều kiện.
+
+13
+00:01:42.236 --> 00:01:47.329
+Xác suất của một đường đi bằng tích các xác suất trên đường đi đó.
+
+14
+00:01:48.179 --> 00:01:53.156
+Tổng xác suất của các nhánh cùng xuất phát từ một điểm bằng một.
+
+15
+00:01:53.506 --> 00:02:01.261
+Vì thế xác suất của biến cố đối với điều kiện bê bằng một trừ xác suất của a với điều kiện bê.
+
+16
+00:02:03.611 --> 00:02:09.870
+Xác suất của a với điều kiện bê khác xác suất của bê với điều kiện a.
+
+17
+00:02:10.220 --> 00:02:15.460
+Mẫu số luôn là xác suất của biến cố đã biết là xảy ra.
+
+18
+00:02:16.310 --> 00:02:24.976
+Khi lấy không hoàn lại, lần lấy sau phụ thuộc lần trước, nên phải dùng xác suất có điều kiện trong công thức nhân.
+
+19
+00:02:27.326 --> 00:02:31.426
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+20
+00:02:31.776 --> 00:02:39.149
+Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
