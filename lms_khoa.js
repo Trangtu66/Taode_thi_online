@@ -64,6 +64,53 @@ window.LMS_KHOA = [
  },
  {
   "khoi": 10,
+  "loai": "chuong",
+  "ten": "Chương VIII. Đại số tổ hợp",
+  "don_vi": "bài",
+  "trang": "lms_c8_t10.html",
+  "chuong": [
+   {
+    "la": "23",
+    "ten": "Quy tắc đếm",
+    "ma": "LMS Chương VIII. Đại số tổ hợp – Toán 10 – Bài 23. Quy tắc đếm"
+   },
+   {
+    "la": "24",
+    "ten": "Hoán vị, chỉnh hợp và tổ hợp",
+    "ma": "LMS Chương VIII. Đại số tổ hợp – Toán 10 – Bài 24. Hoán vị, chỉnh hợp và tổ hợp"
+   },
+   {
+    "la": "25",
+    "ten": "Nhị thức Newton",
+    "ma": "LMS Chương VIII. Đại số tổ hợp – Toán 10 – Bài 25. Nhị thức Newton"
+   }
+  ],
+  "kt": "LMS Chương VIII. Đại số tổ hợp – Toán 10 – Bài khảo sát cuối chương",
+  "dat": 5
+ },
+ {
+  "khoi": 10,
+  "loai": "chuong",
+  "ten": "Chương IX. Tính xác suất theo định nghĩa cổ điển",
+  "don_vi": "bài",
+  "trang": "lms_c9_t10.html",
+  "chuong": [
+   {
+    "la": "26",
+    "ten": "Biến cố và định nghĩa cổ điển của xác suất",
+    "ma": "LMS Chương IX. Tính xác suất theo định nghĩa cổ điển – Toán 10 – Bài 26. Biến cố và định nghĩa cổ điển của xác suất"
+   },
+   {
+    "la": "27",
+    "ten": "Thực hành tính xác suất theo định nghĩa cổ điển",
+    "ma": "LMS Chương IX. Tính xác suất theo định nghĩa cổ điển – Toán 10 – Bài 27. Thực hành tính xác suất theo định nghĩa cổ điển"
+   }
+  ],
+  "kt": "LMS Chương IX. Tính xác suất theo định nghĩa cổ điển – Toán 10 – Bài khảo sát cuối chương",
+  "dat": 5
+ },
+ {
+  "khoi": 10,
   "loai": "cuoiky",
   "ten": "Ôn tập cuối kì I",
   "don_vi": "chương",
