@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.871
+Chào các em.
+
+2
+00:00:03.221 --> 00:00:08.020
+Đây là video tóm tắt lý thuyết bài hai mươi bảy.
+
+3
+00:00:08.370 --> 00:00:17.647
+Bài hai mươi bảy thực hành ba cách đếm để tính xác suất: sơ đồ hình cây, công thức tổ hợp và tính qua biến cố đối.
+
+4
+00:00:19.997 --> 00:00:27.079
+Khi phép thử gồm nhiều bước, như gieo đồng xu nhiều lần, ta vẽ sơ đồ hình cây.
+
+5
+00:00:27.429 --> 00:00:31.993
+Mỗi đường đi từ gốc đến ngọn là một kết quả.
+
+6
+00:00:32.843 --> 00:00:37.995
+Khi gieo hai con xúc xắc, ta lập bảng sáu hàng sáu cột.
+
+7
+00:00:38.345 --> 00:00:44.403
+Biến cố tổng bằng bảy có sáu ô, nên xác suất là một phần sáu.
+
+8
+00:00:46.753 --> 00:00:54.597
+Khi lấy ngẫu nhiên ca vật từ en vật, không gian mẫu có số phần tử bằng tổ hợp chập ca của en.
+
+9
+00:00:54.947 --> 00:00:59.805
+Số kết quả thuận lợi đếm bằng quy tắc nhân các tổ hợp.
+
+10
+00:01:00.655 --> 00:01:06.394
+Chẳng hạn, hộp có bốn bi đỏ và sáu bi xanh, lấy hai bi.
+
+11
+00:01:06.744 --> 00:01:13.214
+Xác suất lấy được hai bi đỏ là sáu phần bốn mươi lăm, tức hai phần mười lăm.
+
+12
+00:01:15.564 --> 00:01:23.027
+Với biến cố có chữ ít nhất, ta tính xác suất biến cố đối trước, rồi lấy một trừ đi.
+
+13
+00:01:23.877 --> 00:01:32.745
+Chẳng hạn, gieo đồng xu ba lần, xác suất có ít nhất một mặt ngửa bằng một trừ một phần tám, tức bảy phần tám.
+
+14
+00:01:35.095 --> 00:01:39.751
+Phải đếm không gian mẫu và biến cố theo cùng một cách.
+
+15
+00:01:40.101 --> 00:01:45.078
+Không gian mẫu dùng tổ hợp thì biến cố cũng dùng tổ hợp.
+
+16
+00:01:45.928 --> 00:01:51.052
+Luôn kiểm tra lại: xác suất phải nằm từ không đến một.
+
+17
+00:01:51.402 --> 00:01:55.705
+Nếu ra số lớn hơn một là đã đếm sai.
+
+18
+00:01:58.055 --> 00:02:02.155
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+19
+00:02:02.505 --> 00:02:09.878
+Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
