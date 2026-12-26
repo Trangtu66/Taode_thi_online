@@ -1,0 +1,158 @@
+/* Tự sinh bởi lms.py danh-muc – danh sách khóa LMS cho thẻ “Theo dõi LMS” (quan_ly.html). Không sửa tay. */
+window.LMS_KHOA = [
+ {
+  "khoi": 10,
+  "loai": "chuong",
+  "ten": "Chương VI. Hàm số, đồ thị và ứng dụng",
+  "don_vi": "bài",
+  "trang": "lms_c6_t10.html",
+  "chuong": [
+   {
+    "la": "15",
+    "ten": "Hàm số",
+    "ma": "LMS Chương VI. Hàm số, đồ thị và ứng dụng – Toán 10 – Bài 15. Hàm số"
+   },
+   {
+    "la": "16",
+    "ten": "Hàm số bậc hai",
+    "ma": "LMS Chương VI. Hàm số, đồ thị và ứng dụng – Toán 10 – Bài 16. Hàm số bậc hai"
+   },
+   {
+    "la": "17",
+    "ten": "Dấu của tam thức bậc hai",
+    "ma": "LMS Chương VI. Hàm số, đồ thị và ứng dụng – Toán 10 – Bài 17. Dấu của tam thức bậc hai"
+   },
+   {
+    "la": "18",
+    "ten": "Phương trình quy về phương trình bậc hai",
+    "ma": "LMS Chương VI. Hàm số, đồ thị và ứng dụng – Toán 10 – Bài 18. Phương trình quy về phương trình bậc hai"
+   }
+  ],
+  "kt": "LMS Chương VI. Hàm số, đồ thị và ứng dụng – Toán 10 – Bài kiểm tra cuối chương",
+  "dat": 5
+ },
+ {
+  "khoi": 10,
+  "loai": "cuoiky",
+  "ten": "Ôn tập cuối kì I",
+  "don_vi": "chương",
+  "trang": "lms_ontapck1_t10.html",
+  "chuong": [
+   {
+    "la": "I",
+    "ten": "Mệnh đề và tập hợp",
+    "ma": "LMS Ôn tập cuối kì I – Toán 10 – Chương I. Mệnh đề và tập hợp"
+   },
+   {
+    "la": "II",
+    "ten": "Bất phương trình và hệ bất phương trình bậc nhất hai ẩn",
+    "ma": "LMS Ôn tập cuối kì I – Toán 10 – Chương II. Bất phương trình và hệ bất phương trình bậc nhất hai ẩn"
+   },
+   {
+    "la": "III",
+    "ten": "Hệ thức lượng trong tam giác",
+    "ma": "LMS Ôn tập cuối kì I – Toán 10 – Chương III. Hệ thức lượng trong tam giác"
+   },
+   {
+    "la": "IV",
+    "ten": "Vectơ",
+    "ma": "LMS Ôn tập cuối kì I – Toán 10 – Chương IV. Vectơ"
+   },
+   {
+    "la": "V",
+    "ten": "Các số đặc trưng của mẫu số liệu không ghép nhóm",
+    "ma": "LMS Ôn tập cuối kì I – Toán 10 – Chương V. Các số đặc trưng của mẫu số liệu không ghép nhóm"
+   }
+  ],
+  "kt": "LMS Ôn tập cuối kì I – Toán 10 – Bài kiểm tra tổng hợp",
+  "dat": 5
+ },
+ {
+  "khoi": 11,
+  "loai": "cuoiky",
+  "ten": "Ôn tập cuối kì I",
+  "don_vi": "chương",
+  "trang": "lms_ontapck1_t11.html",
+  "chuong": [
+   {
+    "la": "I",
+    "ten": "Hàm số lượng giác và phương trình lượng giác",
+    "ma": "LMS Ôn tập cuối kì I – Toán 11 – Chương I. Hàm số lượng giác và phương trình lượng giác"
+   },
+   {
+    "la": "II",
+    "ten": "Dãy số. Cấp số cộng và cấp số nhân",
+    "ma": "LMS Ôn tập cuối kì I – Toán 11 – Chương II. Dãy số. Cấp số cộng và cấp số nhân"
+   },
+   {
+    "la": "III",
+    "ten": "Các số đặc trưng đo xu thế trung tâm của mẫu số liệu ghép nhóm",
+    "ma": "LMS Ôn tập cuối kì I – Toán 11 – Chương III. Các số đặc trưng đo xu thế trung tâm của mẫu số liệu ghép nhóm"
+   },
+   {
+    "la": "IV",
+    "ten": "Quan hệ song song trong không gian",
+    "ma": "LMS Ôn tập cuối kì I – Toán 11 – Chương IV. Quan hệ song song trong không gian"
+   },
+   {
+    "la": "V",
+    "ten": "Giới hạn. Hàm số liên tục",
+    "ma": "LMS Ôn tập cuối kì I – Toán 11 – Chương V. Giới hạn. Hàm số liên tục"
+   }
+  ],
+  "kt": "LMS Ôn tập cuối kì I – Toán 11 – Bài kiểm tra tổng hợp",
+  "dat": 5
+ },
+ {
+  "khoi": 12,
+  "loai": "chuong",
+  "ten": "Chương IV. Nguyên hàm và tích phân",
+  "don_vi": "bài",
+  "trang": "lms_c4_t12.html",
+  "chuong": [
+   {
+    "la": "11",
+    "ten": "Nguyên hàm",
+    "ma": "LMS Chương IV. Nguyên hàm và tích phân – Toán 12 – Bài 11. Nguyên hàm"
+   },
+   {
+    "la": "12",
+    "ten": "Tích phân",
+    "ma": "LMS Chương IV. Nguyên hàm và tích phân – Toán 12 – Bài 12. Tích phân"
+   },
+   {
+    "la": "13",
+    "ten": "Ứng dụng hình học của tích phân",
+    "ma": "LMS Chương IV. Nguyên hàm và tích phân – Toán 12 – Bài 13. Ứng dụng hình học của tích phân"
+   }
+  ],
+  "kt": "LMS Chương IV. Nguyên hàm và tích phân – Toán 12 – Bài kiểm tra cuối chương",
+  "dat": 5
+ },
+ {
+  "khoi": 12,
+  "loai": "cuoiky",
+  "ten": "Ôn tập cuối kì I",
+  "don_vi": "chương",
+  "trang": "lms_ontapck1_t12.html",
+  "chuong": [
+   {
+    "la": "I",
+    "ten": "Ứng dụng đạo hàm để khảo sát và vẽ đồ thị của hàm số",
+    "ma": "LMS Ôn tập cuối kì I – Toán 12 – Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị của hàm số"
+   },
+   {
+    "la": "II",
+    "ten": "Vectơ và hệ trục tọa độ trong không gian",
+    "ma": "LMS Ôn tập cuối kì I – Toán 12 – Chương II. Vectơ và hệ trục tọa độ trong không gian"
+   },
+   {
+    "la": "III",
+    "ten": "Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm",
+    "ma": "LMS Ôn tập cuối kì I – Toán 12 – Chương III. Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm"
+   }
+  ],
+  "kt": "LMS Ôn tập cuối kì I – Toán 12 – Bài kiểm tra tổng hợp",
+  "dat": 5
+ }
+];

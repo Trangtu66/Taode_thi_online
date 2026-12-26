@@ -11,6 +11,7 @@
 <meta http-equiv="Expires" content="0">
 <script src="cau_hinh.js"></script>
 <script src="mon_hien.js"></script>
+<script src="lms_khoa.js"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
@@ -97,6 +98,16 @@
   .lopbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:12px}
   .lop{padding:6px 12px;border-radius:20px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-family:inherit;font-size:13.5px}
   .lop.on{background:var(--cel);border-color:var(--cel);color:#fff}
+  /* Theo dõi LMS */
+  .lms-chon{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin-bottom:12px}
+  .lms-chon label{display:flex;flex-direction:column;gap:4px;min-width:0;max-width:100%;font-size:13px;font-weight:700;color:var(--deep)}
+  .lms-chon select{padding:8px 10px;border:1.5px solid var(--line);border-radius:10px;font-family:inherit;font-size:14.5px;min-width:min(200px,100%);max-width:100%;width:100%;background:#fff}
+  .lms-tbl td.d{text-align:center;font-weight:700;white-space:nowrap}
+  .lms-tbl td.d.tot{color:#15803D}.lms-tbl td.d.vua{color:#B45309}.lms-tbl td.d.kem{color:#B91C1C}.lms-tbl td.d.chua{color:#94A3B8;font-weight:400}
+  .lms-tbl th small{display:block;font-weight:400;white-space:normal;min-width:90px;max-width:150px;color:var(--soft)}
+  .nhan-lms{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:700;white-space:nowrap}
+  .nhan-lms.dat{background:#DCFCE7;color:#166534}.nhan-lms.khong{background:#FEE2E2;color:#991B1B}.nhan-lms.chua{background:#F1F5F9;color:#475569}
+  .stat.dat b{color:#15803D}.stat.khong b{color:#B91C1C}
   .stats{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
   .stat{border:1px solid var(--line);border-radius:10px;padding:8px 14px;min-width:120px;background:#fff}
   .nhanh{color:#c00000;font-weight:700}.stat.canh b{color:#c00000}
@@ -222,6 +233,7 @@
         <button class="cn" data-v="trinhchieu"><i class="ic" data-lucide="presentation"></i>Trình chiếu chữa bài</button>
         <button class="cn" data-v="qr"><i class="ic" data-lucide="qr-code"></i>Mã QR cho học sinh</button>
         <button class="cn" data-v="giaobai"><i class="ic" data-lucide="list-checks"></i>Giao bài luyện tập</button>
+        <button class="cn" data-v="lms"><i class="ic" data-lucide="graduation-cap"></i>Theo dõi LMS</button>
         <button class="cn" data-v="excel"><i class="ic" data-lucide="file-spreadsheet"></i>Xuất Excel</button>
         <button class="cn" data-v="chuanop"><i class="ic" data-lucide="user-x"></i>Chưa nộp bài</button>
         <button class="cn" data-v="dapan"><i class="ic" data-lucide="lock-keyhole-open"></i>Mở / khoá đáp án</button>
@@ -459,9 +471,10 @@ function thongKe(list){
 /* ---------- các màn hình ---------- */
 function ve(){
   document.querySelectorAll(".cn").forEach(el=> el.classList.toggle("on", el.dataset.v===VIEW));
-  $("chon-cach").classList.toggle("hidden", VIEW==="qr" || VIEW==="dapan" || VIEW==="chuanop" || VIEW==="nganhang" || VIEW==="giaobai");
-  $("lopbar").classList.toggle("hidden", VIEW==="qr" || VIEW==="dapan" || VIEW==="nganhang" || VIEW==="giaobai");
+  $("chon-cach").classList.toggle("hidden", VIEW==="qr" || VIEW==="dapan" || VIEW==="chuanop" || VIEW==="nganhang" || VIEW==="giaobai" || VIEW==="lms");
+  $("lopbar").classList.toggle("hidden", VIEW==="qr" || VIEW==="dapan" || VIEW==="nganhang" || VIEW==="giaobai" || VIEW==="lms");
   if(VIEW==="giaobai") return veGiaoBai();
+  if(VIEW==="lms") return veLMS();
   LIST = chonDong(ROWS.filter(r=> !LOP || r.lop===LOP), $("chon-cach").value);
   const box = $("noi-dung-chinh");
   if(VIEW==="qr") return veQR();
@@ -852,6 +865,100 @@ function gbCSV(){
   const blob = new Blob(["﻿" + lines.join("\r\n")], {type:"text/csv;charset=utf-8"});
   const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
   a.download = "GiaoBai_" + p.t.replace(/[^\p{L}\p{N}]+/gu,"_").slice(0,50) + ".csv";
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href), 2000);
+}
+/* ---------- Theo dõi LMS: bảng học sinh × bài tập từng chương + bài kiểm tra cuối khóa (Đạt khi điểm cao nhất ≥ 5) ----------
+   Danh sách khóa: lms_khoa.js (lms.py danh-muc). Điểm: action all từng bài. Danh sách lớp: action chuaNop với mã bài không có
+   (__lms_ds__) → máy chủ trả cả lớp là "chưa nộp" = sĩ số; không cần sửa Code.gs. Xem video, đọc lý thuyết chỉ lưu trên máy HS. */
+const LMS_ST = { k: (()=>{ try{ return localStorage.getItem("ql_lms_khoa") || ""; }catch(e){ return ""; } })(), lop: "", loc: "", ds: null, kq: null, dsLop: null };
+const lmsKhoa = ()=> (window.LMS_KHOA || []);
+const lmsMa = x => x.khoi + "|" + x.trang;
+const lmsDiem = d => d == null ? `<td class="d chua">—</td>` : `<td class="d ${d>=8?"tot":d>=5?"vua":"kem"}">${d.toFixed(2).replace(".",",")}</td>`;
+async function veLMS(){
+  const box = $("noi-dung-chinh"); $("tieu-de").textContent = "Theo dõi học sinh học LMS";
+  if(!MA){ box.innerHTML = '<div class="msg" style="padding:20px;text-align:center">Theo dõi LMS dùng danh sách lớp và điểm từng học sinh nên chỉ hiện khi giáo viên đăng nhập.</div>'; return; }
+  const ds = lmsKhoa();
+  if(!ds.length){ box.innerHTML = '<span class="err">Chưa có danh sách khóa LMS (thiếu lms_khoa.js – chạy lms.py danh-muc).</span>'; return; }
+  let k = ds.find(x=> lmsMa(x)===LMS_ST.k) || ds.find(x=> String(x.khoi)===KHOI) || ds[0];
+  LMS_ST.k = lmsMa(k);
+  if(!LMS_ST.dsLop){ try{ LMS_ST.dsLop = (await jsonp({action:"dsLop"})).lop || []; }catch(e){ LMS_ST.dsLop = []; } }
+  const lopGV = (GV && !GV.admin && GV.lop && GV.lop.length) ? GV.lop.map(chuanLopQL) : null;
+  const lops = LMS_ST.dsLop.map(chuanLopQL).filter(l=> l.indexOf(String(k.khoi))===0 && (!lopGV || lopGV.includes(l)));
+  if(LMS_ST.lop !== "*" && !lops.includes(LMS_ST.lop)) LMS_ST.lop = lops[0] || "*";
+  const nhom = [...new Set(ds.map(x=>x.khoi))];
+  box.innerHTML = `<div class="lms-chon">
+      <label for="lms-khoa">Khóa học<select id="lms-khoa">${nhom.map(kh=>`<optgroup label="Toán ${kh}">${ds.filter(x=>x.khoi===kh).map(x=>`<option value="${esc(lmsMa(x))}" ${lmsMa(x)===LMS_ST.k?"selected":""}>${esc(x.ten)} – Toán ${x.khoi}</option>`).join("")}</optgroup>`).join("")}</select></label>
+      <label for="lms-lop">Lớp<select id="lms-lop">${lops.map(l=>`<option ${l===LMS_ST.lop?"selected":""}>${esc(l)}</option>`).join("")}<option value="*" ${LMS_ST.lop==="*"?"selected":""}>Tất cả lớp khối ${k.khoi}${lopGV?" (của thầy cô)":""}</option></select></label>
+      <button class="btn ghost" id="lms-tai">Tải lại</button><button class="btn" id="lms-xuat" disabled>Xuất Excel</button>
+    </div>
+    <p class="msg" style="font-size:13px;margin:0 0 10px">Học sinh <b>ĐẠT</b> khóa học khi điểm cao nhất của bài kiểm tra cuối khóa từ <b>${k.dat||5}</b> điểm. Ô điểm là điểm cao nhất của mỗi bài (rê chuột xem số lần làm). Việc xem video, đọc lý thuyết chỉ lưu trên máy học sinh nên không có trong bảng.</p>
+    <div id="lms-kq"><span class="msg">Đang tải…</span></div>`;
+  $("lms-khoa").onchange = e=>{ LMS_ST.k = e.target.value; LMS_ST.kq = null; try{ localStorage.setItem("ql_lms_khoa", LMS_ST.k); }catch(x){} veLMS(); };
+  $("lms-lop").onchange = e=>{ LMS_ST.lop = e.target.value; lmsTai(k); };
+  $("lms-tai").onclick = ()=>{ LMS_ST.kq = null; lmsTai(k); };
+  $("lms-xuat").onclick = ()=> lmsXuat(k);
+  lmsTai(k);
+}
+async function lmsTai(k){
+  const out = $("lms-kq"); if(!out) return;
+  out.innerHTML = '<span class="msg">Đang tải điểm và danh sách lớp…</span>';
+  const ma = k.chuong.map(c=>c.ma).concat(k.kt), dauKhoi = String(k.khoi), lop = LMS_ST.lop;
+  try{
+    if(!LMS_ST.kq || LMS_ST.kq.k !== lmsMa(k)){
+      const rows = await Promise.all(ma.map(q=> jsonp({action:"all", key:MA, quiz:q}).then(d=>d.rows||[])));
+      LMS_ST.kq = { k: lmsMa(k), rows };
+    }
+    let dsHS = [], coDS = false;
+    if(!NGUON){ try{ const d = await jsonp({action:"chuaNop", key:MA, quiz:"__lms_ds__", lop: lop==="*" ? "" : lop}); coDS = !!d.siSo; dsHS = (d.ds||[]).filter(h=> chuanLopQL(h.lop).indexOf(dauKhoi)===0); }catch(e){} }
+    const hs = {}, thu = [];
+    const lay = (ten, l, trong)=>{ const id = gbKhongDau(ten) + "|" + chuanLopQL(l);
+      if(!hs[id]){ hs[id] = { ten, lop: chuanLopQL(l), trong, d: ma.map(()=>null), n: ma.map(()=>0) }; thu.push(id); } return hs[id]; };
+    dsHS.forEach(h=> lay(h.ten, h.lop, true));
+    LMS_ST.kq.rows.forEach((rows, i)=> rows.forEach(r=>{
+      const l = chuanLopQL(r.lop); if(l.indexOf(dauKhoi)!==0 || (lop!=="*" && l!==lop)) return;
+      const h = lay(r.name, l, false); h.n[i]++; if(h.d[i]==null || r.score > h.d[i]) h.d[i] = r.score;
+    }));
+    const nc = k.chuong.length, dat = k.dat || 5;
+    const ds = thu.map(id=> hs[id]).sort((a,b)=> a.lop.localeCompare(b.lop) || (b.trong - a.trong));
+    ds.forEach(h=>{ const kt = h.d[nc]; h.xong = h.d.slice(0, nc).filter(x=>x!=null).length; h.kq = kt==null ? "chua" : kt>=dat ? "dat" : "khong"; });
+    LMS_ST.ds = ds;
+    const dem = q=> ds.filter(h=>h.kq===q).length;
+    const loc = LMS_ST.loc, hien = loc ? ds.filter(h=>h.kq===loc) : ds;
+    const nhan = {dat:"✓ Đạt", khong:"Không đạt", chua:"Chưa làm KT"};
+    out.innerHTML = `<div class="stats">
+        <div class="stat"><b>${ds.length}</b><span>${coDS ? "học sinh" : "học sinh đã làm bài"}</span></div>
+        <div class="stat dat"><b>${dem("dat")}</b><span>ĐẠT khóa học</span></div>
+        <div class="stat khong"><b>${dem("khong")}</b><span>làm bài KT chưa đạt</span></div>
+        <div class="stat"><b>${dem("chua")}</b><span>chưa làm bài kiểm tra</span></div>
+        <div class="stat"><b>${ds.filter(h=>h.xong===nc).length}</b><span>làm đủ bài tập (${nc}/${nc} ${esc(k.don_vi)})</span></div></div>
+      ${!coDS && !NGUON ? '<p class="msg" style="font-size:13px">Chưa có danh sách lớp trong trang tính DanhSachHS nên bảng chỉ gồm học sinh đã nộp bài.</p>' : ""}
+      ${NGUON ? '<p class="msg" style="font-size:13px">Đang xem dữ liệu lưu trữ: chỉ có học sinh đã nộp bài.</p>' : ""}
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px">${[["","Tất cả",ds.length],["dat","Đạt",dem("dat")],["khong","Không đạt",dem("khong")],["chua","Chưa làm bài KT",dem("chua")]]
+        .map(([v,t,n])=>`<button class="lop ${v===loc?"on":""}" data-loc="${v}">${t} (${n})</button>`).join("")}</div>
+      ${hien.length ? `<div class="tbl"><table class="lms-tbl"><thead><tr><th class="num">STT</th><th>Họ tên</th><th class="num">Lớp</th>
+        ${k.chuong.map(c=>`<th class="num">${esc(k.don_vi==="bài" ? "Bài " : "Ch. ")}${esc(c.la)}<small>${esc(c.ten)}</small></th>`).join("")}
+        <th class="num">Bài tập<small>đã làm</small></th><th class="num">Bài KT<small>cuối khóa</small></th><th>Kết quả</th></tr></thead><tbody>
+        ${hien.map((h,i)=>`<tr><td class="num">${i+1}</td><td>${esc(h.ten)}${h.trong || !coDS ? "" : ' <span class="msg" title="Tên không khớp danh sách lớp">(ngoài DS)</span>'}</td><td class="num">${esc(h.lop)}</td>
+          ${h.d.slice(0, nc).map((d,j)=> lmsDiem(d).replace("<td", `<td title="${h.n[j] ? "Làm " + h.n[j] + " lần" : "Chưa làm"}"`)).join("")}
+          <td class="num">${h.xong}/${nc}</td>${lmsDiem(h.d[nc]).replace("<td", `<td title="${h.n[nc] ? "Làm " + h.n[nc] + " lần" : "Chưa làm"}"`)}
+          <td><span class="nhan-lms ${h.kq}">${nhan[h.kq]}</span></td></tr>`).join("")}
+        </tbody></table></div>` : '<div class="msg" style="padding:16px;text-align:center">Không có học sinh nào trong mục này.</div>'}`;
+    out.querySelectorAll("[data-loc]").forEach(b=> b.onclick = ()=>{ LMS_ST.loc = b.dataset.loc; lmsTai(k); });
+    $("lms-xuat").disabled = !ds.length;
+    $("capnhat").textContent = "cập nhật lúc " + new Date().toLocaleTimeString("vi-VN", {hour:"2-digit", minute:"2-digit", second:"2-digit"});
+  }catch(e){ out.innerHTML = `<span class="err">⚠ ${esc(e)}</span>`; }
+}
+function lmsXuat(k){
+  const ds = LMS_ST.ds || []; if(!ds.length) return;
+  const nc = k.chuong.length, q = v => '"' + String(v==null?"":v).replace(/"/g,'""') + '"', so = d => d==null ? "" : d.toFixed(2).replace(".",",");
+  const head = ["STT","Họ tên","Lớp"].concat(k.chuong.map(c=> (k.don_vi==="bài" ? "Bài " : "Chương ") + c.la + ". " + c.ten + " (điểm cao nhất)"),
+    ["Số bài tập đã làm","Bài kiểm tra cuối khóa (điểm cao nhất)","Số lần làm bài KT","Kết quả","Ghi chú"]);
+  const nhan = {dat:"Đạt", khong:"Không đạt", chua:"Chưa làm bài kiểm tra"};
+  const lines = [head.map(q).join(",")].concat(ds.map((h,i)=>[i+1, h.ten, h.lop].concat(h.d.slice(0,nc).map(so),
+    [h.xong + "/" + nc, so(h.d[nc]), h.n[nc], nhan[h.kq], h.trong ? "" : "Không có trong danh sách lớp"]).map(q).join(",")));
+  const blob = new Blob(["﻿" + lines.join("\r\n")], {type:"text/csv;charset=utf-8"});
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
+  a.download = ("TheoDoi_LMS_" + k.ten + "_Toan" + k.khoi + "_" + (LMS_ST.lop==="*" ? "Khoi" + k.khoi : LMS_ST.lop)).replace(/[^\p{L}\p{N}]+/gu,"_").slice(0,80) + ".csv";
   document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href), 2000);
 }
 /* ---------- sự kiện ---------- */
