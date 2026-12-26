@@ -28,7 +28,7 @@ window.LMS_KHOA = [
     "ma": "LMS Chương VI. Hàm số, đồ thị và ứng dụng – Toán 10 – Bài 18. Phương trình quy về phương trình bậc hai"
    }
   ],
-  "kt": "LMS Chương VI. Hàm số, đồ thị và ứng dụng – Toán 10 – Bài kiểm tra cuối chương",
+  "kt": "LMS Chương VI. Hàm số, đồ thị và ứng dụng – Toán 10 – Bài khảo sát cuối chương",
   "dat": 5
  },
  {
@@ -65,6 +65,37 @@ window.LMS_KHOA = [
    }
   ],
   "kt": "LMS Ôn tập cuối kì I – Toán 10 – Bài kiểm tra tổng hợp (theo ma trận cuối kì I)",
+  "dat": 5
+ },
+ {
+  "khoi": 11,
+  "loai": "chuong",
+  "ten": "Chương VI. Hàm số mũ và hàm số lôgarit",
+  "don_vi": "bài",
+  "trang": "lms_c6_t11.html",
+  "chuong": [
+   {
+    "la": "18",
+    "ten": "Lũy thừa với số mũ thực",
+    "ma": "LMS Chương VI. Hàm số mũ và hàm số lôgarit – Toán 11 – Bài 18. Lũy thừa với số mũ thực"
+   },
+   {
+    "la": "19",
+    "ten": "Lôgarit",
+    "ma": "LMS Chương VI. Hàm số mũ và hàm số lôgarit – Toán 11 – Bài 19. Lôgarit"
+   },
+   {
+    "la": "20",
+    "ten": "Hàm số mũ và hàm số lôgarit",
+    "ma": "LMS Chương VI. Hàm số mũ và hàm số lôgarit – Toán 11 – Bài 20. Hàm số mũ và hàm số lôgarit"
+   },
+   {
+    "la": "21",
+    "ten": "Phương trình, bất phương trình mũ và lôgarit",
+    "ma": "LMS Chương VI. Hàm số mũ và hàm số lôgarit – Toán 11 – Bài 21. Phương trình, bất phương trình mũ và lôgarit"
+   }
+  ],
+  "kt": "LMS Chương VI. Hàm số mũ và hàm số lôgarit – Toán 11 – Bài khảo sát cuối chương",
   "dat": 5
  },
  {
@@ -126,7 +157,7 @@ window.LMS_KHOA = [
     "ma": "LMS Chương IV. Nguyên hàm và tích phân – Toán 12 – Bài 13. Ứng dụng hình học của tích phân"
    }
   ],
-  "kt": "LMS Chương IV. Nguyên hàm và tích phân – Toán 12 – Bài kiểm tra cuối chương",
+  "kt": "LMS Chương IV. Nguyên hàm và tích phân – Toán 12 – Bài khảo sát cuối chương",
   "dat": 5
  },
  {
