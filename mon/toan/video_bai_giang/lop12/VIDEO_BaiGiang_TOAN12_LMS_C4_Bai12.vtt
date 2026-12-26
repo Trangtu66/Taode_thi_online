@@ -1,65 +1,65 @@
 WEBVTT
 
 1
-00:00:00.600 --> 00:00:02.472
+00:00:00.600 --> 00:00:02.858
 Chào các em.
 
 2
-00:00:02.822 --> 00:00:06.638
+00:00:03.208 --> 00:00:07.708
 Đây là video tóm tắt lý thuyết bài mười hai.
 
 3
-00:00:06.988 --> 00:00:14.164
+00:00:08.058 --> 00:00:16.780
 Bài mười hai trình bày định nghĩa tích phân qua nguyên hàm, ý nghĩa hình học, các tính chất và một ứng dụng trong vật lí.
 
 4
-00:00:16.514 --> 00:00:22.826
+00:00:19.130 --> 00:00:26.994
 Tích phân từ a đến bê của hàm số ép bằng hiệu giá trị của một nguyên hàm tại bê và tại a.
 
 5
-00:00:23.676 --> 00:00:31.020
+00:00:27.844 --> 00:00:36.771
 Khi hàm số không âm, tích phân chính là diện tích hình thang cong giới hạn bởi đồ thị, trục hoành và hai đường thẳng đứng.
 
 6
-00:00:33.370 --> 00:00:36.826
+00:00:39.121 --> 00:00:43.309
 Tích phân có hai cận bằng nhau thì bằng không.
 
 7
-00:00:37.176 --> 00:00:40.536
+00:00:43.659 --> 00:00:47.727
 Đổi chỗ hai cận thì tích phân đổi dấu.
 
 8
-00:00:40.886 --> 00:00:44.150
+00:00:48.077 --> 00:00:52.030
 Hằng số được đưa ra ngoài dấu tích phân.
 
 9
-00:00:45.000 --> 00:00:48.192
+00:00:52.880 --> 00:00:56.746
 Tích phân của tổng bằng tổng các tích phân.
 
 10
-00:00:48.542 --> 00:00:53.054
+00:00:57.096 --> 00:01:02.569
 Tích phân trên một đoạn bằng tổng tích phân trên các đoạn nhỏ ghép lại.
 
 11
-00:00:55.404 --> 00:01:01.524
+00:01:04.919 --> 00:01:12.354
 Nếu biết vận tốc theo thời gian, quãng đường đi được bằng tích phân của vận tốc trong khoảng thời gian đó.
 
 12
-00:01:02.374 --> 00:01:09.238
+00:01:13.204 --> 00:01:21.545
 Ví dụ, ô tô phanh với vận tốc hai mươi trừ năm tê, dừng sau bốn giây và còn đi thêm bốn mươi mét.
 
 13
-00:01:11.588 --> 00:01:17.372
+00:01:23.895 --> 00:01:30.921
 Tích phân là một con số, không có hằng số xê, và không phụ thuộc vào tên biến.
 
 14
-00:01:18.222 --> 00:01:23.406
+00:01:31.771 --> 00:01:38.062
 Khi thay cận, luôn lấy giá trị tại cận trên trừ giá trị tại cận dưới.
 
 15
-00:01:25.756 --> 00:01:29.140
+00:01:40.412 --> 00:01:44.512
 Các em vừa xem xong phần tóm tắt lý thuyết.
 
 16
-00:01:29.490 --> 00:01:35.370
+00:01:44.862 --> 00:01:52.236
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
