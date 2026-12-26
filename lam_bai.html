@@ -42,6 +42,25 @@
     min-height:100vh; line-height:1.55;
   }
   .wrap{max-width:920px;margin:0 auto;padding:28px 18px 80px;}
+  /* Bài LMS (GV 26/12): trên laptop dùng gần trọn bề ngang, chữ câu hỏi – đáp án lớn dễ đọc */
+  @media (min-width:900px){
+    body.lms .wrap{max-width:min(1440px,94vw);padding-top:22px;}
+    body.lms .q-content{font-size:20px;line-height:1.6;}
+    body.lms .mc-option{font-size:19px;padding:12px 16px;margin-bottom:10px;}
+    body.lms .st-text{font-size:18.5px;}
+    body.lms .toggle button{font-size:15px;padding:9px 16px;min-width:68px;}
+    body.lms .part-header{font-size:19px;padding:14px 22px;}
+    body.lms .part-note{font-size:14.5px;}
+    body.lms .q-tag{font-size:14px;}
+    body.lms .qcard{padding:18px 22px;}
+    body.lms .short-answer input{font-size:19px;width:220px;}
+    body.lms .short-answer .sa-sign{font-size:18px;}
+    body.lms .review-body{font-size:17.5px;}
+    body.lms .review-body .meta{font-size:15px;}
+    body.lms .review-body .expl{font-size:16px;padding:8px 12px;}
+    body.lms .dap-an,body.lms .ok-box{font-size:16px;}
+    body.lms .q-image{max-height:380px;}
+  }
   h1,h2,h3{font-family:'Be Vietnam Pro','Segoe UI',Arial,sans-serif;font-weight:700;margin:0;}
   .eyebrow{font-family:'Be Vietnam Pro',sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--celadon);font-weight:600;}
   a{color:var(--celadon-deep);} button{font-family:inherit;cursor:pointer;}
@@ -1046,6 +1065,7 @@ let timeLeft = 0, timerInt = null;
 function initStudentFlow(examObj){
   EXAM = examObj;
   document.body.classList.add("hoc-sinh"); // ẩn thanh điều hướng của giáo viên
+  if((EXAM.meta && EXAM.meta.lms) || /^LMS /.test((EXAM.meta && EXAM.meta.title) || "")) document.body.classList.add("lms"); // bài LMS: giao diện rộng, chữ lớn
   document.getElementById("screen-entry").classList.add("hidden");
   document.getElementById("screen-builder").classList.add("hidden");
   document.getElementById("screen-landing").classList.remove("hidden");
