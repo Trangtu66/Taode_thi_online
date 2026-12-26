@@ -1,77 +1,77 @@
 WEBVTT
 
 1
-00:00:00.600 --> 00:00:02.472
+00:00:00.600 --> 00:00:02.872
 Chào các em.
 
 2
-00:00:02.822 --> 00:00:06.350
+00:00:03.222 --> 00:00:07.399
 Đây là video tóm tắt lý thuyết chương năm.
 
 3
-00:00:06.700 --> 00:00:12.988
+00:00:07.749 --> 00:00:15.390
 Chương năm gồm ba bài: giới hạn của dãy số, giới hạn của hàm số và hàm số liên tục.
 
 4
-00:00:13.338 --> 00:00:18.066
+00:00:15.740 --> 00:00:21.698
 Chúng ta cùng ôn lại các giới hạn cơ bản và cách khử dạng vô định.
 
 5
-00:00:20.416 --> 00:00:26.848
+00:00:24.048 --> 00:00:31.800
 Các giới hạn cơ bản: một phần en dần tới không, và giới hạn của hằng số là chính nó.
 
 6
-00:00:27.198 --> 00:00:32.022
+00:00:32.150 --> 00:00:38.237
 Quy mũ en dần tới không khi giá trị tuyệt đối của quy nhỏ hơn một.
 
 7
-00:00:32.872 --> 00:00:37.816
+00:00:39.087 --> 00:00:45.089
 Với phân thức, các em chia cả tử và mẫu cho en mũ bậc cao nhất.
 
 8
-00:00:38.166 --> 00:00:43.158
+00:00:45.439 --> 00:00:51.496
 Khi bậc tử bằng bậc mẫu, giới hạn bằng tỉ số hai hệ số cao nhất.
 
 9
-00:00:44.008 --> 00:00:51.472
+00:00:52.346 --> 00:01:01.421
 Tổng của cấp số nhân lùi vô hạn, với giá trị tuyệt đối công bội nhỏ hơn một, bằng u một chia cho một trừ quy.
 
 10
-00:00:53.822 --> 00:01:00.734
+00:01:03.771 --> 00:01:12.389
 Hàm số có giới hạn tại một điểm khi và chỉ khi giới hạn bên phải và giới hạn bên trái tồn tại và bằng nhau.
 
 11
-00:01:01.584 --> 00:01:07.272
+00:01:13.239 --> 00:01:20.146
 Gặp dạng không chia không, các em phân tích tử và mẫu thành nhân tử rồi rút gọn.
 
 12
-00:01:07.622 --> 00:01:11.990
+00:01:20.496 --> 00:01:25.795
 Ở vô cực, hằng số chia cho ích mũ ca dần tới không.
 
 13
-00:01:14.340 --> 00:01:20.988
+00:01:28.145 --> 00:01:36.432
 Hàm số liên tục tại một điểm khi giới hạn của hàm số tại điểm đó bằng giá trị của hàm số tại điểm đó.
 
 14
-00:01:21.838 --> 00:01:26.710
+00:01:37.282 --> 00:01:43.196
 Các hàm đa thức, phân thức và lượng giác liên tục trên từng khoảng xác định.
 
 15
-00:01:27.060 --> 00:01:33.636
+00:01:43.546 --> 00:01:51.793
 Nếu hàm số liên tục trên một đoạn và giá trị hai đầu trái dấu, thì phương trình có nghiệm trong khoảng đó.
 
 16
-00:01:35.986 --> 00:01:41.698
+00:01:54.143 --> 00:02:01.310
 Công thức tổng cấp số nhân lùi vô hạn chỉ dùng khi giá trị tuyệt đối công bội nhỏ hơn một.
 
 17
-00:01:42.548 --> 00:01:51.524
+00:02:02.160 --> 00:02:13.077
 Khi xét tính liên tục tại một điểm, phải kiểm tra đủ: hàm số xác định tại điểm đó, có giới hạn, và giới hạn bằng giá trị hàm số.
 
 18
-00:01:53.874 --> 00:01:57.258
+00:02:15.427 --> 00:02:19.527
 Các em vừa xem xong phần tóm tắt lý thuyết.
 
 19
-00:01:57.608 --> 00:02:03.416
+00:02:19.877 --> 00:02:27.149
 Bây giờ các em làm năm câu trắc nghiệm của chương ngay bên dưới video để tự kiểm tra nhé.
