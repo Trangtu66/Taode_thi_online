@@ -61,18 +61,6 @@
  },
  {
   "khoi": 10,
-  "phan": "LMS_C6_Bai16",
-  "ten": "CHƯƠNG VI. HÀM SỐ, ĐỒ THỊ VÀ ỨNG DỤNG – TOÁN 10 – TÓM TẮT LÝ THUYẾT BÀI 16. HÀM SỐ BẬC HAI",
-  "file": "VIDEO_BaiGiang_TOAN10_LMS_C6_Bai16.mp4",
-  "url": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN10_LMS_C6_Bai16.mp4",
-  "srt": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN10_LMS_C6_Bai16.srt",
-  "srt_vtt": "mon/toan/video_bai_giang/lop10/VIDEO_BaiGiang_TOAN10_LMS_C6_Bai16.vtt",
-  "pptx": "",
-  "phut": 2,
-  "ngay": "26/12/2026"
- },
- {
-  "khoi": 10,
   "phan": "LMS_C6_Bai17",
   "ten": "CHƯƠNG VI. HÀM SỐ, ĐỒ THỊ VÀ ỨNG DỤNG – TOÁN 10 – TÓM TẮT LÝ THUYẾT BÀI 17. DẤU CỦA TAM THỨC BẬC HAI",
   "file": "VIDEO_BaiGiang_TOAN10_LMS_C6_Bai17.mp4",
@@ -283,6 +271,18 @@
   "url": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN10_LMS_C6_Bai15.mp4",
   "srt": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN10_LMS_C6_Bai15.srt",
   "srt_vtt": "mon/toan/video_bai_giang/lop10/VIDEO_BaiGiang_TOAN10_LMS_C6_Bai15.vtt",
+  "pptx": "",
+  "phut": 3,
+  "ngay": "26/12/2026"
+ },
+ {
+  "khoi": 10,
+  "phan": "LMS_C6_Bai16",
+  "ten": "CHƯƠNG VI. HÀM SỐ, ĐỒ THỊ VÀ ỨNG DỤNG – TOÁN 10 – TÓM TẮT LÝ THUYẾT BÀI 16. HÀM SỐ BẬC HAI",
+  "file": "VIDEO_BaiGiang_TOAN10_LMS_C6_Bai16.mp4",
+  "url": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN10_LMS_C6_Bai16.mp4",
+  "srt": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN10_LMS_C6_Bai16.srt",
+  "srt_vtt": "mon/toan/video_bai_giang/lop10/VIDEO_BaiGiang_TOAN10_LMS_C6_Bai16.vtt",
   "pptx": "",
   "phut": 3,
   "ngay": "26/12/2026"
