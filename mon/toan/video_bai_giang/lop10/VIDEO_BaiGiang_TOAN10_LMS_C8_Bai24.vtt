@@ -1,0 +1,69 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.871
+Chào các em.
+
+2
+00:00:03.221 --> 00:00:07.964
+Đây là video tóm tắt lý thuyết bài hai mươi bốn.
+
+3
+00:00:08.314 --> 00:00:18.238
+Bài hai mươi bốn tìm hiểu ba cách đếm quan trọng: hoán vị, chỉnh hợp và tổ hợp, cùng cách nhận ra khi nào dùng công thức nào.
+
+4
+00:00:20.588 --> 00:00:27.549
+Mỗi cách sắp xếp thứ tự cả en phần tử gọi là một hoán vị của en phần tử đó.
+
+5
+00:00:28.399 --> 00:00:35.981
+Số hoán vị của en phần tử bằng en giai thừa, là tích các số tự nhiên từ một đến en.
+
+6
+00:00:36.331 --> 00:00:41.630
+Chẳng hạn, xếp bốn bạn vào bốn ghế có hai mươi bốn cách.
+
+7
+00:00:43.980 --> 00:00:52.614
+Lấy ca phần tử từ en phần tử rồi xếp theo một thứ tự, mỗi kết quả gọi là một chỉnh hợp chập ca của en.
+
+8
+00:00:53.464 --> 00:01:00.397
+Số chỉnh hợp chập ca của en bằng en giai thừa chia cho giai thừa của en trừ ca.
+
+9
+00:01:01.247 --> 00:01:10.222
+Chẳng hạn, bầu một lớp trưởng và một lớp phó từ ba mươi bạn có ba mươi nhân hai mươi chín, bằng tám trăm bảy mươi cách.
+
+10
+00:01:12.572 --> 00:01:21.325
+Lấy ca phần tử từ en phần tử mà không quan tâm thứ tự, mỗi nhóm như vậy là một tổ hợp chập ca của en.
+
+11
+00:01:22.175 --> 00:01:30.367
+Số tổ hợp chập ca của en bằng en giai thừa chia cho tích ca giai thừa và giai thừa của en trừ ca.
+
+12
+00:01:31.217 --> 00:01:41.705
+Hai tính chất cần nhớ: chọn ca phần tử cũng như chọn en trừ ca phần tử để bỏ lại; và công thức cộng tạo nên tam giác Pascal.
+
+13
+00:01:44.055 --> 00:01:48.826
+Câu hỏi then chốt là có quan tâm thứ tự hay không.
+
+14
+00:01:49.176 --> 00:01:56.464
+Có chức vụ, vị trí khác nhau thì dùng chỉnh hợp; chỉ chọn một nhóm thì dùng tổ hợp.
+
+15
+00:01:57.314 --> 00:02:06.301
+Với bài toán có chữ ít nhất, hoặc có cả nam và nữ, ta thường lấy tất cả các cách trừ đi các cách không thỏa mãn.
+
+16
+00:02:08.651 --> 00:02:12.751
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+17
+00:02:13.101 --> 00:02:20.474
+Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
