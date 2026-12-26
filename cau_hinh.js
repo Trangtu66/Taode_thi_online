@@ -932,7 +932,7 @@ window.DANH_SACH_BAI = [
   { khoi: 12, nhom: "Toán 12", ten: "LMS ôn tập CK1 – Chương I", ma: "LMS Ôn tập cuối kì I – Toán 12 – Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị của hàm số", link: "lms_ck1_t12_c1.html" },
   { khoi: 12, nhom: "Toán 12", ten: "LMS ôn tập CK1 – Chương II", ma: "LMS Ôn tập cuối kì I – Toán 12 – Chương II. Vectơ và hệ trục tọa độ trong không gian", link: "lms_ck1_t12_c2.html" },
   { khoi: 12, nhom: "Toán 12", ten: "LMS ôn tập CK1 – Chương III", ma: "LMS Ôn tập cuối kì I – Toán 12 – Chương III. Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm", link: "lms_ck1_t12_c3.html" },
-  { khoi: 12, nhom: "Toán 12", ten: "LMS ôn tập CK1 – Bài kiểm tra", ma: "LMS Ôn tập cuối kì I – Toán 12 – Bài kiểm tra tổng hợp", link: "lms_ck1_t12_kt.html" },
+  { khoi: 12, nhom: "Toán 12", ten: "LMS ôn tập CK1 – Bài kiểm tra", ma: "LMS Ôn tập cuối kì I – Toán 12 – Bài kiểm tra tổng hợp (theo ma trận Sở)", link: "lms_ck1_t12_kt.html" },
   { khoi: 12, nhom: "Toán 12", ten: "LMS Chương IV. Nguyên hàm và tích phân – Bài 11", ma: "LMS Chương IV. Nguyên hàm và tích phân – Toán 12 – Bài 11. Nguyên hàm", link: "lms_c4_t12_c1.html" },
   { khoi: 12, nhom: "Toán 12", ten: "LMS Chương IV. Nguyên hàm và tích phân – Bài 12", ma: "LMS Chương IV. Nguyên hàm và tích phân – Toán 12 – Bài 12. Tích phân", link: "lms_c4_t12_c2.html" },
   { khoi: 12, nhom: "Toán 12", ten: "LMS Chương IV. Nguyên hàm và tích phân – Bài 13", ma: "LMS Chương IV. Nguyên hàm và tích phân – Toán 12 – Bài 13. Ứng dụng hình học của tích phân", link: "lms_c4_t12_c3.html" },

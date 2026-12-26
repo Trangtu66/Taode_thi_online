@@ -152,7 +152,7 @@ window.LMS_KHOA = [
     "ma": "LMS Ôn tập cuối kì I – Toán 12 – Chương III. Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm"
    }
   ],
-  "kt": "LMS Ôn tập cuối kì I – Toán 12 – Bài kiểm tra tổng hợp",
+  "kt": "LMS Ôn tập cuối kì I – Toán 12 – Bài kiểm tra tổng hợp (theo ma trận Sở)",
   "dat": 5
  }
 ];
