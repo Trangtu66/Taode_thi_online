@@ -1065,6 +1065,7 @@ let timeLeft = 0, timerInt = null;
 
 function initStudentFlow(examObj){
   EXAM = examObj;
+  if(EXAM.meta && EXAM.meta.chamMay) cmDanhSo(EXAM);   // chấm trên máy chủ: nhớ thứ tự câu, phương án gốc
   document.body.classList.add("hoc-sinh"); // ẩn thanh điều hướng của giáo viên
   if((EXAM.meta && EXAM.meta.lms) || /^LMS /.test((EXAM.meta && EXAM.meta.title) || "")) document.body.classList.add("lms"); // bài LMS: giao diện rộng, chữ lớn
   document.getElementById("screen-entry").classList.add("hidden");
@@ -1082,9 +1083,10 @@ function initStudentFlow(examObj){
     const bl = docBaiLam();
     document.getElementById("dapan-box").classList.remove("hidden");
     const b1 = document.getElementById("xem-bailam-btn");
-    if(bl){ b1.onclick = ()=> hienKetQuaDaLuu(bl, "Bài làm đã lưu trên thiết bị này – kèm đáp án, lời giải"); }
+    const cm = !!EXAM.meta.chamMay;
+    if(bl){ b1.onclick = ()=> cm ? cmXemLai(bl) : hienKetQuaDaLuu(bl, "Bài làm đã lưu trên thiết bị này – kèm đáp án, lời giải"); }
     else b1.classList.add("hidden");
-    document.getElementById("xem-dapan-btn").onclick = ()=> hienKetQuaDaLuu(null, "Đáp án và lời giải (giáo viên đã mở để chữa bài)");
+    document.getElementById("xem-dapan-btn").onclick = ()=> cm ? cmXemDapAn() : hienKetQuaDaLuu(null, "Đáp án và lời giải (giáo viên đã mở để chữa bài)");
   });
 
   const totalQ = EXAM.parts.reduce((s,p)=>s+p.questions.length,0);
@@ -1530,11 +1532,9 @@ function parseNum(str){
   return isNaN(v) ? null : v;
 }
 
-function submitExam(auto){
-  clearInterval(timerInt);
-  TAM_THU_TU = null; xoaTam();
-
-  const partResults = EXAM.parts.map((part,pi)=>{
+/* Chấm tại máy theo đáp án đã niêm phong (_ans) – dùng khi nộp bài và khi xem lại lời giải đề chấm máy */
+function tinhDiem(){
+  return EXAM.parts.map((part,pi)=>{
     let score = 0;
     const details = [];
     part.questions.forEach((q,qi)=>{
@@ -1563,6 +1563,14 @@ function submitExam(auto){
     return {part, score, details};
   });
 
+}
+
+function submitExam(auto){
+  clearInterval(timerInt);
+  TAM_THU_TU = null; xoaTam();
+
+  if(EXAM.meta && EXAM.meta.chamMay) return nopChamMay(auto);   // chấm trên máy chủ
+  const partResults = tinhDiem();
   const total = partResults.reduce((s,r)=>s+r.score,0);
   const maxPoints = computeMaxPoints(EXAM);
   /* Đề không có tự luận: quy điểm về thang 10. Đề có tự luận (GV chấm): giữ nguyên thang điểm phần trắc nghiệm
@@ -1809,6 +1817,99 @@ function guiKetQua(score10, total, maxPoints, partResults, auto){
       else statusEl.textContent = "⚠ Chưa gửi được kết quả (mất kết nối mạng). Em hãy chụp màn hình điểm và báo giáo viên.";
     });
   gui(1);
+}
+/* ============== CHẤM TRÊN MÁY CHỦ (meta.chamMay – bài kiểm tra cuối khóa LMS, GV 26/12/2026) ==============
+   Trang làm bài không chứa đáp án. Nộp bài: gửi lựa chọn (theo thứ tự câu, phương án trong đề gốc) cho máy chủ (action=chamKT);
+   máy chủ chấm, ghi kết quả cho giáo viên và chỉ trả về điểm. Lời giải chỉ tải về (action=deChamMay) khi GV đã mở đáp án. */
+function cmDanhSo(ex){   // ghi số thứ tự câu gốc và chữ cái gốc của từng phương án TRƯỚC khi xáo trộn
+  ex.parts.forEach(part=> part.questions.forEach((q,i)=>{ q._i = i; if(part.type==="mcq" && Array.isArray(q.options)) q._g = Object.fromEntries(q.options.map(o=>[o.t, o.l])); }));
+}
+function cmBaiLam(){
+  return EXAM.parts.map((part,pi)=>{
+    const out = [];
+    part.questions.forEach((q,qi)=>{
+      const v = studentAnswers[pi][qi]; let s = "";
+      if(part.type==="mcq"){ const o = (q.options||[]).find(x=>x.l===v); s = o && q._g ? (q._g[o.t] || "") : ""; }
+      else if(part.type==="tf") s = (v||[]).map(x=> x===null || x===undefined ? "-" : x ? "D" : "S").join("");
+      else if(part.type==="short") s = saClean(v||"");
+      out[q._i===undefined ? qi : q._i] = s;
+    });
+    return out;
+  });
+}
+function cmHienDiem(diem, diemPhan){
+  document.getElementById("score-total").textContent = diem==null ? "…" : Number(diem).toFixed(2);
+  document.getElementById("score-max").textContent = "/10";
+  document.getElementById("score-name").textContent = studentName;
+  document.getElementById("score-breakdown").innerHTML = diemPhan ? EXAM.parts.map((p,i)=>`<span>Phần ${i+1}: ${soVN(diemPhan[i]||0)}/${soVN(diemToiDaPhan(p))} đ</span>`).join("") : "";
+}
+function nopChamMay(auto){
+  const r = cmBaiLam(), tg = Math.round((Date.now()-examStartTs)/1000);
+  const id = Math.random().toString(36).slice(2,10) + Date.now().toString(36);
+  try{ localStorage.setItem(khoaLuu(), JSON.stringify({chamMay:1, r, ten:studentName, lop:studentLop, diem:null, ts:Date.now()})); }catch(e){}
+  document.getElementById("screen-quiz").classList.add("hidden");
+  document.getElementById("screen-results").classList.remove("hidden");
+  document.getElementById("review-list").innerHTML = "";
+  cmHienDiem(null, null);
+  document.getElementById("score-sub").textContent = (auto ? "Hết giờ — bài tự động nộp. " : "Đã nộp bài. ") + "Máy chủ đang chấm bài…";
+  const st = document.getElementById("save-status"); st.classList.remove("hidden"); st.textContent = "Đang gửi bài làm lên máy chủ để chấm…";
+  const gui = lan=> jsonp({action:"chamKT", quiz:maBai(), ten:studentName, lop:studentLop, tg, auto: auto ? "1" : "0", client:maThietBi(), id, r:JSON.stringify(r)}, 45000)
+    .then(d=> cmXong(d, r, auto))
+    .catch(e=>{
+      const mang = /kết nối/i.test(String(e));
+      if(mang && lan<4){ st.textContent = "Mạng chập chờn, đang gửi lại lần " + (lan+1) + "…"; setTimeout(()=>gui(lan+1), 2500*lan); return; }
+      st.innerHTML = `⚠ ${escHtml(mang ? "Chưa gửi được bài làm (mất kết nối mạng)." : String(e))} Bài làm vẫn lưu trên máy này. <button type="button" class="btn-ghost" id="cm-gui-lai" style="padding:6px 12px;margin-left:6px">Gửi lại</button>`;
+      document.getElementById("cm-gui-lai").onclick = ()=>{ st.textContent = "Đang gửi lại…"; gui(1); };
+    });
+  gui(1);
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+function cmXong(d, r, auto){
+  if(d.ten) studentName = d.ten;
+  cmHienDiem(d.score10, d.diemPhan);
+  document.getElementById("score-sub").textContent = (auto ? "Hết giờ — bài tự động nộp" : "Đã nộp bài thành công") + " · máy chủ đã chấm";
+  document.getElementById("save-status").textContent = "✓ Đã chấm và gửi kết quả cho giáo viên.";
+  try{ localStorage.setItem(khoaLuu(), JSON.stringify({chamMay:1, r, ten:studentName, lop:studentLop, diem:d.score10, ts:Date.now()})); }catch(e){}
+  if(/^LMS /.test(maBai())){
+    try{ const k = "lms_kq_" + maBai(), cu = JSON.parse(localStorage.getItem(k) || "null"), dd = +Number(d.score10).toFixed(2);
+      localStorage.setItem(k, JSON.stringify({d: dd, max: cu ? Math.max(cu.max || 0, dd) : dd, lan: (cu && cu.lan || 0) + 1, ts: Date.now()})); }catch(e){}
+    lmsKetQua(d.score10);
+  }
+  _lmsVuaNop = true;
+  document.getElementById("dapan-khoa").classList.remove("hidden");
+  const thu = ()=>{ document.getElementById("kt-dapan-msg").textContent = "Đang kiểm tra…";
+    kiemTraDapAn().then(mo=>{
+      if(mo){ document.getElementById("dapan-khoa").classList.add("hidden"); cmXemLai(docBaiLam()); }
+      else document.getElementById("kt-dapan-msg").textContent = "Đáp án vẫn đang khoá (" + new Date().toLocaleTimeString("vi-VN") + ").";
+    }); };
+  document.getElementById("btn-kt-dapan").onclick = thu;
+  thu();
+}
+/* Tải đề đầy đủ (có đáp án, lời giải) từ máy chủ – chỉ được khi GV đã mở đáp án */
+function cmTaiDe(){
+  return jsonp({action:"deChamMay", quiz:maBai()}, 30000).then(d=>{
+    const de = JSON.parse(d.de); de.meta = Object.assign({}, EXAM.meta, de.meta || {}, {chamMay:true});
+    de.parts.forEach(part=> part.questions.forEach((q,i)=>{ q._i = i; }));
+    return de;
+  });
+}
+function cmXemLai(bl){
+  if(!bl || !bl.r) return cmXemDapAn();
+  cmTaiDe().then(de=>{
+    EXAM = de; _ans = sealAnswers(EXAM);
+    studentAnswers = EXAM.parts.map((part,pi)=> part.questions.map((q,i)=>{
+      const v = (bl.r[pi]||[])[i] || "";
+      if(part.type==="mcq") return v || null;
+      if(part.type==="tf") return (q.statements||[]).map((_s,k)=>{ const c = v.charAt(k); return c==="D" ? true : c==="S" ? false : null; });
+      return v;
+    }));
+    const pr = tinhDiem();
+    hienKetQuaDaLuu({ten: bl.ten, lop: bl.lop, diem: bl.diem==null ? pr.reduce((s,x)=>s+x.score,0)/computeMaxPoints(EXAM)*10 : bl.diem, parts: pr}, "Bài làm của em – kèm đáp án, lời giải (giáo viên đã mở)");
+  }).catch(e=> alert("Chưa xem được lời giải: " + e));
+}
+function cmXemDapAn(){
+  cmTaiDe().then(de=>{ EXAM = de; _ans = sealAnswers(EXAM); hienKetQuaDaLuu(null, "Đáp án và lời giải (giáo viên đã mở để chữa bài)"); })
+    .catch(e=> alert("Chưa xem được lời giải: " + e));
 }
 /* ============== REVIEW ============== */
 function renderReview(partResults, ansGetter){
