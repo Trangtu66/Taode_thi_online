@@ -1,85 +1,85 @@
 WEBVTT
 
 1
-00:00:00.600 --> 00:00:02.472
+00:00:00.600 --> 00:00:02.861
 Chào các em.
 
 2
-00:00:02.822 --> 00:00:06.398
+00:00:03.211 --> 00:00:07.360
 Đây là video tóm tắt lý thuyết chương hai.
 
 3
-00:00:06.748 --> 00:00:14.476
+00:00:07.710 --> 00:00:17.106
 Chương hai gồm bất phương trình và hệ bất phương trình bậc nhất hai ẩn, cùng ứng dụng tìm giá trị lớn nhất, nhỏ nhất trong thực tế.
 
 4
-00:00:16.826 --> 00:00:25.706
+00:00:19.456 --> 00:00:30.500
 Bất phương trình bậc nhất hai ẩn có dạng ax + by < c, hoặc với các dấu lớn hơn, nhỏ hơn hoặc bằng, lớn hơn hoặc bằng.
 
 5
-00:00:26.056 --> 00:00:29.824
+00:00:30.850 --> 00:00:35.415
 Hai hệ số a và b không đồng thời bằng không.
 
 6
-00:00:30.674 --> 00:00:34.394
+00:00:36.265 --> 00:00:40.774
 Mỗi cặp số thỏa mãn bất phương trình là một nghiệm.
 
 7
-00:00:34.744 --> 00:00:38.872
+00:00:41.124 --> 00:00:46.129
 Tập hợp các điểm có tọa độ là nghiệm tạo thành miền nghiệm.
 
 8
-00:00:41.222 --> 00:00:46.166
+00:00:48.479 --> 00:00:54.481
 Bước một, vẽ đường thẳng d có phương trình ax + by = c.
 
 9
-00:00:47.016 --> 00:00:54.912
+00:00:55.331 --> 00:01:04.929
 Bước hai, lấy một điểm không nằm trên d, thường là gốc tọa độ, rồi thay tọa độ vào vế trái và so sánh với c.
 
 10
-00:00:55.762 --> 00:01:03.058
+00:01:05.779 --> 00:01:14.648
 Bước ba, nếu điểm đó thỏa mãn thì nửa mặt phẳng chứa nó là miền nghiệm, nếu không thì lấy nửa mặt phẳng còn lại.
 
 11
-00:01:03.408 --> 00:01:09.288
+00:01:14.998 --> 00:01:21.688
 Dấu nhỏ hơn, lớn hơn thì bỏ đường biên; dấu có bằng thì lấy cả đường biên.
 
 12
-00:01:11.638 --> 00:01:15.790
+00:01:24.038 --> 00:01:29.071
 Miền nghiệm của hệ là phần chung của các miền nghiệm thành phần.
 
 13
-00:01:16.140 --> 00:01:20.700
+00:01:29.421 --> 00:01:34.870
 Ta gạch bỏ phần không thỏa mãn, phần còn lại là miền nghiệm.
 
 14
-00:01:21.550 --> 00:01:28.942
+00:01:35.720 --> 00:01:44.912
 Trên miền nghiệm là một đa giác, biểu thức F = ax + by đạt giá trị lớn nhất và nhỏ nhất tại một trong các đỉnh.
 
 15
-00:01:29.792 --> 00:01:36.224
+00:01:45.762 --> 00:01:53.070
 Bài toán thực tế giải theo các bước: đặt ẩn, lập hệ bất phương trình, rồi vẽ miền nghiệm.
 
 16
-00:01:36.574 --> 00:01:42.142
+00:01:53.420 --> 00:02:00.181
 Sau đó tìm tọa độ các đỉnh, tính giá trị biểu thức tại các đỉnh và so sánh.
 
 17
-00:01:44.492 --> 00:01:47.516
+00:02:02.530 --> 00:02:06.190
 Điểm thử không được nằm trên đường biên.
 
 18
-00:01:47.866 --> 00:01:52.186
+00:02:06.540 --> 00:02:11.779
 Nếu đường biên đi qua gốc tọa độ, các em chọn điểm khác.
 
 19
-00:01:53.036 --> 00:01:59.852
+00:02:12.629 --> 00:02:20.914
 Bất phương trình bậc nhất hai ẩn không chứa bình phương của ẩn, không chứa tích hai ẩn, không có ẩn ở mẫu.
 
 20
-00:02:02.202 --> 00:02:05.586
+00:02:23.264 --> 00:02:27.364
 Các em vừa xem xong phần tóm tắt lý thuyết.
 
 21
-00:02:05.936 --> 00:02:11.744
+00:02:27.714 --> 00:02:34.986
 Bây giờ các em làm năm câu trắc nghiệm của chương ngay bên dưới video để tự kiểm tra nhé.
