@@ -898,6 +898,7 @@ async function veLMS(){
   $("lms-lop").onchange = e=>{ LMS_ST.lop = e.target.value; lmsTai(k); };
   $("lms-tai").onclick = ()=>{ LMS_ST.kq = null; lmsTai(k); };
   $("lms-xuat").onclick = ()=> lmsXuat(k);
+  if(LMS_ST.cuon){ LMS_ST.cuon = false; setTimeout(()=> box.scrollIntoView({behavior:"smooth", block:"start"}), 100); }   // mở từ nút trên trang LMS: cuộn tới bảng
   lmsTai(k);
 }
 async function lmsTai(k){
@@ -1007,7 +1008,7 @@ window.addEventListener("load", ()=>{ try{ window.lucide && lucide.createIcons()
 // Đã đăng nhập mã nội bộ ở trang chủ nhưng chưa vào trang này lần nào: điền sẵn mã (GV chỉ cần bấm Vào)
 if(!MA){ try{ $("ma-gv").value = localStorage.getItem("vt_school_code") || ""; }catch(e){} }
 // Mở thẳng thẻ Theo dõi LMS từ nút "📊 Theo dõi học sinh" trên trang LMS: quan_ly.html?xem=lms&khoa=<khối>|<trang khóa>
-(()=>{ const q = new URLSearchParams(location.search); if(q.get("xem")==="lms"){ VIEW = "lms"; if(q.get("khoa")) LMS_ST.k = q.get("khoa"); } })();
+(()=>{ const q = new URLSearchParams(location.search); if(q.get("xem")==="lms"){ VIEW = "lms"; LMS_ST.cuon = true; if(q.get("khoa")) LMS_ST.k = q.get("khoa"); } })();
 if(MA) vao(); else if(CONG_KHAI) vaoCongKhai();
 </script>
 </body>
