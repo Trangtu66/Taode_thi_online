@@ -95,7 +95,7 @@ function the(k){
   return `<article class="the"><span class="loai">${esc(loai)}</span><h3>${esc(k.ten)}</h3>
     <p>${esc(k.mo_ta || k.pham_vi)}</p><p>${k.so_chuong} ${esc(k.don_vi)} · bài kiểm tra ${esc(k.cau_truc)}</p>
     <div class="dong"><span>Đã học ${p}%</span>${kq}</div><div class="thanh"><i style="width:${p}%"></i></div>
-    ${KHOI_HS && KHOI_HS !== k.khoi && !GV ? `<span class="khoa">🔒 Dành cho học sinh lớp ${k.khoi}</span>` : `<a class="nut" href="${esc(k.trang)}">${p || kt ? "Học tiếp" : "Vào học"} →</a>`}${GV ? `<button type="button" class="nut-qr" data-qr="${KHOA.indexOf(k)}">📱 Mã QR giao khóa học</button>` : ""}</article>`;
+    ${KHOI_HS && KHOI_HS !== k.khoi && !GV ? `<span class="khoa">🔒 Dành cho học sinh lớp ${k.khoi}</span>` : `<a class="nut" href="${esc(k.trang)}">${p || kt ? "Học tiếp" : "Vào học"} →</a>`}${GV ? `<button type="button" class="nut-qr" data-qr="${KHOA.indexOf(k)}">📱 Mã QR giao khóa học</button><a class="nut-qr" href="quan_ly.html?xem=lms&khoa=${encodeURIComponent(k.khoi + "|" + k.trang)}">📊 Theo dõi học sinh</a>` : ""}</article>`;
 }
 function hien(){
   const id = (location.hash || "#t" + (KHOI_HS || 10)).slice(1), khoi = KHOI.find(x => "t"+x === id) || KHOI_HS || 10;

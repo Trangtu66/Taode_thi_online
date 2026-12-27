@@ -121,7 +121,7 @@ footer{text-align:center;color:var(--phu);font-size:13px;padding:0 16px 28px}
     <p>Mỗi bài: xem video tóm tắt → đọc lý thuyết → làm 5 câu trắc nghiệm (10 điểm). Cuối cùng làm bài kiểm tra cuối chương.</p></div>
     <div class="tien"><div class="thanh" role="progressbar" aria-label="Tiến độ học" aria-valuemin="0" aria-valuemax="100" id="thanh"><i id="thanh-i"></i></div><b id="tien-chu">0%</b></div>
     <div class="nguoi" id="nguoi" hidden></div>
-    <div class="nguoi" id="gv-qr" hidden><button type="button" class="nut-qr" id="nut-qr">📱 Mã QR giao khóa học</button></div>
+    <div class="nguoi" id="gv-qr" hidden><button type="button" class="nut-qr" id="nut-qr">📱 Mã QR giao khóa học</button> <a class="nut-qr" id="nut-td" href="quan_ly.html?xem=lms">📊 Theo dõi học sinh</a></div>
   </div>
 </header>
 
@@ -364,7 +364,8 @@ window.addEventListener("storage", e=>{ if(e.key === "lms_hs") veNguoi(); });
 if(location.hash === "#dang-nhap"){ history.replaceState(null, "", "#" + LS.get(KHOA_DANG, "c1")); moDN(); }
 else if(!HS() && !laGV()) moDN();   // giáo viên không bắt đăng nhập như học sinh
 veNguoi();
-if(laGV()){ const g = document.getElementById("gv-qr"); g.hidden = false; document.getElementById("nut-qr").onclick = () => moQR(document.title, CFG.url, CFG.qr); }
+if(laGV()){ const g = document.getElementById("gv-qr"); g.hidden = false; document.getElementById("nut-qr").onclick = () => moQR(document.title, CFG.url, CFG.qr);
+  document.getElementById("nut-td").href = "quan_ly.html?xem=lms&khoa=" + encodeURIComponent(CFG.khoi + "|" + (location.pathname.split("/").pop() || "")); }
 { const h = HS(); if(h && TRANG_NAY && h.trang !== TRANG_NAY){ h.trang = TRANG_NAY; LS.set("lms_hs", h); } }   // "Đổi người học" ở trang làm bài quay về đúng LMS
 
 if(!location.hash){ const d = LS.get(KHOA_DANG, "c1"); history.replaceState(null, "", "#" + d); }
