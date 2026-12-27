@@ -12,6 +12,9 @@ window.MON_HIEN = ["Toán", "Ngữ văn"];
   function an() { return window.MON_HIEN ? TAT_CA.filter(function (m) { return window.MON_HIEN.indexOf(m) < 0 && !(m === "GDKT&PL" && window.MON_HIEN.indexOf("Giáo dục kinh tế và pháp luật") >= 0); }) : []; }
   // true nếu bài / đề cương / mã bài thuộc môn đang hiện
   window.monHien = function (x) {
+    // Lượt xem video LMS (mã "LMS_XEM …", trang khóa học gửi) không phải bài làm: chỉ thẻ Theo dõi LMS đọc, ẩn khỏi danh sách bài, xếp hạng
+    var id = x == null ? "" : typeof x === "string" ? x : String(x.quizId || x.ma || "");
+    if (id.indexOf("LMS_XEM ") === 0) return false;
     var ds = an(); if (!ds.length || x == null) return true;
     if (typeof x === "string") {                                    // mã bài trên Google Sheet, vd "Củng cố – Hóa học 10 · Bài 1: …"
       return !ds.some(function (m) { return x.indexOf(m + " 1") >= 0; });
