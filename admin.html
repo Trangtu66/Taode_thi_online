@@ -231,7 +231,7 @@ async function vaoQT(){
     veTT(); veSaoLuu(); veLichSu(); veBN();
   }catch(e){
     MA = ""; try{ sessionStorage.removeItem("ad_ma_qt"); }catch(x){}
-    $("dn-tb").innerHTML = `<span class="err">⚠ ${esc(e)}</span>`;
+    $("dn-tb").innerHTML = `<span class="err">⚠ ${esc(e)}</span>` + (/quản trị/.test(String(e)) ? ' <span class="msg">– mã đang đăng nhập là mã giáo viên; nhập mã quản trị để tiếp tục.</span>' : "");
   }
 }
 function thoatQT(imLang){
@@ -328,6 +328,11 @@ $("lt-chay").onclick = async ()=>{
 };
 
 if(MA) vaoQT();
+else {
+  /* Đã đăng nhập mã quản trị ở trang chủ / Góc Giáo viên (ql_ma_gv) → tự vào, không bắt nhập lại; mã GV thường thì im lặng hiện ô nhập */
+  let ma = ""; try{ ma = localStorage.getItem("ql_ma_gv") || sessionStorage.getItem("ql_ma_gv") || localStorage.getItem("vt_school_code") || ""; }catch(e){}
+  if(ma){ MA = ma; vaoQT(); }
+}
 </script>
 </body>
 </html>
