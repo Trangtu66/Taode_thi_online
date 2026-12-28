@@ -4737,6 +4737,53 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_btcccd2_t11.html>
 
+### Toán 11 – Chuyên đề 3, Bài 11. Hình chiếu vuông góc và hình chiếu trục đo *(Tiết 27–30 (chuyên đề))*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>CĐ3 – BÀI 11<br/>Hình chiếu vuông góc<br/>và hình chiếu trục đo"]:::root
+    G --> A["① Hình biểu diễn"]:::n1
+    G --> B["② Ba hình chiếu vuông góc"]:::n2
+    G --> C["③ Mối liên hệ"]:::n3
+    G --> D["④ Hình chiếu trục đo"]:::n4
+
+    A --> A1["Hình chiếu của 𝓗 lên mặt phẳng"]:::l1
+    A --> A2["Chiếu vuông góc → hình chiếu vuông góc"]:::l1
+    A --> A3["Chiếu song song → hình chiếu trục đo"]:::l1
+    A --> A4["Chiếu xuyên tâm → phối cảnh"]:::l1
+
+    B --> B1["★ (P₁) đứng – (P₂) bằng – (P₃) cạnh"]:::l2
+    B --> B2["Nhìn từ trước, từ trên, từ trái"]:::l2
+    B --> B3["Phương pháp chiếu góc thứ nhất"]:::l2
+    B --> B4["Trung điểm → trung điểm"]:::l2
+
+    C --> C1["★ A₁A₂ ⊥ Ox, A₁A₃ ⊥ Oz"]:::l3
+    C --> C2["d(A₃, Oz) = d(A₂, Ox)"]:::l3
+    C --> C3["Biết 2 hình chiếu → hình chiếu thứ 3"]:::l3
+    C --> C4["Vật thể đơn giản: vẽ 2 hình chiếu"]:::l3
+
+    D --> D1["Phương chiếu không song song mặt nào"]:::l4
+    D --> D2["Trục đo, góc trục đo"]:::l4
+    D --> D3["★ Hệ số biến dạng p, q, r"]:::l4
+    D --> D4["★ Vuông góc đều: góc 120°, p = q = r = 1"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_cd3bai11_t11.html>
+
+
 
 ---
 
