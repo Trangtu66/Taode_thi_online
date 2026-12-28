@@ -7830,6 +7830,20 @@ window.HOC_LIEU = [
 "tenMon": "Toán",
 "loai": "khbd",
 "khoi": 11,
+"ten": "Bài tập cuối chương IX",
+"file": "KHBD_TOAN11_BaiTapCuoiChuong9_T98.docx",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_BaiTapCuoiChuong9_T98.docx",
+"kb": 522,
+"ngay": "2026-12-28",
+"nhom": "toan|11|btcc|9",
+"bai": "Bài tập cuối chương IX",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
 "ten": "Bài tập cuối chuyên đề 1",
 "file": "KHBD_TOAN11_BaiTapCuoiChuyenDe1_T13.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_BaiTapCuoiChuyenDe1_T13.docx",
@@ -8635,6 +8649,20 @@ window.HOC_LIEU = [
 "ngay": "2026-12-28",
 "nhom": "toan|11|btcc|8",
 "bai": "Bài tập cuối chương VIII",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
+"ten": "Sơ đồ tư duy – Bài tập cuối chương IX",
+"file": "SoDoTuDuy_TOAN11_BaiTapCuoiChuong9_T98.png",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_BaiTapCuoiChuong9_T98.png",
+"kb": 302,
+"ngay": "2026-12-28",
+"nhom": "toan|11|btcc|9",
+"bai": "Bài tập cuối chương IX",
 "nhan": ""
 },
 {
