@@ -219,6 +219,32 @@ window.LMS_KHOA = [
  },
  {
   "khoi": 11,
+  "loai": "chuong",
+  "ten": "Chương VIII. Các quy tắc tính xác suất",
+  "don_vi": "bài",
+  "trang": "lms_c8_t11.html",
+  "chuong": [
+   {
+    "la": "28",
+    "ten": "Biến cố hợp, biến cố giao, biến cố độc lập",
+    "ma": "LMS Chương VIII. Các quy tắc tính xác suất – Toán 11 – Bài 28. Biến cố hợp, biến cố giao, biến cố độc lập"
+   },
+   {
+    "la": "29",
+    "ten": "Công thức cộng xác suất",
+    "ma": "LMS Chương VIII. Các quy tắc tính xác suất – Toán 11 – Bài 29. Công thức cộng xác suất"
+   },
+   {
+    "la": "30",
+    "ten": "Công thức nhân xác suất cho hai biến cố độc lập",
+    "ma": "LMS Chương VIII. Các quy tắc tính xác suất – Toán 11 – Bài 30. Công thức nhân xác suất cho hai biến cố độc lập"
+   }
+  ],
+  "kt": "LMS Chương VIII. Các quy tắc tính xác suất – Toán 11 – Bài khảo sát cuối chương",
+  "dat": 5
+ },
+ {
+  "khoi": 11,
   "loai": "cuoiky",
   "ten": "Ôn tập cuối kì I",
   "don_vi": "chương",
