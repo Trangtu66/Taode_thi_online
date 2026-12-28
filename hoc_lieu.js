@@ -8054,6 +8054,20 @@ window.HOC_LIEU = [
 "tenMon": "Toán",
 "loai": "khbd",
 "khoi": 11,
+"ten": "Chuyên đề – Bài 11. Hình chiếu vuông góc và hình chiếu trục đo",
+"file": "KHBD_TOAN11_CD3_Bai11_HinhChieu_T27-30.docx",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_CD3_Bai11_HinhChieu_T27-30.docx",
+"kb": 5156,
+"ngay": "2026-12-29",
+"nhom": "toan|11|cd|11",
+"bai": "Chuyên đề – Bài 11. Hình chiếu vuông góc và hình chiếu trục đo",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
 "ten": "HDTN Hinh Hoc (tiết 104-105)",
 "file": "KHBD_TOAN11_HDTN_HinhHoc_T104-105.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_HDTN_HinhHoc_T104-105.docx",
@@ -8915,6 +8929,20 @@ window.HOC_LIEU = [
 "ngay": "2026-12-22",
 "nhom": "toan|11|cd|9",
 "bai": "Chuyên đề – Bài 9. Đường đi Euler và đường đi Hamilton",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
+"ten": "Sơ đồ tư duy – Chuyên đề – Bài 11. Hình chiếu vuông góc và hình chiếu trục đo",
+"file": "SoDoTuDuy_TOAN11_CD3_Bai11_HinhChieu_T27-30.png",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_CD3_Bai11_HinhChieu_T27-30.png",
+"kb": 383,
+"ngay": "2026-12-29",
+"nhom": "toan|11|cd|11",
+"bai": "Chuyên đề – Bài 11. Hình chiếu vuông góc và hình chiếu trục đo",
 "nhan": ""
 },
 {
