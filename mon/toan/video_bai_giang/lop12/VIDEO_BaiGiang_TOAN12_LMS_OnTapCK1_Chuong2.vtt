@@ -17,93 +17,141 @@ Chương hai gồm ba bài: vectơ trong không gian, hệ trục tọa độ, v
 Chúng ta cùng ôn lại nhé.
 
 5
-00:00:22.737 --> 00:00:29.453
-Các khái niệm và phép toán vectơ trong không gian được định nghĩa giống như trong mặt phẳng.
+00:00:22.737 --> 00:00:24.714
+Một.
 
 6
-00:00:29.803 --> 00:00:34.574
-Quy tắc ba điểm và quy tắc hình bình hành vẫn dùng được.
+00:00:25.064 --> 00:00:27.962
+Vectơ trong không gian.
 
 7
-00:00:35.424 --> 00:00:45.813
-Với hình hộp, tổng ba vectơ cùng xuất phát từ một đỉnh, dọc theo ba cạnh, bằng vectơ đường chéo của hình hộp xuất phát từ đỉnh đó.
+00:00:28.312 --> 00:00:37.513
+Các khái niệm, phép cộng, phép trừ, phép nhân vectơ với một số trong không gian được định nghĩa giống trong mặt phẳng.
 
 8
-00:00:46.663 --> 00:00:53.225
-Tích vô hướng của hai vectơ bằng tích hai độ dài nhân với cô sin góc giữa chúng.
+00:00:37.863 --> 00:00:42.868
+Ta vẫn dùng quy tắc ba điểm, quy tắc hình bình hành.
 
 9
-00:00:53.575 --> 00:00:58.786
-Hai vectơ vuông góc khi và chỉ khi tích vô hướng bằng không.
+00:00:43.718 --> 00:00:56.962
+Quy tắc hình hộp: với hình hộp a bê xê đê, a phẩy bê phẩy xê phẩy đê phẩy, ta có vectơ a bê cộng vectơ a đê cộng vectơ a a phẩy bằng vectơ a xê phẩy.
 
 10
-00:01:01.136 --> 00:01:06.026
-Hệ tọa độ trong không gian gồm ba trục đôi một vuông góc.
+00:00:57.812 --> 00:01:07.464
+Tích vô hướng: vectơ a nhân vectơ bê bằng độ dài vectơ a nhân độ dài vectơ bê nhân cô sin góc giữa hai vectơ.
 
 11
-00:01:06.376 --> 00:01:16.678
-Vectơ u bằng ích lần vectơ i, cộng y lần vectơ j, cộng dét lần vectơ k thì u có tọa độ ích, y, dét.
+00:01:07.814 --> 00:01:14.674
+Vectơ a vuông góc với vectơ bê khi và chỉ khi tích vô hướng của chúng bằng không.
 
 12
-00:01:17.528 --> 00:01:22.795
-Tọa độ của điểm M chính là tọa độ của vectơ OM.
+00:01:17.024 --> 00:01:19.001
+Hai.
 
 13
-00:01:23.145 --> 00:01:30.787
-Hình chiếu của M lên mặt phẳng Oxy giữ nguyên hoành độ, tung độ và có cao độ bằng không.
+00:01:19.351 --> 00:01:22.951
+Hệ trục tọa độ Oxyz.
 
 14
-00:01:31.637 --> 00:01:37.692
-Tọa độ vectơ AB bằng tọa độ điểm cuối trừ tọa độ điểm đầu.
+00:01:23.301 --> 00:01:31.804
+Hệ tọa độ ô ích y dét gồm ba trục đôi một vuông góc với các vectơ đơn vị i, j, k.
 
 15
-00:01:40.042 --> 00:01:45.631
-Cộng hay trừ hai vectơ thì cộng hay trừ từng tọa độ tương ứng.
+00:01:32.154 --> 00:01:44.036
+Vectơ u bằng ích lần vectơ i, cộng y lần vectơ j, cộng dét lần vectơ k, khi và chỉ khi vectơ u có tọa độ ích, y, dét.
 
 16
-00:01:45.981 --> 00:01:51.308
-Nhân vectơ với một số thì nhân số đó với từng tọa độ.
+00:01:44.886 --> 00:01:53.261
+Điểm M có tọa độ ích, y, dét khi và chỉ khi vectơ OM có tọa độ ích, y, dét.
 
 17
-00:01:52.158 --> 00:01:56.520
-Tích vô hướng bằng tổng các tích tọa độ tương ứng.
+00:01:53.611 --> 00:02:00.559
+Hình chiếu của M lên mặt phẳng Oxy là điểm có tọa độ ích, y, không.
 
 18
-00:01:56.870 --> 00:02:02.403
-Độ dài vectơ là căn bậc hai của tổng bình phương các tọa độ.
+00:02:00.909 --> 00:02:06.645
+Hình chiếu lên trục ô ích là điểm có tọa độ ích, không, không.
 
 19
-00:02:03.253 --> 00:02:08.230
-Tọa độ trung điểm là trung bình cộng tọa độ hai đầu mút.
+00:02:07.495 --> 00:02:15.870
+Vectơ AB có tọa độ: ích bê trừ ích a, y bê trừ y a, dét bê trừ dét a.
 
 20
-00:02:08.580 --> 00:02:13.967
-Tọa độ trọng tâm tam giác là trung bình cộng tọa độ ba đỉnh.
+00:02:16.220 --> 00:02:20.729
+Tức là tọa độ điểm cuối trừ tọa độ điểm đầu.
 
 21
-00:02:14.317 --> 00:02:19.235
-Độ dài đoạn AB là độ dài vectơ AB.
+00:02:23.079 --> 00:02:25.061
+Ba.
 
 22
-00:02:21.585 --> 00:02:25.974
-Tọa độ vectơ là điểm cuối trừ điểm đầu.
+00:02:25.411 --> 00:02:29.654
+Biểu thức tọa độ của các phép toán vectơ.
 
 23
-00:02:26.324 --> 00:02:29.722
-Trừ ngược sẽ ra vectơ đối.
+00:02:30.004 --> 00:02:37.263
+Cho vectơ a bằng ích, y, dét và vectơ bê bằng ích phẩy, y phẩy, dét phẩy.
 
 24
-00:02:30.572 --> 00:02:37.451
-Hai vectơ cùng phương khi tọa độ tỉ lệ, còn vuông góc khi tích vô hướng bằng không.
+00:02:37.613 --> 00:02:47.742
+Vectơ a cộng hoặc trừ vectơ bê có tọa độ ích cộng hoặc trừ ích phẩy, y cộng hoặc trừ y phẩy, dét cộng hoặc trừ dét phẩy.
 
 25
-00:02:37.801 --> 00:02:41.460
-Các em đừng nhầm hai điều kiện này.
+00:02:48.092 --> 00:02:54.475
+Vectơ ca nhân vectơ a có tọa độ ca ích, ca y, ca dét.
 
 26
-00:02:43.810 --> 00:02:47.910
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:02:55.325 --> 00:03:02.232
+Tích vô hướng vectơ a nhân vectơ bê bằng ích ích phẩy cộng y y phẩy cộng dét dét phẩy.
 
 27
-00:02:48.260 --> 00:02:55.532
+00:03:02.582 --> 00:03:08.512
+Độ dài vectơ a bằng căn của ích bình cộng y bình cộng dét bình.
+
+28
+00:03:08.862 --> 00:03:14.896
+Cô sin góc giữa hai vectơ bằng tích vô hướng chia cho tích hai độ dài.
+
+29
+00:03:15.746 --> 00:03:26.226
+Trung điểm i của đoạn AB có tọa độ: ích a cộng ích bê chia hai, y a cộng y bê chia hai, dét a cộng dét bê chia hai.
+
+30
+00:03:26.576 --> 00:03:33.485
+Trọng tâm gờ của tam giác a bê xê có tọa độ là trung bình cộng tọa độ ba đỉnh.
+
+31
+00:03:33.835 --> 00:03:38.693
+Độ dài đoạn AB bằng độ dài vectơ AB.
+
+32
+00:03:41.043 --> 00:03:44.468
+Ghi nhớ và sai lầm thường gặp.
+
+33
+00:03:44.818 --> 00:03:49.561
+Vectơ AB là tọa độ điểm cuối trừ điểm đầu.
+
+34
+00:03:49.911 --> 00:03:56.322
+Viết nhầm thành a trừ bê sẽ được vectơ ngược hướng, là vectơ bê a.
+
+35
+00:03:57.172 --> 00:04:01.475
+Hai vectơ cùng phương khi tọa độ tỉ lệ.
+
+36
+00:04:01.825 --> 00:04:06.187
+Hai vectơ vuông góc khi tích vô hướng bằng không.
+
+37
+00:04:06.537 --> 00:04:10.196
+Các em đừng nhầm hai điều kiện này.
+
+38
+00:04:12.546 --> 00:04:16.646
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+39
+00:04:16.996 --> 00:04:24.268
 Bây giờ các em làm năm câu trắc nghiệm của chương ngay bên dưới video để tự kiểm tra nhé.
