@@ -4209,6 +4209,53 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_chuong9_t11.html>
 
+### Toán 11 – HĐTN. Một vài mô hình toán học sử dụng hàm số mũ và hàm số lôgarit *(Tiết 103)*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>HĐTN<br/>Mô hình hàm số mũ,<br/>hàm số lôgarit"]:::root
+    G --> A["① Tăng trưởng, suy thoái cấp mũ"]:::n1
+    G --> B["② Thang đo pH"]:::n2
+    G --> C["③ Thang độ Richter"]:::n3
+    G --> D["④ Thang đo deciben"]:::n4
+
+    A --> A1["★ A(t) = A₀eᵏᵗ"]:::l1
+    A --> A2["k > 0 tăng, k < 0 giảm"]:::l1
+    A --> A3["Dân số thế giới 2050"]:::l1
+    A --> A4["Carbon-14: chu kì 5 730 năm"]:::l1
+
+    B --> B1["★ pH = −log[H⁺]"]:::l2
+    B --> B2["pH = 7 trung tính"]:::l2
+    B --> B3["pH tăng 1 ⇒ [H⁺] giảm 10 lần"]:::l2
+    B --> B4["Nước chanh pH ≈ 2,3"]:::l2
+
+    C --> C1["★ M = log(I/S)"]:::l3
+    C --> C2["Hơn 1 độ ⇒ mạnh gấp 10"]:::l3
+    C --> C3["Gấp 4 lần ⇒ + log 4"]:::l3
+    C --> C4["Colombia – Ecuador ≈ 8,9"]:::l3
+
+    D --> D1["★ L = 10log(I/I₀)"]:::l4
+    D --> D2["I₀ = 10⁻¹² W/m²"]:::l4
+    D --> D3["Ngã tư đông: 73 dB"]:::l4
+    D --> D4["Bảo vệ thính giác"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_mohinh_t11.html>
+
+
 
 
 
