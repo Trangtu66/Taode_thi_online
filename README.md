@@ -3887,6 +3887,53 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai28_t11.html>
 
+### Toán 11 – Bài 29. Công thức cộng xác suất *(Tiết 86–88)*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>BÀI 29<br/>Công thức cộng<br/>xác suất"]:::root
+    G --> A["① Biến cố xung khắc"]:::n1
+    G --> B["② Cộng cho xung khắc"]:::n2
+    G --> C["③ Công thức cộng"]:::n3
+    G --> D["④ Vận dụng"]:::n4
+
+    A --> A1["★ A, B không đồng thời xảy ra"]:::l1
+    A --> A2["★ A ∩ B = ∅"]:::l1
+    A --> A3["A và Ā luôn xung khắc"]:::l1
+    A --> A4["Ví dụ: tổng ≥ 7 và tổng ≤ 4"]:::l1
+
+    B --> B1["★ P(A ∪ B) = P(A) + P(B)"]:::l2
+    B --> B2["Chia trường hợp không chồng lấn"]:::l2
+    B --> B3["Kết hợp tổ hợp: C(n, k)"]:::l2
+    B --> B4["Hai quả cầu cùng màu"]:::l2
+
+    C --> C1["★ P(A ∪ B) = P(A) + P(B) − P(AB)"]:::l3
+    C --> C2["Xung khắc: P(AB) = 0"]:::l3
+    C --> C3["Tỉ lệ khá Văn hoặc khá Toán"]:::l3
+    C --> C4["Không trừ P(AB) ⇒ có thể > 1"]:::l3
+
+    D --> D1["P(không A, không B) = 1 − P(A ∪ B)"]:::l4
+    D --> D2["Bệnh tim, huyết áp: 85%"]:::l4
+    D --> D3["Hộ trồng cà phê, hồ tiêu"]:::l4
+    D --> D4["Khảo sát câu lạc bộ trong lớp"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai29_t11.html>
+
+
 
 
 
