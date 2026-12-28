@@ -4071,6 +4071,53 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai31_t11.html>
 
+### Toán 11 – Bài 32. Các quy tắc tính đạo hàm *(Tiết 94–96)*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>BÀI 32<br/>Các quy tắc<br/>tính đạo hàm"]:::root
+    G --> A["① Hàm số thường gặp"]:::n1
+    G --> B["② Tổng, hiệu, tích, thương"]:::n2
+    G --> C["③ Hàm hợp, lượng giác"]:::n3
+    G --> D["④ Mũ, lôgarit; vận dụng"]:::n4
+
+    A --> A1["★ (xⁿ)′ = nxⁿ⁻¹"]:::l1
+    A --> A2["★ (√x)′ = 1/(2√x)"]:::l1
+    A --> A3["(1/x)′ = −1/x²"]:::l1
+    A --> A4["(c)′ = 0; (x)′ = 1"]:::l1
+
+    B --> B1["★ (u ± v)′ = u′ ± v′"]:::l2
+    B --> B2["★ (uv)′ = u′v + uv′"]:::l2
+    B --> B3["★ (u/v)′ = (u′v − uv′)/v²"]:::l2
+    B --> B4["(ku)′ = ku′; (1/v)′ = −v′/v²"]:::l2
+
+    C --> C1["★ y′ₓ = y′ᵤ · u′ₓ"]:::l3
+    C --> C2["(sin u)′ = u′cos u; (cos u)′ = −u′sin u"]:::l3
+    C --> C3["(tan u)′ = u′/cos²u"]:::l3
+    C --> C4["(cot u)′ = −u′/sin²u"]:::l3
+
+    D --> D1["★ (eᵘ)′ = eᵘu′; (aᵘ)′ = aᵘu′ln a"]:::l4
+    D --> D2["★ (ln u)′ = u′/u; (logₐu)′ = u′/(u ln a)"]:::l4
+    D --> D3["Phóng vật: v = v₀ − gt"]:::l4
+    D --> D4["pH: tốc độ thay đổi"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai32_t11.html>
+
+
 
 
 
