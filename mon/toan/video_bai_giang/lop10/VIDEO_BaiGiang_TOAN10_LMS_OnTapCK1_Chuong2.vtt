@@ -13,73 +13,109 @@ Chào các em.
 Chương hai gồm bất phương trình và hệ bất phương trình bậc nhất hai ẩn, cùng ứng dụng tìm giá trị lớn nhất, nhỏ nhất trong thực tế.
 
 4
-00:00:19.456 --> 00:00:30.500
-Bất phương trình bậc nhất hai ẩn có dạng ax + by < c, hoặc với các dấu lớn hơn, nhỏ hơn hoặc bằng, lớn hơn hoặc bằng.
+00:00:19.456 --> 00:00:21.438
+Một.
 
 5
-00:00:30.850 --> 00:00:35.415
-Hai hệ số a và b không đồng thời bằng không.
+00:00:21.788 --> 00:00:25.154
+Bất phương trình bậc nhất hai ẩn.
 
 6
-00:00:36.265 --> 00:00:40.774
-Mỗi cặp số thỏa mãn bất phương trình là một nghiệm.
+00:00:25.504 --> 00:00:35.776
+Bất phương trình bậc nhất hai ẩn có dạng ax + by < c, hoặc lớn hơn, nhỏ hơn hoặc bằng, lớn hơn hoặc bằng.
 
 7
-00:00:41.124 --> 00:00:46.129
-Tập hợp các điểm có tọa độ là nghiệm tạo thành miền nghiệm.
+00:00:36.126 --> 00:00:40.400
+Trong đó a và bê không đồng thời bằng không.
 
 8
-00:00:48.479 --> 00:00:54.481
-Bước một, vẽ đường thẳng d có phương trình ax + by = c.
+00:00:41.250 --> 00:00:48.621
+Cặp số ích không, y không thỏa mãn a ích không cộng bê y không nhỏ hơn xê là một nghiệm.
 
 9
-00:00:55.331 --> 00:01:04.929
-Bước hai, lấy một điểm không nằm trên d, thường là gốc tọa độ, rồi thay tọa độ vào vế trái và so sánh với c.
+00:00:48.971 --> 00:00:54.854
+Tập hợp các điểm có tọa độ ích không, y không như vậy là miền nghiệm.
 
 10
-00:01:05.779 --> 00:01:14.648
-Bước ba, nếu điểm đó thỏa mãn thì nửa mặt phẳng chứa nó là miền nghiệm, nếu không thì lấy nửa mặt phẳng còn lại.
+00:00:57.204 --> 00:00:59.187
+Hai.
 
 11
-00:01:14.998 --> 00:01:21.688
-Dấu nhỏ hơn, lớn hơn thì bỏ đường biên; dấu có bằng thì lấy cả đường biên.
+00:00:59.537 --> 00:01:02.080
+Biểu diễn miền nghiệm.
 
 12
-00:01:24.038 --> 00:01:29.071
-Miền nghiệm của hệ là phần chung của các miền nghiệm thành phần.
+00:01:02.430 --> 00:01:08.432
+Bước một: vẽ đường thẳng đê có phương trình ax + by = c.
 
 13
-00:01:29.421 --> 00:01:34.870
-Ta gạch bỏ phần không thỏa mãn, phần còn lại là miền nghiệm.
+00:01:09.282 --> 00:01:18.909
+Bước hai: lấy điểm em có tọa độ ích không, y không không thuộc đê, thường lấy gốc tọa độ ô có tọa độ không, không.
 
 14
-00:01:35.720 --> 00:01:44.912
-Trên miền nghiệm là một đa giác, biểu thức F = ax + by đạt giá trị lớn nhất và nhỏ nhất tại một trong các đỉnh.
+00:01:19.259 --> 00:01:24.149
+Tính a ích không cộng bê y không và so sánh với xê.
 
 15
-00:01:45.762 --> 00:01:53.070
-Bài toán thực tế giải theo các bước: đặt ẩn, lập hệ bất phương trình, rồi vẽ miền nghiệm.
+00:01:24.999 --> 00:01:33.355
+Bước ba: nếu a ích không cộng bê y không nhỏ hơn xê thì nửa mặt phẳng bờ đê chứa em là miền nghiệm.
 
 16
-00:01:53.420 --> 00:02:00.181
-Sau đó tìm tọa độ các đỉnh, tính giá trị biểu thức tại các đỉnh và so sánh.
+00:01:33.705 --> 00:01:38.501
+Ngược lại, miền nghiệm là nửa mặt phẳng không chứa em.
 
 17
-00:02:02.530 --> 00:02:06.190
-Điểm thử không được nằm trên đường biên.
+00:01:38.851 --> 00:01:43.202
+Dấu nhỏ hơn, lớn hơn: không kể bờ đê.
 
 18
-00:02:06.540 --> 00:02:11.779
-Nếu đường biên đi qua gốc tọa độ, các em chọn điểm khác.
+00:01:43.552 --> 00:01:48.893
+Dấu nhỏ hơn hoặc bằng, lớn hơn hoặc bằng: kể cả bờ đê.
 
 19
-00:02:12.629 --> 00:02:20.914
-Bất phương trình bậc nhất hai ẩn không chứa bình phương của ẩn, không chứa tích hai ẩn, không có ẩn ở mẫu.
+00:01:51.243 --> 00:01:53.221
+Ba.
 
 20
-00:02:23.264 --> 00:02:27.364
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:53.571 --> 00:01:56.668
+Hệ bất phương trình, ứng dụng.
 
 21
-00:02:27.714 --> 00:02:34.986
+00:01:57.018 --> 00:02:02.464
+Miền nghiệm của hệ là phần giao các miền nghiệm của từng bất phương trình.
+
+22
+00:02:02.814 --> 00:02:06.445
+Ta gạch bỏ phần không thuộc miền nghiệm.
+
+23
+00:02:07.295 --> 00:02:17.307
+Biểu thức F = ax + by đạt giá trị lớn nhất, giá trị nhỏ nhất trên miền nghiệm đa giác tại một trong các đỉnh của đa giác.
+
+24
+00:02:18.157 --> 00:02:27.641
+Các bước: đặt ẩn, lập hệ, biểu diễn miền nghiệm, tìm tọa độ các đỉnh, tính ép lớn tại các đỉnh, so sánh rồi kết luận.
+
+25
+00:02:29.991 --> 00:02:33.416
+Ghi nhớ và sai lầm thường gặp.
+
+26
+00:02:33.766 --> 00:02:38.215
+Điểm thử phải là điểm không nằm trên đường thẳng đê.
+
+27
+00:02:38.565 --> 00:02:45.063
+Nếu đê đi qua gốc tọa độ ô thì chọn điểm khác, ví dụ điểm một, không.
+
+28
+00:02:45.913 --> 00:02:53.289
+Bất phương trình bậc nhất hai ẩn không chứa ích bình, không chứa ích y, không chứa một phần ích.
+
+29
+00:02:55.639 --> 00:02:59.739
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+30
+00:03:00.089 --> 00:03:07.361
 Bây giờ các em làm năm câu trắc nghiệm của chương ngay bên dưới video để tự kiểm tra nhé.
