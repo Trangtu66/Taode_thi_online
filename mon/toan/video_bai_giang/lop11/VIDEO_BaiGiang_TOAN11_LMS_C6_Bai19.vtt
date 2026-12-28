@@ -13,65 +13,125 @@ Chào các em.
 Bài mười chín giới thiệu khái niệm lô-ga-rít, các quy tắc tính lô-ga-rít, công thức đổi cơ số và một số ứng dụng thực tế.
 
 4
-00:00:19.737 --> 00:00:29.262
-Với a dương khác một và bê dương, lô-ga-rít cơ số a của bê bằng anpha khi và chỉ khi a mũ anpha bằng bê.
+00:00:19.737 --> 00:00:21.718
+Một.
 
 5
-00:00:30.112 --> 00:00:42.162
-Lô-ga-rít của một bằng không, lô-ga-rít cơ số a của a bằng một, lô-ga-rít cơ số a của a mũ anpha bằng anpha, và a mũ lô-ga-rít cơ số a của bê bằng bê.
+00:00:22.068 --> 00:00:24.850
+Khái niệm lôgarit.
 
 6
-00:00:43.012 --> 00:00:47.240
-Lô-ga-rít cơ số mười gọi là lô-ga-rít thập phân.
+00:00:25.200 --> 00:00:34.735
+Với a dương khác một và bê dương: lô-ga-rít cơ số a của bê bằng an-pha khi và chỉ khi a mũ an-pha bằng bê.
 
 7
-00:00:47.590 --> 00:00:53.142
-Lô-ga-rít cơ số e gọi là lô-ga-rít tự nhiên, kí hiệu lờ en.
+00:00:35.585 --> 00:00:39.327
+Lô-ga-rít cơ số a của một bằng không.
 
 8
-00:00:55.492 --> 00:01:00.844
-Với em và en dương, lô-ga-rít của một tích bằng tổng các lô-ga-rít.
+00:00:39.677 --> 00:00:43.413
+Lô-ga-rít cơ số a của a bằng một.
 
 9
-00:01:01.194 --> 00:01:05.096
-Lô-ga-rít của một thương bằng hiệu các lô-ga-rít.
+00:00:43.763 --> 00:00:48.490
+Lô-ga-rít cơ số a của a mũ an-pha bằng an-pha.
 
 10
-00:01:05.946 --> 00:01:11.197
-Lô-ga-rít của em mũ anpha bằng anpha nhân lô-ga-rít của em.
+00:00:48.840 --> 00:00:53.956
+Lũy thừa a mũ lô-ga-rít cơ số a của bê bằng bê.
 
 11
-00:01:11.547 --> 00:01:15.924
-Lô-ga-rít của một phần en bằng trừ lô-ga-rít của en.
+00:00:54.806 --> 00:00:59.934
+Lô-ga-rít thập phân: lốc bê bằng lô-ga-rít cơ số mười của bê.
 
 12
-00:01:18.274 --> 00:01:28.225
-Công thức đổi cơ số: lô-ga-rít cơ số a của bê bằng lô-ga-rít cơ số xê của bê chia cho lô-ga-rít cơ số xê của a.
+00:01:00.284 --> 00:01:08.533
+Lô-ga-rít tự nhiên: lờ en bê bằng lô-ga-rít cơ số e của bê, với e xấp xỉ hai phẩy bảy một tám.
 
 13
-00:01:29.075 --> 00:01:36.637
-Lô-ga-rít cơ số a mũ anpha của bê bằng một phần anpha nhân lô-ga-rít cơ số a của bê.
+00:01:10.883 --> 00:01:12.867
+Hai.
 
 14
-00:01:37.487 --> 00:01:46.115
-Lô-ga-rít dùng để đo độ pê hát của dung dịch, mức cường độ âm tính bằng đề-xi-ben, và độ Rích-te của động đất.
+00:01:13.217 --> 00:01:16.201
+Tính chất của lôgarit.
 
 15
-00:01:48.465 --> 00:01:54.735
-Nhớ điều kiện: cơ số dương và khác một, biểu thức dưới dấu lô-ga-rít phải dương.
+00:01:16.551 --> 00:01:25.942
+Với em, en dương: lô-ga-rít cơ số a của em en bằng lô-ga-rít cơ số a của em cộng lô-ga-rít cơ số a của en.
 
 16
-00:01:55.085 --> 00:01:59.137
-Lô-ga-rít của một tổng không bằng tổng các lô-ga-rít.
+00:01:26.292 --> 00:01:34.938
+Lô-ga-rít cơ số a của em chia en bằng lô-ga-rít cơ số a của em trừ lô-ga-rít cơ số a của en.
 
 17
-00:01:59.987 --> 00:02:08.208
-Với em khác không chưa biết dấu, lô-ga-rít của em bình phương bằng hai lần lô-ga-rít của trị tuyệt đối em.
+00:01:35.788 --> 00:01:42.670
+Lô-ga-rít cơ số a của em mũ an-pha bằng an-pha nhân lô-ga-rít cơ số a của em.
 
 18
-00:02:10.558 --> 00:02:14.658
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:43.020 --> 00:01:49.679
+Lô-ga-rít cơ số a của một phần en bằng trừ lô-ga-rít cơ số a của en.
 
 19
-00:02:15.008 --> 00:02:22.382
+00:01:52.029 --> 00:01:54.011
+Ba.
+
+20
+00:01:54.361 --> 00:01:57.213
+Đổi cơ số, ứng dụng.
+
+21
+00:01:57.563 --> 00:02:08.383
+Đổi cơ số, với xê dương khác một: lô-ga-rít cơ số a của bê bằng lô-ga-rít cơ số xê của bê chia cho lô-ga-rít cơ số xê của a.
+
+22
+00:02:08.733 --> 00:02:16.290
+Lô-ga-rít cơ số a của bê bằng một phần lô-ga-rít cơ số bê của a, với bê khác một.
+
+23
+00:02:17.140 --> 00:02:25.873
+Lô-ga-rít cơ số a mũ an-pha của bê bằng một phần an-pha nhân lô-ga-rít cơ số a của bê, với an-pha khác không.
+
+24
+00:02:26.223 --> 00:02:32.479
+Máy tính dùng lốc hoặc lờ en để tính lô-ga-rít cơ số a của bê.
+
+25
+00:02:33.329 --> 00:02:39.096
+Ứng dụng: độ pê hát bằng trừ lốc của nồng độ ion hát cộng.
+
+26
+00:02:39.446 --> 00:02:45.900
+Mức cường độ âm lờ bằng mười lốc của i chia i không, đơn vị đề-xi-ben.
+
+27
+00:02:46.250 --> 00:02:50.317
+Lô-ga-rít còn dùng trong độ Rích-te của động đất.
+
+28
+00:02:52.667 --> 00:02:56.092
+Ghi nhớ và sai lầm thường gặp.
+
+29
+00:02:56.442 --> 00:03:02.094
+Điều kiện: cơ số a dương khác một, biểu thức dưới dấu lô-ga-rít dương.
+
+30
+00:03:02.444 --> 00:03:11.207
+Lô-ga-rít cơ số a của em cộng en không bằng lô-ga-rít cơ số a của em cộng lô-ga-rít cơ số a của en.
+
+31
+00:03:12.057 --> 00:03:21.650
+Lô-ga-rít cơ số a của em bình bằng hai lô-ga-rít cơ số a của giá trị tuyệt đối của em, khi chỉ biết em khác không.
+
+32
+00:03:22.000 --> 00:03:25.512
+Cần có dấu giá trị tuyệt đối.
+
+33
+00:03:27.862 --> 00:03:31.962
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+34
+00:03:32.312 --> 00:03:39.685
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
