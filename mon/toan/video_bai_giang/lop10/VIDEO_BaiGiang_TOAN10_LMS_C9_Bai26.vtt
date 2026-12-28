@@ -13,65 +13,109 @@ Chào các em.
 Bài hai mươi sáu làm quen với phép thử ngẫu nhiên, không gian mẫu, biến cố, và cách tính xác suất theo định nghĩa cổ điển.
 
 4
-00:00:20.387 --> 00:00:25.627
-Phép thử ngẫu nhiên là hoạt động mà ta không biết trước kết quả.
+00:00:20.387 --> 00:00:22.370
+Một.
 
 5
-00:00:25.977 --> 00:00:33.606
-Tập hợp tất cả các kết quả có thể xảy ra gọi là không gian mẫu, kí hiệu ô mê ga.
+00:00:22.720 --> 00:00:26.472
+Phép thử, không gian mẫu, biến cố.
 
 6
-00:00:34.456 --> 00:00:39.053
-Mỗi biến cố là một tập con của không gian mẫu.
+00:00:26.822 --> 00:00:32.296
+Phép thử ngẫu nhiên là hoạt động mà ta không đoán trước được kết quả.
 
 7
-00:00:39.403 --> 00:00:45.529
-Mỗi phần tử của biến cố gọi là một kết quả thuận lợi cho biến cố đó.
+00:00:32.646 --> 00:00:38.401
+Tập hợp mọi kết quả có thể là không gian mẫu, kí hiệu ô-mê-ga.
 
 8
-00:00:46.379 --> 00:00:57.000
-Chẳng hạn, gieo một con xúc xắc thì không gian mẫu có sáu kết quả, còn biến cố xuất hiện mặt chẵn gồm ba kết quả hai, bốn, sáu.
+00:00:39.251 --> 00:00:43.726
+Mỗi biến cố a là một tập con của ô-mê-ga.
 
 9
-00:00:59.350 --> 00:01:05.949
-Biến cố đối của biến cố a gồm các kết quả của không gian mẫu không thuộc a.
+00:00:44.076 --> 00:00:49.169
+Mỗi phần tử của a là một kết quả thuận lợi cho a.
 
 10
-00:01:06.299 --> 00:01:10.863
-Nó xảy ra khi và chỉ khi a không xảy ra.
+00:00:50.019 --> 00:00:57.796
+Ví dụ: gieo một con xúc xắc, ô-mê-ga gồm một, hai, ba, bốn, năm, sáu.
 
 11
-00:01:11.713 --> 00:01:18.124
-Không gian mẫu là biến cố chắc chắn, còn tập rỗng là biến cố không thể.
+00:00:58.146 --> 00:01:02.673
+Biến cố mặt chẵn là a gồm hai, bốn, sáu.
 
 12
-00:01:20.474 --> 00:01:30.194
-Khi các kết quả có cùng khả năng xảy ra, xác suất của biến cố bằng số kết quả thuận lợi chia cho số phần tử của không gian mẫu.
+00:01:05.023 --> 00:01:07.006
+Hai.
 
 13
-00:01:31.044 --> 00:01:34.703
-Xác suất luôn nằm từ không đến một.
+00:01:07.356 --> 00:01:09.527
+Biến cố đối.
 
 14
-00:01:35.053 --> 00:01:45.240
-Biến cố chắc chắn có xác suất bằng một, biến cố không thể có xác suất bằng không, và xác suất biến cố đối bằng một trừ xác suất biến cố.
+00:01:09.877 --> 00:01:15.220
+Biến cố đối của a là a gạch, bằng ô-mê-ga bỏ đi a.
 
 15
-00:01:46.090 --> 00:01:55.339
-Theo nguyên lí xác suất bé, một biến cố có xác suất rất nhỏ thì trong một lần thử, thực tế coi như nó không xảy ra.
+00:01:15.570 --> 00:01:20.869
+Biến cố a gạch xảy ra khi và chỉ khi a không xảy ra.
 
 16
-00:01:57.689 --> 00:02:07.284
-Định nghĩa cổ điển chỉ dùng được khi các kết quả có cùng khả năng xảy ra, như đồng xu, xúc xắc cân đối hay chọn ngẫu nhiên.
+00:01:21.718 --> 00:01:24.895
+Ô-mê-ga là biến cố chắc chắn.
 
 17
-00:02:08.134 --> 00:02:16.740
-Khi gieo hai con xúc xắc, mỗi kết quả là một cặp có thứ tự, nên không gian mẫu có ba mươi sáu phần tử.
+00:01:25.245 --> 00:01:28.786
+Tập rỗng là biến cố không thể.
 
 18
-00:02:19.090 --> 00:02:23.190
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:31.136 --> 00:01:33.119
+Ba.
 
 19
-00:02:23.540 --> 00:02:30.913
+00:01:33.469 --> 00:01:36.747
+Định nghĩa cổ điển của xác suất.
+
+20
+00:01:37.097 --> 00:01:44.357
+Khi các kết quả đồng khả năng: pê của a bằng en của a chia cho en của ô-mê-ga.
+
+21
+00:01:45.207 --> 00:01:50.447
+Pê của a lớn hơn hoặc bằng không và nhỏ hơn hoặc bằng một.
+
+22
+00:01:50.797 --> 00:01:53.649
+Pê của ô-mê-ga bằng một.
+
+23
+00:01:53.999 --> 00:01:57.130
+Pê của tập rỗng bằng không.
+
+24
+00:01:57.480 --> 00:02:01.723
+Pê của a gạch bằng một trừ pê của a.
+
+25
+00:02:02.573 --> 00:02:10.798
+Nguyên lí xác suất bé: biến cố có xác suất rất nhỏ thì trong một phép thử, coi như nó không xảy ra.
+
+26
+00:02:13.148 --> 00:02:16.573
+Ghi nhớ và sai lầm thường gặp.
+
+27
+00:02:16.923 --> 00:02:25.557
+Định nghĩa cổ điển chỉ dùng khi các kết quả đồng khả năng, như đồng xu, xúc xắc cân đối, chọn ngẫu nhiên.
+
+28
+00:02:26.407 --> 00:02:35.716
+Gieo hai con xúc xắc: kết quả là cặp có thứ tự, nên en của ô-mê-ga bằng ba mươi sáu, không phải hai mươi mốt.
+
+29
+00:02:38.066 --> 00:02:42.166
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+30
+00:02:42.516 --> 00:02:49.890
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
