@@ -324,18 +324,6 @@
   "ngay": "26/12/2026"
  },
  {
-  "khoi": 10,
-  "phan": "LMS_C7_Bai22",
-  "ten": "CHƯƠNG VII. PHƯƠNG PHÁP TỌA ĐỘ TRONG MẶT PHẲNG – TOÁN 10 – TÓM TẮT LÝ THUYẾT BÀI 22. BA ĐƯỜNG CONIC",
-  "file": "VIDEO_BaiGiang_TOAN10_LMS_C7_Bai22.mp4",
-  "url": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN10_LMS_C7_Bai22.mp4",
-  "srt": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN10_LMS_C7_Bai22.srt",
-  "srt_vtt": "mon/toan/video_bai_giang/lop10/VIDEO_BaiGiang_TOAN10_LMS_C7_Bai22.vtt",
-  "pptx": "",
-  "phut": 2,
-  "ngay": "27/12/2026"
- },
- {
   "khoi": 11,
   "phan": "LMS_C7_Bai22",
   "ten": "CHƯƠNG VII. QUAN HỆ VUÔNG GÓC TRONG KHÔNG GIAN – TOÁN 11 – TÓM TẮT LÝ THUYẾT BÀI 22. HAI ĐƯỜNG THẲNG VUÔNG GÓC",
@@ -583,6 +571,18 @@
   "url": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN10_LMS_C7_Bai21.mp4",
   "srt": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN10_LMS_C7_Bai21.srt",
   "srt_vtt": "mon/toan/video_bai_giang/lop10/VIDEO_BaiGiang_TOAN10_LMS_C7_Bai21.vtt",
+  "pptx": "",
+  "phut": 3,
+  "ngay": "28/12/2026"
+ },
+ {
+  "khoi": 10,
+  "phan": "LMS_C7_Bai22",
+  "ten": "CHƯƠNG VII. PHƯƠNG PHÁP TỌA ĐỘ TRONG MẶT PHẲNG – TOÁN 10 – TÓM TẮT LÝ THUYẾT BÀI 22. BA ĐƯỜNG CONIC",
+  "file": "VIDEO_BaiGiang_TOAN10_LMS_C7_Bai22.mp4",
+  "url": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN10_LMS_C7_Bai22.mp4",
+  "srt": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN10_LMS_C7_Bai22.srt",
+  "srt_vtt": "mon/toan/video_bai_giang/lop10/VIDEO_BaiGiang_TOAN10_LMS_C7_Bai22.vtt",
   "pptx": "",
   "phut": 3,
   "ngay": "28/12/2026"
