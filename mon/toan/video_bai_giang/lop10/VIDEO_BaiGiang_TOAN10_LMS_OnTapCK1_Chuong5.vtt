@@ -13,101 +13,137 @@ Chào các em.
 Chương năm gồm số gần đúng và sai số, các số đặc trưng đo xu thế trung tâm và các số đặc trưng đo độ phân tán của mẫu số liệu.
 
 4
-00:00:20.096 --> 00:00:25.423
-Sai số tuyệt đối là khoảng cách giữa số đúng và số gần đúng.
+00:00:20.096 --> 00:00:22.074
+Một.
 
 5
-00:00:25.773 --> 00:00:32.140
-Nếu sai số tuyệt đối không vượt quá d thì ta nói d là độ chính xác.
+00:00:22.424 --> 00:00:25.702
+Số gần đúng và sai số.
 
 6
-00:00:32.990 --> 00:00:39.567
-Sai số tương đối bằng sai số tuyệt đối chia cho trị tuyệt đối của số gần đúng.
+00:00:26.052 --> 00:00:30.617
+Số a là số gần đúng của số đúng a ngang.
 
 7
-00:00:39.917 --> 00:00:44.801
-Sai số tương đối càng nhỏ, phép đo càng chính xác.
+00:00:30.967 --> 00:00:37.439
+Sai số tuyệt đối đen-ta a bằng giá trị tuyệt đối của a ngang trừ a.
 
 8
-00:00:45.651 --> 00:00:52.705
-Khi quy tròn đến một hàng, sai số tuyệt đối không vượt quá nửa đơn vị của hàng đó.
+00:00:37.789 --> 00:00:46.308
+Nếu đen-ta a nhỏ hơn hoặc bằng đê thì đê là độ chính xác, và ta viết a ngang bằng a cộng trừ đê.
 
 9
-00:00:53.055 --> 00:01:01.337
-Nếu biết độ chính xác, ta quy tròn đến hàng thấp nhất mà độ chính xác nhỏ hơn một đơn vị của hàng ấy.
+00:00:47.158 --> 00:00:57.439
+Sai số tương đối đen-ta nhỏ a bằng đen-ta a chia giá trị tuyệt đối của a, nhỏ hơn hoặc bằng đê chia giá trị tuyệt đối của a.
 
 10
-00:01:03.687 --> 00:01:08.752
-Số trung bình bằng tổng các giá trị chia cho số giá trị.
+00:00:57.789 --> 00:01:02.707
+Sai số tương đối càng nhỏ thì phép đo càng chính xác.
 
 11
-00:01:09.102 --> 00:01:17.284
-Với bảng tần số, ta nhân mỗi giá trị với tần số của nó rồi cộng lại và chia cho cỡ mẫu.
+00:01:03.557 --> 00:01:10.099
+Quy tròn đến một hàng thì sai số tuyệt đối không vượt quá nửa đơn vị hàng đó.
 
 12
-00:01:18.134 --> 00:01:23.579
-Muốn tìm trung vị, ta sắp xếp mẫu theo thứ tự không giảm.
+00:01:10.449 --> 00:01:17.985
+Biết độ chính xác đê: quy tròn đến hàng thấp nhất mà đê nhỏ hơn một đơn vị của hàng đó.
 
 13
-00:01:23.929 --> 00:01:31.337
-Cỡ mẫu lẻ thì lấy số đứng giữa, cỡ mẫu chẵn thì lấy trung bình cộng hai số đứng giữa.
+00:01:20.335 --> 00:01:22.319
+Hai.
 
 14
-00:01:31.687 --> 00:01:35.346
-Mốt là giá trị xuất hiện nhiều nhất.
+00:01:22.669 --> 00:01:26.300
+Số đặc trưng đo xu thế trung tâm.
 
 15
-00:01:36.196 --> 00:01:40.177
-Tứ phân vị thứ hai chính là trung vị.
+00:01:26.650 --> 00:01:33.644
+Số trung bình ích ngang bằng ích một cộng ích hai cộng đến ích en, tất cả chia cho en.
 
 16
-00:01:40.527 --> 00:01:48.256
-Tứ phân vị thứ nhất là trung vị của nửa dưới, tứ phân vị thứ ba là trung vị của nửa trên.
+00:01:33.994 --> 00:01:41.866
+Với bảng tần số: ích ngang bằng em một ích một cộng đến em ca ích ca, tất cả chia cho en.
 
 17
-00:01:48.606 --> 00:01:53.378
-Khi cỡ mẫu lẻ, hai nửa không chứa số trung vị.
+00:01:42.716 --> 00:01:47.827
+Trung vị em e: sắp xếp mẫu theo thứ tự tăng dần.
 
 18
-00:01:55.728 --> 00:02:00.761
-Khoảng biến thiên bằng giá trị lớn nhất trừ giá trị nhỏ nhất.
+00:01:48.177 --> 00:01:54.996
+En lẻ thì lấy số ở giữa, en chẵn thì lấy trung bình cộng hai số ở giữa.
 
 19
-00:02:01.111 --> 00:02:07.010
-Khoảng tứ phân vị bằng tứ phân vị thứ ba trừ tứ phân vị thứ nhất.
+00:01:55.346 --> 00:01:59.268
+Mốt là giá trị có tần số lớn nhất.
 
 20
-00:02:07.860 --> 00:02:13.786
-Phương sai là trung bình cộng các bình phương độ lệch so với số trung bình.
+00:02:00.118 --> 00:02:03.931
+Tứ phân vị: quy hai bằng em e.
 
 21
-00:02:14.136 --> 00:02:20.694
-Độ lệch chuẩn là căn bậc hai của phương sai, có cùng đơn vị với số liệu.
+00:02:04.281 --> 00:02:10.398
+Quy một là trung vị của nửa dưới, quy ba là trung vị của nửa trên.
 
 22
-00:02:21.544 --> 00:02:29.389
-Một giá trị là bất thường nếu nó lớn hơn tứ phân vị thứ ba cộng một phẩy năm lần khoảng tứ phân vị.
+00:02:10.748 --> 00:02:14.880
+Khi en lẻ, hai nửa không chứa quy hai.
 
 23
-00:02:29.739 --> 00:02:37.732
-Giá trị nhỏ hơn tứ phân vị thứ nhất trừ một phẩy năm lần khoảng tứ phân vị cũng là giá trị bất thường.
+00:02:17.230 --> 00:02:19.213
+Ba.
 
 24
-00:02:40.082 --> 00:02:50.269
-Trung vị và tứ phân vị ít bị ảnh hưởng bởi giá trị bất thường, còn số trung bình, khoảng biến thiên và phương sai thì bị ảnh hưởng nhiều.
+00:02:19.563 --> 00:02:23.016
+Số đặc trưng đo độ phân tán.
 
 25
-00:02:51.119 --> 00:02:56.183
-Phương sai có đơn vị là bình phương đơn vị của số liệu.
+00:02:23.366 --> 00:02:28.311
+Khoảng biến thiên e rờ bằng ích lớn nhất trừ ích nhỏ nhất.
 
 26
-00:02:56.533 --> 00:03:02.416
-Trước khi tìm trung vị và tứ phân vị, nhớ sắp xếp mẫu số liệu.
+00:02:28.661 --> 00:02:33.492
+Khoảng tứ phân vị đen-ta quy bằng quy ba trừ quy một.
 
 27
-00:03:04.766 --> 00:03:08.866
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:02:34.342 --> 00:02:43.591
+Phương sai ét bình bằng bình phương của ích một trừ ích ngang, cộng đến bình phương của ích en trừ ích ngang, tất cả chia cho en.
 
 28
-00:03:09.216 --> 00:03:16.488
+00:02:43.941 --> 00:02:51.670
+Hay ét bình bằng ích một bình cộng đến ích en bình, tất cả chia cho en, rồi trừ ích ngang bình.
+
+29
+00:02:52.020 --> 00:02:55.973
+Độ lệch chuẩn ét bằng căn của ét bình.
+
+30
+00:02:56.823 --> 00:03:06.366
+Giá trị bất thường: ích lớn hơn quy ba cộng một phẩy năm đen-ta quy, hoặc ích nhỏ hơn quy một trừ một phẩy năm đen-ta quy.
+
+31
+00:03:08.716 --> 00:03:12.141
+Ghi nhớ và sai lầm thường gặp.
+
+32
+00:03:12.491 --> 00:03:18.112
+Trung vị, tứ phân vị ít bị ảnh hưởng bởi giá trị bất thường.
+
+33
+00:03:18.462 --> 00:03:23.940
+Số trung bình, khoảng biến thiên, phương sai thì bị ảnh hưởng nhiều.
+
+34
+00:03:24.790 --> 00:03:29.588
+Phương sai có đơn vị là bình phương đơn vị số liệu.
+
+35
+00:03:29.938 --> 00:03:34.944
+Nhớ sắp xếp mẫu trước khi tìm trung vị, tứ phân vị.
+
+36
+00:03:37.294 --> 00:03:41.394
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+37
+00:03:41.744 --> 00:03:49.016
 Bây giờ các em làm năm câu trắc nghiệm của chương ngay bên dưới video để tự kiểm tra nhé.
