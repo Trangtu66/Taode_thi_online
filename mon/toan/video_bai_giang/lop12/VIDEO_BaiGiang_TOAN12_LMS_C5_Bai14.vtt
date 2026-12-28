@@ -13,65 +13,109 @@ Chào các em.
 Bài mười bốn tìm hiểu vectơ pháp tuyến, phương trình tổng quát của mặt phẳng, cách lập phương trình mặt phẳng và công thức khoảng cách từ một điểm đến mặt phẳng.
 
 4
-00:00:21.168 --> 00:00:29.040
-Vectơ en khác vectơ không, có giá vuông góc với mặt phẳng, gọi là một vectơ pháp tuyến.
+00:00:21.168 --> 00:00:23.146
+Một.
 
 5
-00:00:29.390 --> 00:00:35.507
-Nhân vectơ đó với một số khác không, ta vẫn được vectơ pháp tuyến.
+00:00:23.496 --> 00:00:27.341
+Vectơ pháp tuyến, phương trình tổng quát.
 
 6
-00:00:36.357 --> 00:00:47.935
-Mặt phẳng có phương trình tổng quát a ích cộng bê i cộng xê dét cộng đê bằng không, và nhận vectơ có tọa độ a, bê, xê làm vectơ pháp tuyến.
+00:00:27.691 --> 00:00:36.384
+Vectơ en khác vectơ không, có giá vuông góc với mặt phẳng pê, là một vectơ pháp tuyến của mặt phẳng pê.
 
 7
-00:00:48.785 --> 00:00:56.101
-Nếu biết cặp vectơ chỉ phương của mặt phẳng, tích có hướng của chúng là một vectơ pháp tuyến.
+00:00:36.734 --> 00:00:43.463
+Vectơ ca nhân vectơ en, với ca khác không, cũng là vectơ pháp tuyến.
 
 8
-00:00:58.451 --> 00:01:10.130
-Mặt phẳng đi qua một điểm và có vectơ pháp tuyến cho trước: lấy từng tọa độ của vectơ pháp tuyến nhân với hiệu tọa độ tương ứng, cộng lại và cho bằng không.
+00:00:44.313 --> 00:00:54.352
+Phương trình tổng quát của mặt phẳng: a ích cộng bê i cộng xê dét cộng đê bằng không, với a bình cộng bê bình cộng xê bình lớn hơn không.
 
 9
-00:01:10.980 --> 00:01:18.929
-Mặt phẳng qua ba điểm không thẳng hàng có vectơ pháp tuyến là tích có hướng của hai vectơ nối ba điểm đó.
+00:00:54.702 --> 00:01:01.442
+Khi đó vectơ en có tọa độ a, bê, xê là một vectơ pháp tuyến.
 
 10
-00:01:19.779 --> 00:01:29.564
-Mặt phẳng cắt ba trục tọa độ tại ba điểm khác gốc có phương trình theo đoạn chắn: ích chia a cộng i chia bê cộng dét chia xê bằng một.
+00:01:02.292 --> 00:01:16.069
+Hai vectơ a và bê không cùng phương, có giá song song hoặc nằm trong mặt phẳng pê, thì vectơ en bằng tích có hướng của vectơ a và vectơ bê là một vectơ pháp tuyến của mặt phẳng pê.
 
 11
-00:01:31.914 --> 00:01:37.835
-Hai mặt phẳng song song hoặc trùng nhau khi hai vectơ pháp tuyến cùng phương.
+00:01:18.419 --> 00:01:20.397
+Hai.
 
 12
-00:01:38.185 --> 00:01:43.746
-Hai mặt phẳng vuông góc khi tích vô hướng hai vectơ pháp tuyến bằng không.
+00:01:20.747 --> 00:01:23.644
+Lập phương trình mặt phẳng.
 
 13
-00:01:44.596 --> 00:01:54.725
-Khoảng cách từ một điểm đến mặt phẳng bằng giá trị tuyệt đối của biểu thức khi thay tọa độ điểm vào vế trái, chia cho độ dài vectơ pháp tuyến.
+00:01:23.994 --> 00:01:33.225
+Mặt phẳng qua điểm em không có tọa độ ích không, i không, dét không, có vectơ pháp tuyến en bằng a, bê, xê.
 
 14
-00:01:57.075 --> 00:02:03.778
-Vectơ pháp tuyến lấy hệ số của ích, i, dét, không lấy hệ số tự do.
+00:01:33.575 --> 00:01:43.468
+Phương trình mặt phẳng là: a nhân ích trừ ích không, cộng bê nhân i trừ i không, cộng xê nhân dét trừ dét không, bằng không.
 
 15
-00:02:04.128 --> 00:02:08.081
-Biến nào vắng mặt thì hệ số bằng không.
+00:01:44.318 --> 00:01:54.812
+Mặt phẳng qua ba điểm a, bê, xê không thẳng hàng có vectơ pháp tuyến en bằng tích có hướng của vectơ a bê và vectơ a xê.
 
 16
-00:02:08.931 --> 00:02:15.128
-Công thức khoảng cách có giá trị tuyệt đối ở tử và căn bậc hai ở mẫu.
+00:01:55.662 --> 00:02:08.622
+Phương trình theo đoạn chắn: mặt phẳng qua ba điểm a không không, không bê không, không không xê, với a bê xê khác không, có phương trình ích chia a cộng i chia bê cộng dét chia xê
 
 17
-00:02:15.478 --> 00:02:20.923
-Nhớ rằng mặt phẳng tọa độ ô ích i có phương trình dét bằng không.
+00:02:08.622 --> 00:02:09.270
+bằng một.
 
 18
-00:02:23.273 --> 00:02:27.373
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:02:11.620 --> 00:02:13.598
+Ba.
 
 19
-00:02:27.723 --> 00:02:35.097
+00:02:13.948 --> 00:02:16.400
+Vị trí, khoảng cách.
+
+20
+00:02:16.750 --> 00:02:24.513
+Hai mặt phẳng pê và quy song song hoặc trùng nhau khi vectơ pháp tuyến en pê và en quy cùng phương.
+
+21
+00:02:24.863 --> 00:02:32.649
+Mặt phẳng pê vuông góc với mặt phẳng quy khi và chỉ khi tích vô hướng của en pê và en quy bằng không.
+
+22
+00:02:33.499 --> 00:02:45.660
+Khoảng cách từ điểm em không đến mặt phẳng pê bằng giá trị tuyệt đối của a ích không cộng bê i không cộng xê dét không cộng đê, chia cho căn bậc hai của a bình cộng bê bình cộng xê
+
+23
+00:02:45.660 --> 00:02:45.998
+bình.
+
+24
+00:02:48.348 --> 00:02:51.773
+Ghi nhớ và sai lầm thường gặp.
+
+25
+00:02:52.123 --> 00:02:59.146
+Vectơ pháp tuyến lấy hệ số của ích, i, dét, không lấy hệ số tự do đê.
+
+26
+00:02:59.496 --> 00:03:03.945
+Thiếu biến nào thì hệ số của biến đó bằng không.
+
+27
+00:03:04.795 --> 00:03:11.301
+Công thức khoảng cách luôn có giá trị tuyệt đối ở tử và căn bậc hai ở mẫu.
+
+28
+00:03:11.651 --> 00:03:16.014
+Mặt phẳng ô ích i có phương trình dét bằng không.
+
+29
+00:03:18.364 --> 00:03:22.463
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+30
+00:03:22.813 --> 00:03:30.187
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
