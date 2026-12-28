@@ -755,7 +755,7 @@
                             </div>
                             <div class="flex flex-wrap items-center gap-2">
                                 <button id="bell-phoneq-btn" onclick="toggleBellPhoneQ()" class="px-4 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-200 font-extrabold text-xs sm:text-sm border shadow-sm" title="Mở khoá: điện thoại học sinh hiện đề bài và nội dung các phương án">
-                                    🔒 Đề trên điện thoại: KHOÁ
+                                    📱 Đề trên điện thoại: ĐANG HIỆN
                                 </button>
                                 <button onclick="revealBellAnswer()" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-black text-xs sm:text-sm shadow-md">
                                     👁️ Mở Đáp Án & Chấm Sàn
@@ -2078,9 +2078,9 @@
             return meta;
         }
 
-        // GV mở khoá / khoá hiện đề Rung chuông vàng trên điện thoại HS (mặc định khoá: HS đọc đề trên Ti vi)
-        let bellPhoneQ = false;
-        try { bellPhoneQ = localStorage.getItem('dau_truong_bell_phoneq') === '1'; } catch (e) {}
+        // GV mở khoá / khoá hiện đề Rung chuông vàng trên điện thoại HS (từ 28/12/2026 mặc định HIỆN đề; GV bấm nút để khoá)
+        let bellPhoneQ = true;
+        try { bellPhoneQ = localStorage.getItem('dau_truong_bell_phoneq2') !== '0'; } catch (e) {}
         function bellPhoneQButtonUI() {
             const b = document.getElementById('bell-phoneq-btn');
             if (!b) return;
@@ -2090,7 +2090,7 @@
         }
         function toggleBellPhoneQ() {
             bellPhoneQ = !bellPhoneQ;
-            try { localStorage.setItem('dau_truong_bell_phoneq', bellPhoneQ ? '1' : '0'); } catch (e) {}
+            try { localStorage.setItem('dau_truong_bell_phoneq2', bellPhoneQ ? '1' : '0'); } catch (e) {}
             bellPhoneQButtonUI();
             if (isGameStarted) broadcastStageState();
             showToast(bellPhoneQ ? '📱 Đã mở khoá: điện thoại HS hiện đề bài và các phương án' : '🔒 Đã khoá: HS đọc đề trên Ti vi, điện thoại chỉ còn nút A, B, C, D');
