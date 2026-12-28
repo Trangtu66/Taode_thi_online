@@ -670,6 +670,7 @@ window.DANH_SACH_BAI = [
   { khoi: 11, nhom: "Toán 11", ten: "Bài tập cuối Chương IX", ma: "Củng cố – Bài tập cuối Chương IX. Đạo hàm (Toán 11)", link: "cc_chuong9_t11.html" },
   { khoi: 11, nhom: "Toán 11", ten: "HĐTN. Một vài mô hình toán học sử dụng hàm số mũ và hàm số lôgarit", ma: "Củng cố – HĐTN. Mô hình toán học sử dụng hàm số mũ và hàm số lôgarit (Toán 11)", link: "cc_mohinh_t11.html" },
   { khoi: 11, nhom: "Toán 11", ten: "HĐTN. Hoạt động thực hành trải nghiệm hình học", ma: "Củng cố – HĐTN. Thực hành trải nghiệm hình học (Toán 11)", link: "cc_hinhhoc_t11.html" },
+  { khoi: 11, nhom: "Toán 11", ten: "Chuyên đề 2, Bài 10. Bài toán tìm đường đi tối ưu trong một vài trường hợp đơn giản", ma: "Củng cố – Chuyên đề 2, Bài 10. Bài toán tìm đường đi tối ưu (Toán 11)", link: "cc_cd2bai10_t11.html" },
   { khoi: 12, nhom: "Toán 12", ten: "Bài 1. Tính đơn điệu và cực trị của hàm số", ma: "Củng cố – Bài 1. Tính đơn điệu và cực trị của hàm số (Toán 12)", link: "cc_bai1_t12.html" },
   { khoi: 12, nhom: "Toán 12", ten: "Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số", ma: "Củng cố – Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số (Toán 12)", link: "cc_bai2_t12.html" },
   { khoi: 12, nhom: "Toán 12", ten: "Bài 3. Đường tiệm cận của đồ thị hàm số", ma: "Củng cố – Bài 3. Đường tiệm cận của đồ thị hàm số (Toán 12)", link: "cc_bai3_t12.html" },
