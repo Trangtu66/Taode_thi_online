@@ -13,53 +13,89 @@ Chào các em.
 Bài hai mươi ba tìm hiểu hai quy tắc đếm cơ bản là quy tắc cộng và quy tắc nhân, cùng sơ đồ hình cây giúp liệt kê các khả năng.
 
 4
-00:00:20.538 --> 00:00:31.923
-Nếu công việc làm theo một trong hai phương án, phương án thứ nhất có em cách, phương án thứ hai có en cách, không cách nào trùng nhau, thì có em cộng en cách.
+00:00:20.538 --> 00:00:22.522
+Một.
 
 5
-00:00:32.773 --> 00:00:40.466
-Chẳng hạn, chọn một bạn trực nhật từ mười tám bạn nam hoặc hai mươi bạn nữ thì có ba mươi tám cách.
+00:00:22.872 --> 00:00:25.134
+Quy tắc cộng.
 
 6
-00:00:42.816 --> 00:00:47.381
-Sơ đồ hình cây vẽ mỗi lựa chọn thành một nhánh.
+00:00:25.484 --> 00:00:36.342
+Một công việc được hoàn thành bởi một trong hai phương án: phương án một có em cách, phương án hai có en cách, không trùng nhau, thì có em cộng en cách.
 
 7
-00:00:47.731 --> 00:00:53.089
-Mỗi đường đi từ gốc đến ngọn ứng với một cách thực hiện công việc.
+00:00:37.192 --> 00:00:46.552
+Ví dụ: chọn một bạn trực nhật từ mười tám bạn nam hoặc hai mươi bạn nữ có mười tám cộng hai mươi, bằng ba mươi tám cách.
 
 8
-00:00:53.939 --> 00:00:58.039
-Đếm số ngọn của cây chính là đếm số cách.
+00:00:48.902 --> 00:00:50.880
+Hai.
 
 9
-00:00:58.389 --> 00:01:03.950
-Cây giúp ta liệt kê đầy đủ, không bỏ sót và không trùng lặp.
+00:00:51.230 --> 00:00:53.893
+Sơ đồ hình cây.
 
 10
-00:01:06.300 --> 00:01:17.249
-Nếu công việc gồm hai công đoạn liên tiếp, công đoạn thứ nhất có em cách, ứng với mỗi cách đó công đoạn thứ hai có en cách, thì có em nhân en cách.
+00:00:54.243 --> 00:00:58.764
+Sơ đồ hình cây: mỗi nhánh là một lựa chọn.
 
 11
-00:01:18.099 --> 00:01:25.280
-Chẳng hạn, có năm chiếc áo và bốn chiếc quần thì chọn một bộ quần áo có hai mươi cách.
+00:00:59.114 --> 00:01:04.179
+Mỗi đường đi từ gốc đến ngọn là một cách thực hiện công việc.
 
 12
-00:01:25.630 --> 00:01:31.131
-Hai quy tắc này mở rộng được cho nhiều phương án và nhiều công đoạn.
+00:01:05.029 --> 00:01:09.010
+Đếm số ngọn của cây là đếm số cách.
 
 13
-00:01:33.481 --> 00:01:41.766
-Cần phân biệt: chỉ cần một phương án là xong việc thì cộng; phải làm đủ các công đoạn mới xong việc thì nhân.
+00:01:09.360 --> 00:01:13.383
+Cây giúp liệt kê đủ, không sót, không trùng.
 
 14
-00:01:42.616 --> 00:01:53.386
-Khi đếm số tự nhiên, chữ số đầu tiên phải khác không, và nên đếm trước những vị trí có điều kiện, chẳng hạn chữ số cuối khi đếm số chẵn.
+00:01:15.733 --> 00:01:17.711
+Ba.
 
 15
-00:01:55.736 --> 00:01:59.836
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:18.061 --> 00:01:20.319
+Quy tắc nhân.
 
 16
-00:02:00.186 --> 00:02:07.559
+00:01:20.669 --> 00:01:30.827
+Công việc gồm hai công đoạn liên tiếp: công đoạn một có em cách, ứng với mỗi cách đó công đoạn hai có en cách, thì có em nhân en cách.
+
+17
+00:01:31.677 --> 00:01:39.344
+Ví dụ: có năm áo, bốn quần, chọn một bộ quần áo có năm nhân bốn, bằng hai mươi cách.
+
+18
+00:01:39.694 --> 00:01:45.053
+Hai quy tắc mở rộng được cho nhiều phương án, nhiều công đoạn.
+
+19
+00:01:47.403 --> 00:01:50.828
+Ghi nhớ và sai lầm thường gặp.
+
+20
+00:01:51.178 --> 00:01:56.928
+Phân biệt: hoặc, tức là làm xong việc bằng một phương án, thì cộng.
+
+21
+00:01:57.278 --> 00:02:02.406
+Và, rồi, tức là phải qua đủ các công đoạn, thì nhân.
+
+22
+00:02:03.256 --> 00:02:08.043
+Đếm số có nhiều chữ số: chữ số đầu khác không.
+
+23
+00:02:08.393 --> 00:02:15.126
+Ưu tiên đếm vị trí có điều kiện trước, ví dụ chữ số cuối khi đếm số chẵn.
+
+24
+00:02:17.476 --> 00:02:21.576
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+25
+00:02:21.926 --> 00:02:29.299
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
