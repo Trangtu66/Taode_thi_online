@@ -667,6 +667,7 @@ window.DANH_SACH_BAI = [
   { khoi: 11, nhom: "Toán 11", ten: "Bài 32. Các quy tắc tính đạo hàm", ma: "Củng cố – Bài 32. Các quy tắc tính đạo hàm (Toán 11)", link: "cc_bai32_t11.html" },
   { khoi: 11, nhom: "Toán 11", ten: "Bài 33. Đạo hàm cấp hai", ma: "Củng cố – Bài 33. Đạo hàm cấp hai (Toán 11)", link: "cc_bai33_t11.html" },
   { khoi: 11, nhom: "Toán 11", ten: "Bài tập cuối Chương IX", ma: "Củng cố – Bài tập cuối Chương IX. Đạo hàm (Toán 11)", link: "cc_chuong9_t11.html" },
+  { khoi: 11, nhom: "Toán 11", ten: "HĐTN. Một vài mô hình toán học sử dụng hàm số mũ và hàm số lôgarit", ma: "Củng cố – HĐTN. Mô hình toán học sử dụng hàm số mũ và hàm số lôgarit (Toán 11)", link: "cc_mohinh_t11.html" },
   { khoi: 12, nhom: "Toán 12", ten: "Bài 1. Tính đơn điệu và cực trị của hàm số", ma: "Củng cố – Bài 1. Tính đơn điệu và cực trị của hàm số (Toán 12)", link: "cc_bai1_t12.html" },
   { khoi: 12, nhom: "Toán 12", ten: "Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số", ma: "Củng cố – Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số (Toán 12)", link: "cc_bai2_t12.html" },
   { khoi: 12, nhom: "Toán 12", ten: "Bài 3. Đường tiệm cận của đồ thị hàm số", ma: "Củng cố – Bài 3. Đường tiệm cận của đồ thị hàm số (Toán 12)", link: "cc_bai3_t12.html" },

@@ -8012,6 +8012,20 @@ window.HOC_LIEU = [
 "tenMon": "Toán",
 "loai": "khbd",
 "khoi": 11,
+"ten": "HDTN Mo Hinh Mu Logarit (tiết 103)",
+"file": "KHBD_TOAN11_HDTN_MoHinhMuLogarit_T103.docx",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_HDTN_MoHinhMuLogarit_T103.docx",
+"kb": 1182,
+"ngay": "2026-12-28",
+"nhom": "toan|11|hdtn|MoHinhMuLogarit",
+"bai": "HDTN Mo Hinh Mu Logarit (tiết 103)",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
 "ten": "Hoạt động trải nghiệm: Một vài áp dụng của Toán học trong tài chính",
 "file": "KHBD_TOAN11_HDTN_TaiChinh_T52-53.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_HDTN_TaiChinh_T52-53.docx",
@@ -8831,6 +8845,20 @@ window.HOC_LIEU = [
 "ngay": "2026-12-22",
 "nhom": "toan|11|hdtn|LucCangMatNgoai",
 "bai": "Hoạt động trải nghiệm: Lực căng mặt ngoài của nước",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
+"ten": "Sơ đồ tư duy – HDTN Mo Hinh Mu Logarit (tiết 103)",
+"file": "SoDoTuDuy_TOAN11_HDTN_MoHinhMuLogarit_T103.png",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_HDTN_MoHinhMuLogarit_T103.png",
+"kb": 332,
+"ngay": "2026-12-28",
+"nhom": "toan|11|hdtn|MoHinhMuLogarit",
+"bai": "HDTN Mo Hinh Mu Logarit (tiết 103)",
 "nhan": ""
 },
 {
