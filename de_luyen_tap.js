@@ -968,6 +968,174 @@ window.DE_LUYEN_TAP = [
   "word": "mon/toan/trac_nghiem/lop11/kt11c5_104.docx"
  },
  {
+  "khu": "chuong",
+  "khoi": 11,
+  "ten": "Chuyên đề 1. Phép biến hình trong mặt phẳng",
+  "tieu_de": "Kiểm tra Chuyên đề 1 – Mã đề 101 (Toán 11)",
+  "phut": 45,
+  "cau": [
+   6,
+   2,
+   3
+  ],
+  "link": "kt11cd1_101.html",
+  "word": "mon/toan/trac_nghiem/lop11/kt11cd1_101.docx"
+ },
+ {
+  "khu": "chuong",
+  "khoi": 11,
+  "ten": "Chuyên đề 1. Phép biến hình trong mặt phẳng",
+  "tieu_de": "Kiểm tra Chuyên đề 1 – Mã đề 102 (Toán 11)",
+  "phut": 45,
+  "cau": [
+   6,
+   2,
+   3
+  ],
+  "link": "kt11cd1_102.html",
+  "word": "mon/toan/trac_nghiem/lop11/kt11cd1_102.docx"
+ },
+ {
+  "khu": "chuong",
+  "khoi": 11,
+  "ten": "Chuyên đề 1. Phép biến hình trong mặt phẳng",
+  "tieu_de": "Kiểm tra Chuyên đề 1 – Mã đề 103 (Toán 11)",
+  "phut": 45,
+  "cau": [
+   6,
+   2,
+   3
+  ],
+  "link": "kt11cd1_103.html",
+  "word": "mon/toan/trac_nghiem/lop11/kt11cd1_103.docx"
+ },
+ {
+  "khu": "chuong",
+  "khoi": 11,
+  "ten": "Chuyên đề 1. Phép biến hình trong mặt phẳng",
+  "tieu_de": "Kiểm tra Chuyên đề 1 – Mã đề 104 (Toán 11)",
+  "phut": 45,
+  "cau": [
+   6,
+   2,
+   3
+  ],
+  "link": "kt11cd1_104.html",
+  "word": "mon/toan/trac_nghiem/lop11/kt11cd1_104.docx"
+ },
+ {
+  "khu": "chuong",
+  "khoi": 11,
+  "ten": "Chuyên đề 2. Làm quen với một vài khái niệm của lí thuyết đồ thị",
+  "tieu_de": "Kiểm tra Chuyên đề 2 – Mã đề 101 (Toán 11)",
+  "phut": 45,
+  "cau": [
+   6,
+   2,
+   3
+  ],
+  "link": "kt11cd2_101.html",
+  "word": "mon/toan/trac_nghiem/lop11/kt11cd2_101.docx"
+ },
+ {
+  "khu": "chuong",
+  "khoi": 11,
+  "ten": "Chuyên đề 2. Làm quen với một vài khái niệm của lí thuyết đồ thị",
+  "tieu_de": "Kiểm tra Chuyên đề 2 – Mã đề 102 (Toán 11)",
+  "phut": 45,
+  "cau": [
+   6,
+   2,
+   3
+  ],
+  "link": "kt11cd2_102.html",
+  "word": "mon/toan/trac_nghiem/lop11/kt11cd2_102.docx"
+ },
+ {
+  "khu": "chuong",
+  "khoi": 11,
+  "ten": "Chuyên đề 2. Làm quen với một vài khái niệm của lí thuyết đồ thị",
+  "tieu_de": "Kiểm tra Chuyên đề 2 – Mã đề 103 (Toán 11)",
+  "phut": 45,
+  "cau": [
+   6,
+   2,
+   3
+  ],
+  "link": "kt11cd2_103.html",
+  "word": "mon/toan/trac_nghiem/lop11/kt11cd2_103.docx"
+ },
+ {
+  "khu": "chuong",
+  "khoi": 11,
+  "ten": "Chuyên đề 2. Làm quen với một vài khái niệm của lí thuyết đồ thị",
+  "tieu_de": "Kiểm tra Chuyên đề 2 – Mã đề 104 (Toán 11)",
+  "phut": 45,
+  "cau": [
+   6,
+   2,
+   3
+  ],
+  "link": "kt11cd2_104.html",
+  "word": "mon/toan/trac_nghiem/lop11/kt11cd2_104.docx"
+ },
+ {
+  "khu": "chuong",
+  "khoi": 11,
+  "ten": "Chuyên đề 3. Một số yếu tố vẽ kĩ thuật",
+  "tieu_de": "Kiểm tra Chuyên đề 3 – Mã đề 101 (Toán 11)",
+  "phut": 45,
+  "cau": [
+   6,
+   2,
+   3
+  ],
+  "link": "kt11cd3_101.html",
+  "word": "mon/toan/trac_nghiem/lop11/kt11cd3_101.docx"
+ },
+ {
+  "khu": "chuong",
+  "khoi": 11,
+  "ten": "Chuyên đề 3. Một số yếu tố vẽ kĩ thuật",
+  "tieu_de": "Kiểm tra Chuyên đề 3 – Mã đề 102 (Toán 11)",
+  "phut": 45,
+  "cau": [
+   6,
+   2,
+   3
+  ],
+  "link": "kt11cd3_102.html",
+  "word": "mon/toan/trac_nghiem/lop11/kt11cd3_102.docx"
+ },
+ {
+  "khu": "chuong",
+  "khoi": 11,
+  "ten": "Chuyên đề 3. Một số yếu tố vẽ kĩ thuật",
+  "tieu_de": "Kiểm tra Chuyên đề 3 – Mã đề 103 (Toán 11)",
+  "phut": 45,
+  "cau": [
+   6,
+   2,
+   3
+  ],
+  "link": "kt11cd3_103.html",
+  "word": "mon/toan/trac_nghiem/lop11/kt11cd3_103.docx"
+ },
+ {
+  "khu": "chuong",
+  "khoi": 11,
+  "ten": "Chuyên đề 3. Một số yếu tố vẽ kĩ thuật",
+  "tieu_de": "Kiểm tra Chuyên đề 3 – Mã đề 104 (Toán 11)",
+  "phut": 45,
+  "cau": [
+   6,
+   2,
+   3
+  ],
+  "link": "kt11cd3_104.html",
+  "word": "mon/toan/trac_nghiem/lop11/kt11cd3_104.docx"
+ },
+ {
   "khu": "theobai",
   "khoi": 10,
   "ten": "Bài 1. Mệnh đề",
