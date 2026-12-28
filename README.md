@@ -4255,6 +4255,53 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_mohinh_t11.html>
 
+### Toán 11 – HĐTN. Hoạt động thực hành trải nghiệm hình học *(Tiết 104–105)*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>HĐTN<br/>Thực hành trải nghiệm<br/>hình học"]:::root
+    G --> A["① Gấp giấy tạo hình"]:::n1
+    G --> B["② Đo góc"]:::n2
+    G --> C["③ Đo, tính thể tích"]:::n3
+    G --> D["④ Vẽ hình GeoGebra"]:::n4
+
+    A --> A1["Hình trải trên bìa trước khi cắt"]:::l1
+    A --> A2["Hộp, lập phương, lăng trụ lục giác"]:::l1
+    A --> A3["Chóp đều, chóp cụt đều"]:::l1
+    A --> A4["Tứ diện đều"]:::l1
+
+    B --> B1["★ Tia nắng – mặt đất: tan = cọc/bóng"]:::l2
+    B --> B2["★ Góc nhị diện: tan BHA = AB/AH"]:::l2
+    B --> B3["AH đo trực tiếp hoặc qua Heron"]:::l2
+    B --> B4["Dây dọi tạo phương thẳng đứng"]:::l2
+
+    C --> C1["Đo cạnh bằng thước"]:::l3
+    C --> C2["Suy ra chiều cao, diện tích đáy"]:::l3
+    C --> C3["★ V chóp = (1/3)Sh; lăng trụ = Sh"]:::l3
+    C --> C4["Chóp cụt: (1/3)(S + S′ + √SS′)h"]:::l3
+
+    D --> D1["Đa giác đáy → Duplicate"]:::l4
+    D --> D2["Nối đỉnh tương ứng"]:::l4
+    D --> D3["Nét khuất: nét đứt"]:::l4
+    D --> D4["Lăng trụ đứng: cạnh bên thẳng đứng"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_hinhhoc_t11.html>
+
+
 
 
 
