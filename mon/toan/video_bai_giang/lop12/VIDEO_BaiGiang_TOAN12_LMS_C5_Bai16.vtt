@@ -13,41 +13,85 @@ Chào các em.
 Bài mười sáu nêu công thức tính góc giữa hai đường thẳng, giữa đường thẳng và mặt phẳng, giữa hai mặt phẳng bằng tọa độ.
 
 4
-00:00:19.243 --> 00:00:28.232
-Cô sin góc giữa hai đường thẳng bằng giá trị tuyệt đối tích vô hướng hai vectơ chỉ phương, chia cho tích độ dài của chúng.
+00:00:19.243 --> 00:00:21.226
+Một.
 
 5
-00:00:29.082 --> 00:00:36.255
-Góc giữa hai đường thẳng không vượt quá chín mươi độ, nên công thức có dấu giá trị tuyệt đối.
+00:00:21.576 --> 00:00:24.505
+Góc giữa hai đường thẳng.
 
 6
-00:00:38.605 --> 00:00:48.992
-Sin của góc giữa đường thẳng và mặt phẳng bằng giá trị tuyệt đối tích vô hướng của vectơ chỉ phương và vectơ pháp tuyến, chia cho tích độ dài.
+00:00:24.855 --> 00:00:31.266
+Hai đường thẳng đê một, đê hai có vectơ chỉ phương u một, u hai.
 
 7
-00:00:49.842 --> 00:00:56.809
-Chú ý dùng sin chứ không phải cô sin, vì vectơ pháp tuyến vuông góc với mặt phẳng.
+00:00:31.616 --> 00:00:42.140
+Cô sin góc giữa đê một và đê hai bằng giá trị tuyệt đối của tích vô hướng u một nhân u hai, chia cho độ dài u một nhân độ dài u hai.
 
 8
-00:00:59.159 --> 00:01:08.071
-Cô sin góc giữa hai mặt phẳng bằng giá trị tuyệt đối tích vô hướng hai vectơ pháp tuyến, chia cho tích độ dài của chúng.
+00:00:42.990 --> 00:00:51.242
+Góc giữa hai đường thẳng thuộc đoạn từ không độ đến chín mươi độ, vì thế công thức có dấu giá trị tuyệt đối.
 
 9
-00:01:08.921 --> 00:01:17.058
-Các công thức này giúp tính độ dốc của mái nhà, con dốc hay góc nghiêng của tấm pin mặt trời so với mặt đất.
+00:00:53.592 --> 00:00:55.575
+Hai.
 
 10
-00:01:19.408 --> 00:01:27.129
-Nhớ nhanh: đường thẳng với mặt phẳng dùng sin, còn hai đường thẳng hoặc hai mặt phẳng dùng cô sin.
+00:00:55.925 --> 00:00:59.378
+Góc giữa đường thẳng và mặt phẳng.
 
 11
-00:01:27.979 --> 00:01:36.438
-Khi mặt đất là mặt phẳng ô ích i, vectơ pháp tuyến là vectơ ca có tọa độ không, không, một.
+00:00:59.728 --> 00:01:06.460
+Đường thẳng đê có vectơ chỉ phương u, mặt phẳng pê có vectơ pháp tuyến en.
 
 12
-00:01:38.788 --> 00:01:42.888
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:06.810 --> 00:01:16.204
+Sin góc giữa đê và mặt phẳng pê bằng giá trị tuyệt đối của tích vô hướng u nhân en, chia cho độ dài u nhân độ dài en.
 
 13
-00:01:43.238 --> 00:01:50.612
+00:01:17.054 --> 00:01:24.349
+Chú ý: dùng sin, không phải cô sin, vì vectơ pháp tuyến en vuông góc với mặt phẳng.
+
+14
+00:01:26.699 --> 00:01:28.681
+Ba.
+
+15
+00:01:29.031 --> 00:01:31.928
+Góc giữa hai mặt phẳng.
+
+16
+00:01:32.278 --> 00:01:38.160
+Hai mặt phẳng pê và quy có vectơ pháp tuyến en một, en hai.
+
+17
+00:01:38.510 --> 00:01:48.621
+Cô sin góc giữa hai mặt phẳng bằng giá trị tuyệt đối của tích vô hướng en một nhân en hai, chia cho độ dài en một nhân độ dài en hai.
+
+18
+00:01:49.471 --> 00:01:57.490
+Ứng dụng: tính độ dốc của mái nhà, con dốc, góc nghiêng của tấm pin mặt trời so với mặt đất.
+
+19
+00:01:59.840 --> 00:02:03.265
+Ghi nhớ và sai lầm thường gặp.
+
+20
+00:02:03.615 --> 00:02:07.568
+Góc giữa đường thẳng và mặt phẳng dùng sin.
+
+21
+00:02:07.918 --> 00:02:13.070
+Góc giữa hai đường thẳng, giữa hai mặt phẳng dùng cô sin.
+
+22
+00:02:13.920 --> 00:02:20.943
+Mặt đất là mặt phẳng ô ích i, có vectơ pháp tuyến ca bằng không, không, một.
+
+23
+00:02:23.293 --> 00:02:27.393
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+24
+00:02:27.743 --> 00:02:35.117
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
