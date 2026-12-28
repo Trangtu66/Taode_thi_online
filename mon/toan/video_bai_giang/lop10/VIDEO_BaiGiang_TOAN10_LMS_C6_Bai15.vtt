@@ -13,77 +13,101 @@ Chào các em.
 Bài mười lăm giới thiệu khái niệm hàm số, tập xác định, đồ thị và sự đồng biến, nghịch biến của hàm số.
 
 4
-00:00:19.069 --> 00:00:27.381
-Nếu với mỗi giá trị ích thuộc tập đê, ta xác định được duy nhất một số y, thì ta có một hàm số.
+00:00:19.069 --> 00:00:21.052
+Một.
 
 5
-00:00:27.731 --> 00:00:31.069
-Tập đê gọi là tập xác định.
+00:00:21.402 --> 00:00:23.926
+Khái niệm hàm số.
 
 6
-00:00:31.919 --> 00:00:37.819
-Tập giá trị gồm mọi giá trị ép của ích khi ích chạy trên tập xác định.
+00:00:24.276 --> 00:00:33.845
+Nếu với mỗi giá trị ích thuộc tập đê xác định được duy nhất một số y thuộc tập số thực, thì ta có hàm số y bằng ép nhỏ ích.
 
 7
-00:00:38.169 --> 00:00:45.283
-Với hàm số cho bằng công thức, tập xác định là tập các giá trị ích làm biểu thức có nghĩa.
+00:00:34.195 --> 00:00:37.533
+Tập đê gọi là tập xác định.
 
 8
-00:00:46.133 --> 00:00:53.157
-Ví dụ, hàm căn bậc hai của ích trừ một có tập xác định từ một đến dương vô cực.
+00:00:38.383 --> 00:00:44.531
+Tập giá trị tê là tập hợp các giá trị ép nhỏ ích, với ích thuộc đê.
 
 9
-00:00:53.507 --> 00:00:59.068
-Hàm một phần ích trừ hai có tập xác định là mọi số thực khác hai.
+00:00:44.881 --> 00:00:51.804
+Hàm số cho bằng công thức thì tập xác định là tập các giá trị ích làm biểu thức có nghĩa.
 
 10
-00:01:01.418 --> 00:01:09.530
-Đồ thị hàm số là tập hợp tất cả các điểm có tọa độ ích và ép của ích, với ích thuộc tập xác định.
+00:00:52.654 --> 00:01:00.883
+Ví dụ: hàm số y bằng căn của ích trừ một có tập xác định đê là nửa khoảng từ một đến dương vô cực.
 
 11
-00:01:10.380 --> 00:01:19.187
-Một điểm thuộc đồ thị khi và chỉ khi hoành độ thuộc tập xác định và tung độ bằng giá trị hàm số tại hoành độ đó.
+00:01:01.233 --> 00:01:08.565
+Hàm số y bằng một phần ích trừ hai có tập xác định đê là tập số thực bỏ đi số hai.
 
 12
-00:01:21.537 --> 00:01:29.289
-Hàm số đồng biến trên ca nếu ích một nhỏ hơn ích hai thì ép của ích một nhỏ hơn ép của ích hai.
+00:01:10.915 --> 00:01:12.897
+Hai.
 
 13
-00:01:29.639 --> 00:01:33.414
-Đồ thị đi lên từ trái sang phải.
+00:01:13.247 --> 00:01:15.776
+Đồ thị hàm số.
 
 14
-00:01:34.264 --> 00:01:42.034
-Hàm số nghịch biến trên ca nếu ích một nhỏ hơn ích hai thì ép của ích một lớn hơn ép của ích hai.
+00:01:16.126 --> 00:01:26.380
+Đồ thị hàm số y bằng ép nhỏ ích là tập hợp các điểm em có tọa độ ích và ép nhỏ ích trên mặt phẳng tọa độ, với mọi ích thuộc đê.
 
 15
-00:01:42.384 --> 00:01:46.250
-Đồ thị đi xuống từ trái sang phải.
+00:01:27.230 --> 00:01:36.588
+Điểm em có tọa độ ích không, y không thuộc đồ thị khi và chỉ khi ích không thuộc đê và y không bằng ép nhỏ của ích không.
 
 16
-00:01:48.600 --> 00:01:52.472
-Khi tìm tập xác định, nhớ ba điều.
+00:01:38.938 --> 00:01:40.916
+Ba.
 
 17
-00:01:52.822 --> 00:01:55.381
-Mẫu phải khác không.
+00:01:41.266 --> 00:01:44.093
+Sự đồng biến, nghịch biến.
 
 18
-00:01:55.731 --> 00:01:59.362
-Biểu thức dưới căn bậc hai không âm.
+00:01:44.443 --> 00:01:56.118
+Hàm số ép nhỏ đồng biến trên ca nếu với mọi ích một, ích hai thuộc ca: ích một nhỏ hơn ích hai thì ép nhỏ của ích một nhỏ hơn ép nhỏ của ích hai.
 
 19
-00:01:59.712 --> 00:02:04.162
-Căn nằm ở mẫu thì biểu thức dưới căn phải dương.
+00:01:56.468 --> 00:02:00.243
+Đồ thị đi lên từ trái sang phải.
 
 20
-00:02:05.012 --> 00:02:11.803
-Hàm số bậc nhất đồng biến khi hệ số a dương, nghịch biến khi hệ số a âm.
+00:02:01.093 --> 00:02:12.810
+Hàm số ép nhỏ nghịch biến trên ca nếu với mọi ích một, ích hai thuộc ca: ích một nhỏ hơn ích hai thì ép nhỏ của ích một lớn hơn ép nhỏ của ích hai.
 
 21
-00:02:14.153 --> 00:02:18.253
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:02:13.160 --> 00:02:17.025
+Đồ thị đi xuống từ trái sang phải.
 
 22
-00:02:18.603 --> 00:02:25.977
+00:02:19.375 --> 00:02:22.800
+Ghi nhớ và sai lầm thường gặp.
+
+23
+00:02:23.150 --> 00:02:26.622
+Tìm tập xác định: mẫu khác không.
+
+24
+00:02:26.972 --> 00:02:30.604
+Biểu thức dưới căn bậc hai không âm.
+
+25
+00:02:30.954 --> 00:02:35.900
+Căn bậc hai nằm ở mẫu thì biểu thức dưới căn phải dương.
+
+26
+00:02:36.750 --> 00:02:48.195
+Hàm số y bằng a ích cộng bê, với a khác không, đồng biến trên tập số thực khi a lớn hơn không, nghịch biến trên tập số thực khi a nhỏ hơn không.
+
+27
+00:02:50.545 --> 00:02:54.644
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+28
+00:02:54.994 --> 00:03:02.368
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
