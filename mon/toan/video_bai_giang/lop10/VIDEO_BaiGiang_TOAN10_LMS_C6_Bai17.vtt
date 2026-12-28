@@ -13,65 +13,89 @@ Chào các em.
 Bài mười bảy trình bày định lí về dấu của tam thức bậc hai và cách giải bất phương trình bậc hai một ẩn.
 
 4
-00:00:18.150 --> 00:00:24.910
-Tam thức bậc hai là biểu thức a ích bình cộng bê ích cộng xê, với a khác không.
+00:00:18.150 --> 00:00:20.128
+Một.
 
 5
-00:00:25.260 --> 00:00:29.738
-Biệt thức đen-ta bằng bê bình trừ bốn a xê.
+00:00:20.478 --> 00:00:23.026
+Tam thức bậc hai.
 
 6
-00:00:30.588 --> 00:00:36.441
-Nghiệm của tam thức bậc hai chính là nghiệm của phương trình bậc hai tương ứng.
+00:00:23.376 --> 00:00:30.870
+Tam thức bậc hai: ép nhỏ ích bằng a ích bình cộng bê ích cộng xê, với a khác không.
 
 7
-00:00:38.791 --> 00:00:44.880
-Nếu đen-ta âm, tam thức luôn cùng dấu với hệ số a với mọi ích.
+00:00:31.220 --> 00:00:40.851
+Biệt thức đen-ta bằng bê bình trừ bốn a xê, hoặc đen-ta phẩy bằng bê phẩy bình trừ a xê, với bê bằng hai bê phẩy.
 
 8
-00:00:45.730 --> 00:00:53.223
-Nếu đen-ta bằng không, tam thức cùng dấu với a với mọi ích khác trừ bê chia hai a.
+00:00:41.701 --> 00:00:48.512
+Nghiệm của ép nhỏ ích là nghiệm của phương trình a ích bình cộng bê ích cộng xê bằng không.
 
 9
-00:00:54.073 --> 00:00:57.875
-Nếu đen-ta dương, tam thức có hai nghiệm.
+00:00:50.862 --> 00:00:52.844
+Hai.
 
 10
-00:00:58.225 --> 00:01:04.489
-Ngoài khoảng hai nghiệm thì cùng dấu a, trong khoảng hai nghiệm thì trái dấu a.
+00:00:53.194 --> 00:00:57.115
+Định lí về dấu của tam thức bậc hai.
 
 11
-00:01:04.839 --> 00:01:08.366
-Ta nhớ: trong trái, ngoài cùng.
+00:00:57.465 --> 00:01:04.366
+Nếu đen-ta nhỏ hơn không thì ép nhỏ ích cùng dấu với a với mọi ích thuộc tập số thực.
 
 12
-00:01:10.716 --> 00:01:18.005
-Bất phương trình bậc hai có dạng tam thức lớn hơn không, nhỏ hơn không, hoặc có dấu bằng.
+00:01:05.216 --> 00:01:12.667
+Nếu đen-ta bằng không thì ép nhỏ ích cùng dấu với a với mọi ích khác trừ bê chia hai a.
 
 13
-00:01:18.355 --> 00:01:22.657
-Ta xét dấu tam thức rồi chọn các khoảng thích hợp.
+00:01:13.517 --> 00:01:19.900
+Nếu đen-ta lớn hơn không, tam thức có hai nghiệm ích một nhỏ hơn ích hai.
 
 14
-00:01:23.507 --> 00:01:28.659
-Ví dụ, ích bình trừ ba ích cộng hai nhỏ hơn không.
+00:01:20.250 --> 00:01:26.897
+Ép nhỏ ích cùng dấu với a khi ích nhỏ hơn ích một hoặc ích lớn hơn ích hai.
 
 15
-00:01:29.009 --> 00:01:36.420
-Hệ số a dương, hai nghiệm là một và hai, nên tập nghiệm là khoảng từ một đến hai.
+00:01:27.247 --> 00:01:33.139
+Ép nhỏ ích trái dấu với a khi ích nằm giữa ích một và ích hai.
 
 16
-00:01:38.770 --> 00:01:43.862
-Các em nhớ quy tắc trong trái, ngoài cùng khi đen-ta dương.
+00:01:35.489 --> 00:01:37.473
+Ba.
 
 17
-00:01:44.712 --> 00:01:51.004
-Với bất phương trình có dấu bằng, tập nghiệm phải lấy cả các nghiệm của tam thức.
+00:01:37.823 --> 00:01:41.161
+Bất phương trình bậc hai một ẩn.
 
 18
-00:01:53.354 --> 00:01:57.454
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:41.511 --> 00:01:53.049
+Bất phương trình bậc hai một ẩn có dạng a ích bình cộng bê ích cộng xê lớn hơn không, hoặc nhỏ hơn không, lớn hơn hoặc bằng không, nhỏ hơn hoặc bằng không.
 
 19
-00:01:57.804 --> 00:02:05.177
+00:01:53.399 --> 00:01:58.492
+Cách giải: xét dấu tam thức rồi chọn các khoảng thích hợp.
+
+20
+00:01:59.342 --> 00:02:10.963
+Ví dụ: ích bình trừ ba ích cộng hai nhỏ hơn không có a bằng một lớn hơn không, hai nghiệm một và hai, nên tập nghiệm ét là khoảng từ một đến hai.
+
+21
+00:02:13.313 --> 00:02:16.738
+Ghi nhớ và sai lầm thường gặp.
+
+22
+00:02:17.088 --> 00:02:25.044
+Nhớ quy tắc trong trái, ngoài cùng: giữa hai nghiệm thì trái dấu a, ngoài hai nghiệm thì cùng dấu a.
+
+23
+00:02:25.894 --> 00:02:35.843
+Chú ý dấu bằng: với lớn hơn hoặc bằng, nhỏ hơn hoặc bằng, tập nghiệm lấy cả các nghiệm của tam thức, dùng đoạn hoặc nửa khoảng.
+
+24
+00:02:38.193 --> 00:02:42.293
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+25
+00:02:42.643 --> 00:02:50.016
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
