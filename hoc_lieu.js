@@ -8068,6 +8068,20 @@ window.HOC_LIEU = [
 "tenMon": "Toán",
 "loai": "khbd",
 "khoi": 11,
+"ten": "Chuyên đề – Bài 12. Bản vẽ kĩ thuật",
+"file": "KHBD_TOAN11_CD3_Bai12_BanVeKiThuat_T31-33.docx",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_CD3_Bai12_BanVeKiThuat_T31-33.docx",
+"kb": 2703,
+"ngay": "2026-12-29",
+"nhom": "toan|11|cd|12",
+"bai": "Chuyên đề – Bài 12. Bản vẽ kĩ thuật",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
 "ten": "HDTN Hinh Hoc (tiết 104-105)",
 "file": "KHBD_TOAN11_HDTN_HinhHoc_T104-105.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_HDTN_HinhHoc_T104-105.docx",
@@ -8943,6 +8957,20 @@ window.HOC_LIEU = [
 "ngay": "2026-12-29",
 "nhom": "toan|11|cd|11",
 "bai": "Chuyên đề – Bài 11. Hình chiếu vuông góc và hình chiếu trục đo",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
+"ten": "Sơ đồ tư duy – Chuyên đề – Bài 12. Bản vẽ kĩ thuật",
+"file": "SoDoTuDuy_TOAN11_CD3_Bai12_BanVeKiThuat_T31-33.png",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_CD3_Bai12_BanVeKiThuat_T31-33.png",
+"kb": 364,
+"ngay": "2026-12-29",
+"nhom": "toan|11|cd|12",
+"bai": "Chuyên đề – Bài 12. Bản vẽ kĩ thuật",
 "nhan": ""
 },
 {
