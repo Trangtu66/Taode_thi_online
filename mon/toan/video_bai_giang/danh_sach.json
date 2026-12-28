@@ -337,18 +337,6 @@
  },
  {
   "khoi": 10,
-  "phan": "LMS_C7_Bai19",
-  "ten": "CHƯƠNG VII. PHƯƠNG PHÁP TỌA ĐỘ TRONG MẶT PHẲNG – TOÁN 10 – TÓM TẮT LÝ THUYẾT BÀI 19. PHƯƠNG TRÌNH ĐƯỜNG THẲNG",
-  "file": "VIDEO_BaiGiang_TOAN10_LMS_C7_Bai19.mp4",
-  "url": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN10_LMS_C7_Bai19.mp4",
-  "srt": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN10_LMS_C7_Bai19.srt",
-  "srt_vtt": "mon/toan/video_bai_giang/lop10/VIDEO_BaiGiang_TOAN10_LMS_C7_Bai19.vtt",
-  "pptx": "",
-  "phut": 2,
-  "ngay": "26/12/2026"
- },
- {
-  "khoi": 10,
   "phan": "LMS_C7_Bai20",
   "ten": "CHƯƠNG VII. PHƯƠNG PHÁP TỌA ĐỘ TRONG MẶT PHẲNG – TOÁN 10 – TÓM TẮT LÝ THUYẾT BÀI 20. VỊ TRÍ TƯƠNG ĐỐI GIỮA HAI ĐƯỜNG THẲNG. GÓC VÀ KHOẢNG CÁCH",
   "file": "VIDEO_BaiGiang_TOAN10_LMS_C7_Bai20.mp4",
@@ -583,6 +571,18 @@
   "url": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN12_LMS_C4_Bai12.mp4",
   "srt": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN12_LMS_C4_Bai12.srt",
   "srt_vtt": "mon/toan/video_bai_giang/lop12/VIDEO_BaiGiang_TOAN12_LMS_C4_Bai12.vtt",
+  "pptx": "",
+  "phut": 3,
+  "ngay": "28/12/2026"
+ },
+ {
+  "khoi": 10,
+  "phan": "LMS_C7_Bai19",
+  "ten": "CHƯƠNG VII. PHƯƠNG PHÁP TỌA ĐỘ TRONG MẶT PHẲNG – TOÁN 10 – TÓM TẮT LÝ THUYẾT BÀI 19. PHƯƠNG TRÌNH ĐƯỜNG THẲNG",
+  "file": "VIDEO_BaiGiang_TOAN10_LMS_C7_Bai19.mp4",
+  "url": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN10_LMS_C7_Bai19.mp4",
+  "srt": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN10_LMS_C7_Bai19.srt",
+  "srt_vtt": "mon/toan/video_bai_giang/lop10/VIDEO_BaiGiang_TOAN10_LMS_C7_Bai19.vtt",
   "pptx": "",
   "phut": 3,
   "ngay": "28/12/2026"

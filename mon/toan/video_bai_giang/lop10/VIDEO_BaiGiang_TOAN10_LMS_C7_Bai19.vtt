@@ -13,49 +13,89 @@ Chào các em.
 Bài mười chín tìm hiểu vectơ pháp tuyến, vectơ chỉ phương, phương trình tổng quát và phương trình tham số của đường thẳng.
 
 4
-00:00:19.395 --> 00:00:27.969
-Vectơ en khác vectơ không, có giá vuông góc với đường thẳng, gọi là một vectơ pháp tuyến của đường thẳng.
+00:00:19.395 --> 00:00:21.379
+Một.
 
 5
-00:00:28.819 --> 00:00:40.030
-Đường thẳng đi qua một điểm và có vectơ pháp tuyến cho trước: lấy tọa độ vectơ pháp tuyến nhân với hiệu tọa độ tương ứng, cộng lại và cho bằng không.
+00:00:21.729 --> 00:00:24.189
+Phương trình tổng quát.
 
 6
-00:00:40.880 --> 00:00:50.550
-Phương trình tổng quát của đường thẳng có dạng a ích cộng bê i cộng xê bằng không, và vectơ pháp tuyến có tọa độ a, bê.
+00:00:24.539 --> 00:00:33.240
+Vectơ en khác vectơ không, có giá vuông góc với đường thẳng đen-ta, là một vectơ pháp tuyến của đen-ta.
 
 7
-00:00:52.900 --> 00:01:01.240
-Vectơ u khác vectơ không, có giá song song hoặc trùng với đường thẳng, gọi là một vectơ chỉ phương.
+00:00:34.090 --> 00:00:48.205
+Đường thẳng qua điểm em không có tọa độ ích không, y không, có vectơ pháp tuyến en bằng a, bê, có phương trình: a nhân ích trừ ích không, cộng bê nhân y trừ y không, bằng không.
 
 8
-00:01:02.090 --> 00:01:12.785
-Phương trình tham số: hoành độ bằng hoành độ điểm cộng tê nhân tọa độ thứ nhất của vectơ chỉ phương, tung độ tương tự với tọa độ thứ hai.
+00:00:49.055 --> 00:00:56.986
+Phương trình tổng quát: a ích cộng bê y cộng xê bằng không, với a bình cộng bê bình lớn hơn không.
 
 9
-00:01:15.135 --> 00:01:24.492
-Biết vectơ chỉ phương, ta đổi chỗ hai tọa độ và đổi dấu một tọa độ để được vectơ pháp tuyến, và ngược lại.
+00:00:57.336 --> 00:01:02.957
+Khi đó vectơ en bằng a, bê là một vectơ pháp tuyến.
 
 10
-00:01:25.342 --> 00:01:32.068
-Đường thẳng đi qua hai điểm a và bê nhận vectơ a bê làm vectơ chỉ phương.
+00:01:05.307 --> 00:01:07.290
+Hai.
 
 11
-00:01:34.418 --> 00:01:40.856
-Vectơ pháp tuyến lấy hệ số của ích và i, không lấy số hạng tự do.
+00:01:07.640 --> 00:01:10.248
+Phương trình tham số.
 
 12
-00:01:41.206 --> 00:01:45.215
-Vectơ chỉ phương lấy hệ số của tê.
+00:01:10.598 --> 00:01:19.906
+Vectơ u khác vectơ không, có giá song song hoặc trùng với đường thẳng đen-ta, là một vectơ chỉ phương của đen-ta.
 
 13
-00:01:46.065 --> 00:01:56.224
-Đừng nhầm hai loại vectơ: vectơ pháp tuyến vuông góc, vectơ chỉ phương song song với đường thẳng, nên tích vô hướng của chúng bằng không.
+00:01:20.756 --> 00:01:29.510
+Đường thẳng qua điểm em không có tọa độ ích không, y không, có vectơ chỉ phương u bằng u một, u hai.
 
 14
-00:01:58.574 --> 00:02:02.674
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:29.860 --> 00:01:39.224
+Phương trình tham số là: ích bằng ích không cộng u một tê, y bằng y không cộng u hai tê, với tê thuộc tập số thực.
 
 15
-00:02:03.024 --> 00:02:10.397
+00:01:41.574 --> 00:01:43.556
+Ba.
+
+16
+00:01:43.906 --> 00:01:48.682
+Liên hệ giữa hai vectơ, đường thẳng qua hai điểm.
+
+17
+00:01:49.032 --> 00:01:59.921
+Nếu vectơ u bằng u một, u hai là vectơ chỉ phương thì vectơ en bằng u hai, trừ u một là một vectơ pháp tuyến, và ngược lại.
+
+18
+00:02:00.771 --> 00:02:07.227
+Đường thẳng qua hai điểm a và bê nhận vectơ a bê làm vectơ chỉ phương.
+
+19
+00:02:09.577 --> 00:02:13.002
+Ghi nhớ và sai lầm thường gặp.
+
+20
+00:02:13.352 --> 00:02:20.025
+Vectơ pháp tuyến lấy hệ số của ích và y, không lấy hệ số tự do xê.
+
+21
+00:02:20.375 --> 00:02:24.384
+Vectơ chỉ phương lấy hệ số của tê.
+
+22
+00:02:25.234 --> 00:02:32.550
+Đừng nhầm hai loại vectơ: vectơ en vuông góc, vectơ u song song với đường thẳng.
+
+23
+00:02:32.900 --> 00:02:37.584
+Tích vô hướng vectơ en nhân vectơ u bằng không.
+
+24
+00:02:39.934 --> 00:02:44.034
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+25
+00:02:44.384 --> 00:02:51.757
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
