@@ -5842,6 +5842,20 @@ window.HOC_LIEU = [
 "tenMon": "Toán",
 "loai": "khbd",
 "khoi": 10,
+"ten": "HDTN Hinh Hoc (tiết 103-104)",
+"file": "KHBD_TOAN10_HDTN_HinhHoc_T103-104.docx",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_HDTN_HinhHoc_T103-104.docx",
+"kb": 912,
+"ngay": "2026-12-29",
+"nhom": "toan|10|hdtn|HinhHoc",
+"bai": "HDTN Hinh Hoc (tiết 103-104)",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 10,
 "ten": "Hoạt động trải nghiệm: Mạng xã hội – lợi và hại",
 "file": "KHBD_TOAN10_HDTN_MangXaHoi_T53-54.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_HDTN_MangXaHoi_T53-54.docx",
@@ -6479,6 +6493,20 @@ window.HOC_LIEU = [
 "ngay": "2026-12-22",
 "nhom": "toan|10|cd|3",
 "bai": "Chuyên đề – Bài 3. Phương pháp quy nạp toán học",
+"nhan": "hoà nhập"
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 10,
+"ten": "HDTN Hinh Hoc (tiết 103-104) (hoà nhập)",
+"file": "KHBD_TOAN10_HDTN_HinhHoc_T103-104_HoaNhap.docx",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_HDTN_HinhHoc_T103-104_HoaNhap.docx",
+"kb": 916,
+"ngay": "2026-12-29",
+"nhom": "toan|10|hdtn|HinhHoc",
+"bai": "HDTN Hinh Hoc (tiết 103-104)",
 "nhan": "hoà nhập"
 },
 {
@@ -7165,6 +7193,20 @@ window.HOC_LIEU = [
 "ngay": "2026-12-22",
 "nhom": "toan|10|cd|3",
 "bai": "Chuyên đề – Bài 3. Phương pháp quy nạp toán học",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 10,
+"ten": "Sơ đồ tư duy – HDTN Hinh Hoc (tiết 103-104)",
+"file": "SoDoTuDuy_TOAN10_HDTN_HinhHoc_T103-104.png",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/SoDoTuDuy/SoDoTuDuy_TOAN10_HDTN_HinhHoc_T103-104.png",
+"kb": 348,
+"ngay": "2026-12-29",
+"nhom": "toan|10|hdtn|HinhHoc",
+"bai": "HDTN Hinh Hoc (tiết 103-104)",
 "nhan": ""
 },
 {

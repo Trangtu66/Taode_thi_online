@@ -327,6 +327,7 @@ window.DANH_SACH_BAI = [
   { khoi: 10, nhom: "Toán 10", ten: "LMS Chương IX. Tính xác suất theo định nghĩa cổ điển – Bài 26", ma: "LMS Chương IX. Tính xác suất theo định nghĩa cổ điển – Toán 10 – Bài 26. Biến cố và định nghĩa cổ điển của xác suất", link: "lms_c9_t10_c1.html" },
   { khoi: 10, nhom: "Toán 10", ten: "LMS Chương IX. Tính xác suất theo định nghĩa cổ điển – Bài 27", ma: "LMS Chương IX. Tính xác suất theo định nghĩa cổ điển – Toán 10 – Bài 27. Thực hành tính xác suất theo định nghĩa cổ điển", link: "lms_c9_t10_c2.html" },
   { khoi: 10, nhom: "Toán 10", ten: "LMS Chương IX. Tính xác suất theo định nghĩa cổ điển – Bài kiểm tra", ma: "LMS Chương IX. Tính xác suất theo định nghĩa cổ điển – Toán 10 – Bài khảo sát cuối chương", link: "lms_c9_t10_kt.html" },
+  { khoi: 10, nhom: "Toán 10", ten: "HĐTN. Một số nội dung cho hoạt động trải nghiệm hình học", ma: "Củng cố – HĐTN. Trải nghiệm hình học (Toán 10)", link: "cc_hinhhoc_t10.html" },
   { khoi: 11, nhom: "Toán 11", ten: "Bài 1. Giá trị lượng giác của góc lượng giác", ma: "Củng cố – Bài 1. Giá trị lượng giác của góc lượng giác (Toán 11)", link: "cc_bai1_t11.html" },
   { khoi: 11, nhom: "Toán 11", ten: "Bài 2. Công thức lượng giác", ma: "Củng cố – Bài 2. Công thức lượng giác (Toán 11)", link: "cc_bai2_t11.html" },
   { khoi: 11, nhom: "Toán 11", ten: "Bài 3. Hàm số lượng giác", ma: "Củng cố – Bài 3. Hàm số lượng giác (Toán 11)", link: "cc_bai3_t11.html" },
