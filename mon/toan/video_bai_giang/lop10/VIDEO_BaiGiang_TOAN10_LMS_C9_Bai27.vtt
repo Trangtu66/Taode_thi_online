@@ -13,65 +13,85 @@ Chào các em.
 Bài hai mươi bảy thực hành ba cách đếm để tính xác suất: sơ đồ hình cây, công thức tổ hợp và tính qua biến cố đối.
 
 4
-00:00:19.997 --> 00:00:27.079
-Khi phép thử gồm nhiều bước, như gieo đồng xu nhiều lần, ta vẽ sơ đồ hình cây.
+00:00:19.997 --> 00:00:21.979
+Một.
 
 5
-00:00:27.429 --> 00:00:31.993
-Mỗi đường đi từ gốc đến ngọn là một kết quả.
+00:00:22.329 --> 00:00:25.532
+Dùng sơ đồ hình cây, bảng.
 
 6
-00:00:32.843 --> 00:00:37.995
-Khi gieo hai con xúc xắc, ta lập bảng sáu hàng sáu cột.
+00:00:25.882 --> 00:00:36.159
+Phép thử gồm nhiều bước, như gieo đồng xu nhiều lần, sinh con: vẽ sơ đồ hình cây, mỗi nhánh từ gốc đến ngọn là một kết quả.
 
 7
-00:00:38.345 --> 00:00:44.403
-Biến cố tổng bằng bảy có sáu ô, nên xác suất là một phần sáu.
+00:00:37.009 --> 00:00:41.475
+Gieo hai con xúc xắc: lập bảng sáu nhân sáu.
 
 8
-00:00:46.753 --> 00:00:54.597
-Khi lấy ngẫu nhiên ca vật từ en vật, không gian mẫu có số phần tử bằng tổ hợp chập ca của en.
+00:00:41.825 --> 00:00:49.875
+Ví dụ biến cố tổng bằng bảy có sáu ô, nên pê bằng sáu phần ba mươi sáu, bằng một phần sáu.
 
 9
-00:00:54.947 --> 00:00:59.805
-Số kết quả thuận lợi đếm bằng quy tắc nhân các tổ hợp.
+00:00:52.225 --> 00:00:54.208
+Hai.
 
 10
-00:01:00.655 --> 00:01:06.394
-Chẳng hạn, hộp có bốn bi đỏ và sáu bi xanh, lấy hai bi.
+00:00:54.558 --> 00:00:56.828
+Dùng tổ hợp.
 
 11
-00:01:06.744 --> 00:01:13.214
-Xác suất lấy được hai bi đỏ là sáu phần bốn mươi lăm, tức hai phần mười lăm.
+00:00:57.178 --> 00:01:04.528
+Lấy ngẫu nhiên ca vật từ en vật, không xếp thứ tự: en của ô-mê-ga bằng xê en ca.
 
 12
-00:01:15.564 --> 00:01:23.027
-Với biến cố có chữ ít nhất, ta tính xác suất biến cố đối trước, rồi lấy một trừ đi.
+00:01:04.878 --> 00:01:09.208
+Đếm en của a bằng quy tắc nhân các tổ hợp.
 
 13
-00:01:23.877 --> 00:01:32.745
-Chẳng hạn, gieo đồng xu ba lần, xác suất có ít nhất một mặt ngửa bằng một trừ một phần tám, tức bảy phần tám.
+00:01:10.058 --> 00:01:15.560
+Ví dụ: hộp có bốn bi đỏ, sáu bi xanh, lấy hai bi.
 
 14
-00:01:35.095 --> 00:01:39.751
-Phải đếm không gian mẫu và biến cố theo cùng một cách.
+00:01:15.910 --> 00:01:24.810
+Xác suất được hai bi đỏ bằng xê bốn hai chia cho xê mười hai, bằng sáu phần bốn mươi lăm, bằng hai phần mười lăm.
 
 15
-00:01:40.101 --> 00:01:45.078
-Không gian mẫu dùng tổ hợp thì biến cố cũng dùng tổ hợp.
+00:01:27.160 --> 00:01:29.138
+Ba.
 
 16
-00:01:45.928 --> 00:01:51.052
-Luôn kiểm tra lại: xác suất phải nằm từ không đến một.
+00:01:29.488 --> 00:01:31.999
+Dùng biến cố đối.
 
 17
-00:01:51.402 --> 00:01:55.705
-Nếu ra số lớn hơn một là đã đếm sai.
+00:01:32.349 --> 00:01:40.749
+Biến cố có chữ ít nhất: tính pê của a gạch trước, rồi lấy pê của a bằng một trừ pê của a gạch.
 
 18
-00:01:58.055 --> 00:02:02.155
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:41.599 --> 00:01:50.642
+Ví dụ: gieo đồng xu ba lần, xác suất có ít nhất một mặt ngửa bằng một trừ một phần tám, bằng bảy phần tám.
 
 19
-00:02:02.505 --> 00:02:09.878
+00:01:52.992 --> 00:01:56.417
+Ghi nhớ và sai lầm thường gặp.
+
+20
+00:01:56.767 --> 00:02:06.382
+Dùng cùng một cách đếm cho cả en của ô-mê-ga và en của a: không gian mẫu dùng tổ hợp thì biến cố cũng dùng tổ hợp.
+
+21
+00:02:07.232 --> 00:02:12.618
+Kiểm tra kết quả: xác suất phải thuộc đoạn từ không đến một.
+
+22
+00:02:12.968 --> 00:02:17.270
+Nếu ra số lớn hơn một là đã đếm sai.
+
+23
+00:02:19.620 --> 00:02:23.720
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+24
+00:02:24.070 --> 00:02:31.444
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
