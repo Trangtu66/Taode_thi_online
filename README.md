@@ -3933,6 +3933,53 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai29_t11.html>
 
+### Toán 11 – Bài 30. Công thức nhân xác suất cho hai biến cố độc lập *(Tiết 89–90)*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>BÀI 30<br/>Công thức nhân<br/>xác suất"]:::root
+    G --> A["① Hai biến cố độc lập"]:::n1
+    G --> B["② Công thức nhân"]:::n2
+    G --> C["③ Sơ đồ hình cây"]:::n3
+    G --> D["④ Vận dụng"]:::n4
+
+    A --> A1["★ A xảy ra hay không không ảnh hưởng P(B)"]:::l1
+    A --> A2["Hai môn thi đấu, hai hộp, hai túi"]:::l1
+    A --> A3["Có hoàn lại: độc lập"]:::l1
+    A --> A4["A, B độc lập ⇒ Ā, B̄ … độc lập"]:::l1
+
+    B --> B1["★ A, B độc lập ⇒ P(AB) = P(A)·P(B)"]:::l2
+    B --> B2["Chú ý: P(AB) ≠ P(A)P(B) ⇒ không độc lập"]:::l2
+    B --> B3["Xung khắc (P > 0) ⇒ không độc lập"]:::l2
+    B --> B4["Kết hợp công thức cộng, biến cố đối"]:::l2
+
+    C --> C1["★ Nhân theo nhánh"]:::l3
+    C --> C2["P(AB̄), P(ĀB), P(ĀB̄)"]:::l3
+    C --> C3["“Ít nhất một” = 1 − P(ĀB̄)"]:::l3
+    C --> C4["Hạt giống nảy mầm"]:::l3
+
+    D --> D1["Dây an toàn và tử vong"]:::l4
+    D --> D2["Thuốc lá và viêm phổi"]:::l4
+    D --> D3["Mã OTP: 10⁻⁶ – không cung cấp mã"]:::l4
+    D --> D4["Thắng liên tiếp: xác suất rất nhỏ"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai30_t11.html>
+
+
 
 
 
