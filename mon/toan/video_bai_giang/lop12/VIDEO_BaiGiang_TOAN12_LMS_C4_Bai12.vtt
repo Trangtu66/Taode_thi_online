@@ -13,53 +13,101 @@ Chào các em.
 Bài mười hai trình bày định nghĩa tích phân qua nguyên hàm, ý nghĩa hình học, các tính chất và một ứng dụng trong vật lí.
 
 4
-00:00:19.130 --> 00:00:26.994
-Tích phân từ a đến bê của hàm số ép bằng hiệu giá trị của một nguyên hàm tại bê và tại a.
+00:00:19.130 --> 00:00:21.107
+Một.
 
 5
-00:00:27.844 --> 00:00:36.771
-Khi hàm số không âm, tích phân chính là diện tích hình thang cong giới hạn bởi đồ thị, trục hoành và hai đường thẳng đứng.
+00:00:21.457 --> 00:00:24.795
+Định nghĩa và ý nghĩa hình học.
 
 6
-00:00:39.121 --> 00:00:43.309
-Tích phân có hai cận bằng nhau thì bằng không.
+00:00:25.145 --> 00:00:32.961
+Cho hàm số ép nhỏ liên tục trên đoạn từ a đến bê, ép lớn là một nguyên hàm của ép nhỏ.
 
 7
-00:00:43.659 --> 00:00:47.727
-Đổi chỗ hai cận thì tích phân đổi dấu.
+00:00:33.311 --> 00:00:43.242
+Tích phân từ a đến bê của ép nhỏ ích đê ích bằng ép lớn ích lấy cận từ a đến bê, bằng ép lớn bê trừ ép lớn a.
 
 8
-00:00:48.077 --> 00:00:52.030
-Hằng số được đưa ra ngoài dấu tích phân.
+00:00:44.092 --> 00:00:53.897
+Nếu ép nhỏ ích lớn hơn hoặc bằng không trên đoạn từ a đến bê, thì tích phân từ a đến bê của ép nhỏ ích đê ích là diện tích.
 
 9
-00:00:52.880 --> 00:00:56.746
-Tích phân của tổng bằng tổng các tích phân.
+00:00:54.247 --> 00:01:02.881
+Đó là diện tích hình thang cong giới hạn bởi đồ thị, trục ô ích và hai đường thẳng ích bằng a, ích bằng bê.
 
 10
-00:00:57.096 --> 00:01:02.569
-Tích phân trên một đoạn bằng tổng tích phân trên các đoạn nhỏ ghép lại.
+00:01:05.231 --> 00:01:07.213
+Hai.
 
 11
-00:01:04.919 --> 00:01:12.354
-Nếu biết vận tốc theo thời gian, quãng đường đi được bằng tích phân của vận tốc trong khoảng thời gian đó.
+00:01:07.563 --> 00:01:10.313
+Tính chất của tích phân.
 
 12
-00:01:13.204 --> 00:01:21.545
-Ví dụ, ô tô phanh với vận tốc hai mươi trừ năm tê, dừng sau bốn giây và còn đi thêm bốn mươi mét.
+00:01:10.663 --> 00:01:15.406
+Tích phân từ a đến a của ép nhỏ ích bằng không.
 
 13
-00:01:23.895 --> 00:01:30.921
-Tích phân là một con số, không có hằng số xê, và không phụ thuộc vào tên biến.
+00:01:15.756 --> 00:01:23.007
+Tích phân từ bê đến a của ép nhỏ ích bằng trừ tích phân từ a đến bê của ép nhỏ ích.
 
 14
-00:01:31.771 --> 00:01:38.062
-Khi thay cận, luôn lấy giá trị tại cận trên trừ giá trị tại cận dưới.
+00:01:23.357 --> 00:01:31.713
+Tích phân từ a đến bê của ca nhân ép nhỏ ích bằng ca nhân với tích phân từ a đến bê của ép nhỏ ích.
 
 15
-00:01:40.412 --> 00:01:44.512
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:32.563 --> 00:01:43.920
+Tích phân từ a đến bê của ép nhỏ ích cộng hoặc trừ gờ ích bằng tích phân từ a đến bê của ép nhỏ ích, cộng hoặc trừ tích phân từ a đến bê của gờ ích.
 
 16
-00:01:44.862 --> 00:01:52.236
+00:01:44.270 --> 00:01:54.290
+Tích phân từ a đến xê của ép nhỏ ích bằng tích phân từ a đến bê của ép nhỏ ích, cộng tích phân từ bê đến xê của ép nhỏ ích.
+
+17
+00:01:56.640 --> 00:01:58.618
+Ba.
+
+18
+00:01:58.968 --> 00:02:01.745
+Ứng dụng, tính quãng đường.
+
+19
+00:02:02.095 --> 00:02:05.870
+Vật chuyển động với vận tốc vê tê.
+
+20
+00:02:06.220 --> 00:02:15.155
+Quãng đường đi được từ thời điểm tê bằng a đến tê bằng bê là ét bằng tích phân từ a đến bê của vê tê đê tê.
+
+21
+00:02:16.005 --> 00:02:25.370
+Ví dụ: ô tô phanh với vận tốc vê tê bằng hai mươi trừ năm tê, đơn vị mét trên giây, dừng sau bốn giây.
+
+22
+00:02:25.720 --> 00:02:33.129
+Quãng đường đi thêm bằng tích phân từ không đến bốn của hai mươi trừ năm tê, bằng bốn mươi mét.
+
+23
+00:02:35.479 --> 00:02:38.904
+Ghi nhớ và sai lầm thường gặp.
+
+24
+00:02:39.254 --> 00:02:43.741
+Tích phân là một số, không có hằng số xê.
+
+25
+00:02:44.091 --> 00:02:54.859
+Kết quả không phụ thuộc vào kí hiệu biến: tích phân từ a đến bê của ép nhỏ ích đê ích bằng tích phân từ a đến bê của ép nhỏ tê đê tê.
+
+26
+00:02:55.709 --> 00:03:02.616
+Thay cận phải theo thứ tự cận trên trừ cận dưới: ép lớn bê trừ ép lớn a.
+
+27
+00:03:04.966 --> 00:03:09.066
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+28
+00:03:09.416 --> 00:03:16.790
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
