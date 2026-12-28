@@ -7550,6 +7550,20 @@ window.HOC_LIEU = [
 "tenMon": "Toán",
 "loai": "khbd",
 "khoi": 11,
+"ten": "Bài 30. Công thức nhân xác suất cho hai biến cố độc lập",
+"file": "KHBD_TOAN11_Bai30_CongThucNhanXacSuat_T89-90.docx",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_Bai30_CongThucNhanXacSuat_T89-90.docx",
+"kb": 1008,
+"ngay": "2026-12-28",
+"nhom": "toan|11|bai|30",
+"bai": "Bài 30. Công thức nhân xác suất cho hai biến cố độc lập",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
 "ten": "Bài 3. Hàm số lượng giác",
 "file": "KHBD_TOAN11_Bai3_HamSoLuongGiac_T6-7.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_Bai3_HamSoLuongGiac_T6-7.docx",
@@ -8285,6 +8299,20 @@ window.HOC_LIEU = [
 "ngay": "2026-12-22",
 "nhom": "toan|11|bai|2",
 "bai": "Bài 2. Công thức lượng giác",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
+"ten": "Sơ đồ tư duy – Bài 30. Công thức nhân xác suất cho hai biến cố độc lập",
+"file": "SoDoTuDuy_TOAN11_Bai30_CongThucNhanXacSuat_T89-90.png",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_Bai30_CongThucNhanXacSuat_T89-90.png",
+"kb": 365,
+"ngay": "2026-12-28",
+"nhom": "toan|11|bai|30",
+"bai": "Bài 30. Công thức nhân xác suất cho hai biến cố độc lập",
 "nhan": ""
 },
 {
