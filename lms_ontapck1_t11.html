@@ -228,12 +228,12 @@ function veChuong(c){
     : `<div class="chua-co">Video tóm tắt ${DVt} này đang được cập nhật. Em đọc phần tóm tắt lý thuyết bên dưới trước nhé.</div>`;
   const muc = c.muc.map((m, j)=>`<details class="muc" ${j===0?"open":""}><summary>${m.t}</summary><ul>${m.y.map(y=>`<li>${y}</li>`).join("")}</ul></details>`).join("");
   const th = thieu(c), khoa = chuaXemVD(c);
-  const oKhoa = phan => `<div class="khoa-vd" role="note"><b>🔒 ${phan} đang khoá</b>Em xem xong video ở Bước 1 (ít nhất 90%, không tua) thì phần này tự mở.</div>`;
-  return `${CANH_BAO ? `<div class="canh-bao nhay" role="alert" id="canh-bao">⚠ ${CANH_BAO}</div>` : ""}<h2 class="tieu">${CFG.donVi} ${c.la}. ${esc(c.ten)}</h2><p class="bai">${esc(c.bai)}</p>
+  const oKhoa = phan => `<div class="khoa-vd" role="note"><b>🔒 ${phan} đang khoá</b>Em hoàn thành phần nghe video tóm tắt kiến thức ở Bước 1 (nghe ít nhất 90%, không tua) thì phần này tự mở.</div>`;
+  return `${CANH_BAO ? `<div class="canh-bao nhay" role="alert" id="canh-bao">⚠ ${CANH_BAO}</div>` : khoa ? `<div class="canh-bao" role="note" id="canh-bao">⚠ Em cần hoàn thành phần nghe video tóm tắt kiến thức ở Bước 1 (nghe ít nhất 90%, không tua) mới được học phần tiếp theo: lý thuyết, bài tập và ${DVt} sau.</div>` : ""}<h2 class="tieu">${CFG.donVi} ${c.la}. ${esc(c.ten)}</h2><p class="bai">${esc(c.bai)}</p>
   <div class="kq-chuong ${th.length?"chua":"dat"}" role="status">${th.length ? `<b>Chưa hoàn thành</b><span>Em cần: ${th.join(", ")}.</span>` : `<b>✓ Hoàn thành</b><span>Em đã học xong chương này.</span>`}</div>
   <section class="the" aria-labelledby="h-vd"><h3 id="h-vd"><span class="buoc">Bước 1</span>Video tóm tắt lý thuyết
     <span class="trang-thai ${t.video?"ok":""}" id="tt-vd">${t.video?"✓ Đã xem":"Chưa xem"}</span></h3>${video}
-    ${khoa ? `<p class="chu-thich" id="vd-pt" style="font-weight:600">Em đã xem ${t.pt||0}% video – cần xem ít nhất 90% (đoạn tua qua không được tính) mới được học tiếp.</p>` : ""}</section>
+    ${khoa ? `<p class="chu-thich" id="vd-pt" style="font-weight:600">Em đã nghe ${t.pt||0}% video – cần hoàn thành phần nghe ít nhất 90% (đoạn tua qua không được tính) mới được học tiếp.</p>` : ""}</section>
   <section class="the" aria-labelledby="h-lt"><h3 id="h-lt"><span class="buoc">Bước 2</span>Tóm tắt lý thuyết
     <span class="trang-thai ${t.lt?"ok":""}" id="tt-lt">${t.lt?"✓ Đã đọc":"Chưa đọc"}</span></h3>${khoa ? oKhoa("Phần lý thuyết") : `${muc}
     <div class="ghinho"><b>Ghi nhớ – sai lầm thường gặp</b><ul>${c.chuy.map(x=>`<li>${x}</li>`).join("")}</ul></div>
@@ -279,11 +279,13 @@ function chanToi(id){   // trả về bài phải xem video trước khi tới i
 function hien(){
   let id = (location.hash || "#c1").slice(1);
   const chan = chanToi(id);
-  if(chan){ CANH_BAO = `Em phải học xong video ${CFG.donVi} ${chan.la} mới được sang phần tiếp theo. Em xem hết video bên dưới (ít nhất 90%) nhé.`; id = "c" + chan.so; history.replaceState(null, "", "#" + id); }
+  if(chan){ CANH_BAO = `Em chưa hoàn thành phần nghe video tóm tắt kiến thức ${CFG.donVi} ${chan.la} nên chưa được học phần tiếp theo. Em hãy nghe hết video bên dưới (ít nhất 90%, không tua) nhé.`; id = "c" + chan.so; history.replaceState(null, "", "#" + id); }
   const c = CHUONG.find(x=>"c"+x.so===id);
   const main = document.getElementById("noi-dung");
   main.innerHTML = c ? veChuong(c) : veKT();
-  veNav(c ? id : "kt"); tienDo(); toan(main); CANH_BAO = "";
+  veNav(c ? id : "kt"); tienDo(); toan(main);
+  if(CANH_BAO){ const cb = document.getElementById("canh-bao"); if(cb) setTimeout(()=> cb.scrollIntoView({behavior:"smooth", block:"center"}), 50); }
+  CANH_BAO = "";
   LS.set(KHOA_DANG, id);
   if(c){
     const t = td(c.so), vd = document.getElementById("vd");
@@ -312,9 +314,10 @@ function theoDoiXem(c, t, vd){
       if(t.xb[i] !== "1"){
         t.xb = t.xb.slice(0, i) + "1" + t.xb.slice(i + 1);
         t.pt = Math.floor((t.xb.split("1").length - 1) * 100 / n);
-        const vp = document.getElementById("vd-pt"); if(vp && !t.video) vp.textContent = `Em đã xem ${t.pt}% video – cần xem ít nhất 90% (đoạn tua qua không được tính) mới được học tiếp.`;
+        const vp = document.getElementById("vd-pt"); if(vp && !t.video) vp.textContent = `Em đã nghe ${t.pt}% video – cần hoàn thành phần nghe ít nhất 90% (đoạn tua qua không được tính) mới được học tiếp.`;
         if(t.pt >= 90 && !t.video){ t.video = true; const tt = document.getElementById("tt-vd"); if(tt){ tt.textContent = "✓ Đã xem"; tt.classList.add("ok"); } veNav("c" + c.so); tienDo();
-          if(vp){ vp.outerHTML = `<div class="mo-khoa" role="status">✓ Em đã xem xong video – phần lý thuyết và bài tập đã mở.<button class="nut" type="button" id="nut-mo">Học tiếp →</button></div>`; document.getElementById("nut-mo").onclick = ()=> hien(); } }
+          const cb = document.getElementById("canh-bao"); if(cb) cb.remove();
+          if(vp){ vp.outerHTML = `<div class="mo-khoa" role="status">✓ Em đã hoàn thành phần nghe video – phần lý thuyết và bài tập đã mở.<button class="nut" type="button" id="nut-mo">Học tiếp →</button></div>`; document.getElementById("nut-mo").onclick = ()=> hien(); } }
         if(Date.now() - lanLuu > 3000 || t.pt >= 90){ lanLuu = Date.now(); luu(); }
         guiXem(c, t);
       }
