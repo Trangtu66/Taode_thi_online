@@ -13,61 +13,93 @@ Chào các em.
 Bài hai mươi mốt hướng dẫn giải phương trình và bất phương trình mũ, lô-ga-rít cơ bản và đưa về cùng cơ số.
 
 4
-00:00:19.167 --> 00:00:28.036
-Phương trình a mũ ích bằng bê: khi bê dương, phương trình có nghiệm duy nhất ích bằng lô-ga-rít cơ số a của bê.
+00:00:19.167 --> 00:00:21.151
+Một.
 
 5
-00:00:28.386 --> 00:00:33.225
-Khi bê nhỏ hơn hoặc bằng không, phương trình vô nghiệm.
+00:00:21.501 --> 00:00:23.697
+Phương trình mũ.
 
 6
-00:00:34.075 --> 00:00:39.461
-Đưa hai vế về cùng cơ số rồi cho hai số mũ bằng nhau.
+00:00:24.047 --> 00:00:34.555
+Phương trình a mũ ích bằng bê, với a dương khác một: nếu bê dương, phương trình có nghiệm duy nhất ích bằng lô-ga-rít cơ số a của bê.
 
 7
-00:00:39.811 --> 00:00:47.540
-Ví dụ, hai mũ ích cộng một bằng tám, tức là ích cộng một bằng ba, nên ích bằng hai.
+00:00:34.905 --> 00:00:39.687
+Nếu bê nhỏ hơn hoặc bằng không, phương trình vô nghiệm.
 
 8
-00:00:49.890 --> 00:00:56.926
-Phương trình lô-ga-rít cơ số a của ích bằng bê luôn có nghiệm duy nhất ích bằng a mũ bê.
+00:00:40.537 --> 00:00:48.234
+Đưa về cùng cơ số: a mũ u ích bằng a mũ vê ích khi và chỉ khi u ích bằng vê ích.
 
 9
-00:00:57.776 --> 00:01:04.677
-Lô-ga-rít của u bằng lô-ga-rít của vê cùng cơ số khi u bằng vê và cùng dương.
+00:00:48.584 --> 00:00:57.484
+Ví dụ: hai mũ ích cộng một bằng tám, khi và chỉ khi ích cộng một bằng ba, khi và chỉ khi ích bằng hai.
 
 10
-00:01:05.027 --> 00:01:08.948
-Các em luôn đặt điều kiện trước khi giải.
+00:00:59.834 --> 00:01:01.816
+Hai.
 
 11
-00:01:11.298 --> 00:01:18.177
-Bất phương trình a mũ ích lớn hơn bê: nếu bê không dương thì mọi ích đều là nghiệm.
+00:01:02.166 --> 00:01:04.917
+Phương trình lôgarit.
 
 12
-00:01:18.527 --> 00:01:28.563
-Nếu bê dương, cơ số lớn hơn một thì ích lớn hơn lô-ga-rít cơ số a của bê, cơ số nhỏ hơn một thì ích nhỏ hơn.
+00:01:05.267 --> 00:01:14.310
+Phương trình lô-ga-rít cơ số a của ích bằng bê, với a dương khác một, luôn có nghiệm duy nhất ích bằng a mũ bê.
 
 13
-00:01:29.413 --> 00:01:37.960
-Bất phương trình lô-ga-rít cơ số a của ích lớn hơn bê: cơ số lớn hơn một thì ích lớn hơn a mũ bê.
+00:01:15.160 --> 00:01:24.578
+Lô-ga-rít cơ số a của u ích bằng lô-ga-rít cơ số a của vê ích khi và chỉ khi u ích bằng vê ích và lớn hơn không.
 
 14
-00:01:38.310 --> 00:01:44.424
-Cơ số nhỏ hơn một thì ích lớn hơn không và nhỏ hơn a mũ bê.
+00:01:24.928 --> 00:01:28.381
+Luôn đặt điều kiện trước khi giải.
 
 15
-00:01:46.774 --> 00:01:52.832
-Khi cơ số nhỏ hơn một, bỏ cơ số thì phải đổi chiều bất phương trình.
+00:01:30.731 --> 00:01:32.713
+Ba.
 
 16
-00:01:53.682 --> 00:02:02.603
-Với bất phương trình lô-ga-rít, đừng quên điều kiện biểu thức dưới dấu lô-ga-rít dương, rồi giao với kết quả mới ra tập nghiệm.
+00:01:33.063 --> 00:01:36.782
+Bất phương trình mũ và lôgarit.
 
 17
-00:02:04.953 --> 00:02:09.053
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:37.132 --> 00:01:44.714
+Bất phương trình a mũ ích lớn hơn bê: nếu bê nhỏ hơn hoặc bằng không thì mọi ích đều là nghiệm.
 
 18
-00:02:09.403 --> 00:02:16.777
+00:01:45.064 --> 00:01:52.317
+Nếu bê dương: với a lớn hơn một thì ích lớn hơn lô-ga-rít cơ số a của bê.
+
+19
+00:01:52.667 --> 00:01:59.828
+Với a lớn hơn không và nhỏ hơn một thì ích nhỏ hơn lô-ga-rít cơ số a của bê.
+
+20
+00:02:00.678 --> 00:02:09.253
+Bất phương trình lô-ga-rít cơ số a của ích lớn hơn bê: với a lớn hơn một thì ích lớn hơn a mũ bê.
+
+21
+00:02:09.603 --> 00:02:16.841
+Với a lớn hơn không và nhỏ hơn một thì ích lớn hơn không và nhỏ hơn a mũ bê.
+
+22
+00:02:19.191 --> 00:02:22.616
+Ghi nhớ và sai lầm thường gặp.
+
+23
+00:02:22.966 --> 00:02:35.501
+Cơ số a lớn hơn không và nhỏ hơn một thì bất phương trình đổi chiều khi bỏ cơ số: một phần hai mũ ích lớn hơn một phần hai mũ ba khi và chỉ khi ích nhỏ hơn ba.
+
+24
+00:02:36.351 --> 00:02:44.239
+Bất phương trình lô-ga-rít phải kèm điều kiện biểu thức dưới dấu lô-ga-rít dương, rồi mới kết luận tập nghiệm.
+
+25
+00:02:46.589 --> 00:02:50.689
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+26
+00:02:51.039 --> 00:02:58.412
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
