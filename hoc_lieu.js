@@ -5482,7 +5482,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_Bai23_QuyTacDem_T83-85.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_Bai23_QuyTacDem_T83-85.docx",
 "kb": 1146,
-"ngay": "2026-12-21",
+"ngay": "2026-12-28",
 "nhom": "toan|10|bai|23",
 "bai": "Bài 23. Quy tắc đếm",
 "nhan": ""
@@ -5524,7 +5524,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_Bai26_BienCoXacSuat_T93-94.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_Bai26_BienCoXacSuat_T93-94.docx",
 "kb": 902,
-"ngay": "2026-12-21",
+"ngay": "2026-12-28",
 "nhom": "toan|10|bai|26",
 "bai": "Bài 26. Biến cố và định nghĩa cổ điển của xác suất",
 "nhan": ""
@@ -5915,8 +5915,8 @@ window.HOC_LIEU = [
 "ten": "Ôn tập cuối học kì I",
 "file": "KHBD_TOAN10_OnTapCuoiKi1_T47-48.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_OnTapCuoiKi1_T47-48.docx",
-"kb": 473,
-"ngay": "2026-12-23",
+"kb": 465,
+"ngay": "2026-12-28",
 "nhom": "toan|10|otck|1",
 "bai": "Ôn tập cuối học kì I",
 "nhan": ""
@@ -6154,7 +6154,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_Bai23_QuyTacDem_T83-85_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_Bai23_QuyTacDem_T83-85_HoaNhap.docx",
 "kb": 1149,
-"ngay": "2026-12-21",
+"ngay": "2026-12-28",
 "nhom": "toan|10|bai|23",
 "bai": "Bài 23. Quy tắc đếm",
 "nhan": "hoà nhập"
@@ -6196,7 +6196,7 @@ window.HOC_LIEU = [
 "file": "KHBD_TOAN10_Bai26_BienCoXacSuat_T93-94_HoaNhap.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_Bai26_BienCoXacSuat_T93-94_HoaNhap.docx",
 "kb": 906,
-"ngay": "2026-12-21",
+"ngay": "2026-12-28",
 "nhom": "toan|10|bai|26",
 "bai": "Bài 26. Biến cố và định nghĩa cổ điển của xác suất",
 "nhan": "hoà nhập"
@@ -7494,6 +7494,20 @@ window.HOC_LIEU = [
 "tenMon": "Toán",
 "loai": "khbd",
 "khoi": 11,
+"ten": "Bài 27. Thể tích",
+"file": "KHBD_TOAN11_Bai27_TheTich_T77-78.docx",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_Bai27_TheTich_T77-78.docx",
+"kb": 1126,
+"ngay": "2026-12-28",
+"nhom": "toan|11|bai|27",
+"bai": "Bài 27. Thể tích",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
 "ten": "Bài 2. Công thức lượng giác",
 "file": "KHBD_TOAN11_Bai2_CongThucLuongGiac_T4-5.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_Bai2_CongThucLuongGiac_T4-5.docx",
@@ -8173,6 +8187,20 @@ window.HOC_LIEU = [
 "ngay": "2026-12-22",
 "nhom": "toan|11|bai|26",
 "bai": "Bài 26. Khoảng cách",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
+"ten": "Sơ đồ tư duy – Bài 27. Thể tích",
+"file": "SoDoTuDuy_TOAN11_Bai27_TheTich_T77-78.png",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_Bai27_TheTich_T77-78.png",
+"kb": 340,
+"ngay": "2026-12-28",
+"nhom": "toan|11|bai|27",
+"bai": "Bài 27. Thể tích",
 "nhan": ""
 },
 {
@@ -9735,10 +9763,10 @@ window.HOC_LIEU = [
 "loai": "khbd",
 "khoi": 12,
 "ten": "Ôn tập cuối học kì I (hoà nhập)",
-"file": "KHBD_TOAN12_OnTapCuoiKi2_T100-101_HoaNhap.docx",
-"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_OnTapCuoiKi2_T100-101_HoaNhap.docx",
-"kb": 518,
-"ngay": "2026-12-22",
+"file": "KHBD_TOAN12_OnTapCuoiKi1_T46-47_HoaNhap.docx",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop12/HoaNhap/KHBD_TOAN12_OnTapCuoiKi1_T46-47_HoaNhap.docx",
+"kb": 509,
+"ngay": "2026-12-28",
 "nhom": "toan|12|otck|1",
 "bai": "Ôn tập cuối học kì I",
 "nhan": "hoà nhập"
