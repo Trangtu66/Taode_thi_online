@@ -13,53 +13,93 @@ Chào các em.
 Bài hai mươi xét vị trí tương đối của hai đường thẳng, công thức tính góc giữa hai đường thẳng và khoảng cách từ một điểm đến một đường thẳng.
 
 4
-00:00:20.215 --> 00:00:24.049
-Giải hệ gồm hai phương trình đường thẳng.
+00:00:20.215 --> 00:00:22.197
+Một.
 
 5
-00:00:24.399 --> 00:00:32.155
-Hệ có một nghiệm thì hai đường cắt nhau, vô nghiệm thì song song, vô số nghiệm thì trùng nhau.
+00:00:22.547 --> 00:00:25.154
+Vị trí tương đối.
 
 6
-00:00:33.005 --> 00:00:41.671
-Cách nhanh: hai vectơ pháp tuyến không cùng phương thì hai đường thẳng cắt nhau, cùng phương thì song song hoặc trùng nhau.
+00:00:25.504 --> 00:00:32.294
+Số giao điểm của đen-ta một và đen-ta hai là số nghiệm của hệ hai phương trình.
 
 7
-00:00:44.021 --> 00:00:52.979
-Cô sin góc giữa hai đường thẳng bằng giá trị tuyệt đối tích vô hướng hai vectơ pháp tuyến, chia cho tích độ dài của chúng.
+00:00:32.644 --> 00:00:36.946
+Hệ có một nghiệm thì hai đường thẳng cắt nhau.
 
 8
-00:00:53.829 --> 00:00:58.219
-Góc giữa hai đường thẳng không vượt quá chín mươi độ.
+00:00:37.296 --> 00:00:40.574
+Hệ vô nghiệm thì song song.
 
 9
-00:00:58.569 --> 00:01:04.158
-Hai đường thẳng vuông góc khi tích vô hướng hai vectơ pháp tuyến bằng không.
+00:00:40.924 --> 00:00:44.699
+Hệ có vô số nghiệm thì trùng nhau.
 
 10
-00:01:06.508 --> 00:01:16.398
-Khoảng cách từ một điểm đến đường thẳng bằng giá trị tuyệt đối của vế trái khi thay tọa độ điểm vào, chia cho căn của a bình cộng bê bình.
+00:00:45.549 --> 00:00:52.537
+Cách nhanh: vectơ en một và en hai không cùng phương thì hai đường thẳng cắt nhau.
 
 11
-00:01:17.248 --> 00:01:24.111
-Công thức giúp tính đoạn dây hay đường ống ngắn nhất nối từ một điểm ra một con đường thẳng.
+00:00:52.887 --> 00:00:56.606
+Cùng phương thì song song hoặc trùng nhau.
 
 12
-00:01:26.461 --> 00:01:31.145
-Công thức góc có dấu giá trị tuyệt đối ở tử số.
+00:00:58.956 --> 00:01:00.940
+Hai.
 
 13
-00:01:31.495 --> 00:01:36.560
-Nếu ra cô sin âm là đã quên dấu giá trị tuyệt đối.
+00:01:01.290 --> 00:01:04.218
+Góc giữa hai đường thẳng.
 
 14
-00:01:37.410 --> 00:01:43.848
-Muốn tính khoảng cách, phải đưa phương trình đường thẳng về dạng tổng quát trước khi thay số.
+00:01:04.568 --> 00:01:15.694
+Cô sin góc giữa đen-ta một và đen-ta hai bằng giá trị tuyệt đối của tích vô hướng en một nhân en hai, chia cho độ dài en một nhân độ dài en hai.
 
 15
-00:01:46.198 --> 00:01:50.298
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:16.544 --> 00:01:21.811
+Góc giữa hai đường thẳng thuộc đoạn từ không độ đến chín mươi độ.
 
 16
-00:01:50.648 --> 00:01:58.022
+00:01:22.161 --> 00:01:29.804
+Đen-ta một vuông góc với đen-ta hai khi và chỉ khi tích vô hướng en một nhân en hai bằng không.
+
+17
+00:01:32.154 --> 00:01:34.132
+Ba.
+
+18
+00:01:34.482 --> 00:01:38.114
+Khoảng cách từ một điểm đến đường thẳng.
+
+19
+00:01:38.464 --> 00:01:49.120
+Khoảng cách từ điểm em không đến đường thẳng đen-ta bằng giá trị tuyệt đối của a ích không cộng bê y không cộng xê, chia cho căn của a bình cộng bê bình.
+
+20
+00:01:49.970 --> 00:01:56.698
+Ứng dụng: tính đoạn dây, đường ống ngắn nhất nối một điểm ra một con đường thẳng.
+
+21
+00:01:59.048 --> 00:02:02.473
+Ghi nhớ và sai lầm thường gặp.
+
+22
+00:02:02.823 --> 00:02:07.010
+Công thức góc có giá trị tuyệt đối ở tử.
+
+23
+00:02:07.360 --> 00:02:13.322
+Nếu tính được cô sin nhỏ hơn không là đã quên dấu giá trị tuyệt đối.
+
+24
+00:02:14.172 --> 00:02:22.076
+Tính khoảng cách: phải đưa phương trình về dạng tổng quát a ích cộng bê y cộng xê bằng không trước khi thay số.
+
+25
+00:02:24.426 --> 00:02:28.526
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+26
+00:02:28.876 --> 00:02:36.249
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
