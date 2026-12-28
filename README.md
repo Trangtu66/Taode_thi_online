@@ -4163,6 +4163,53 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai33_t11.html>
 
+### Toán 11 – Bài tập cuối Chương IX. Đạo hàm *(Tiết 98)*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>CHƯƠNG IX<br/>Đạo hàm"]:::root
+    G --> A["① Định nghĩa, ý nghĩa"]:::n1
+    G --> B["② Quy tắc tính"]:::n2
+    G --> C["③ Hàm sơ cấp"]:::n3
+    G --> D["④ Đạo hàm cấp hai"]:::n4
+
+    A --> A1["★ f′(x₀) = lim (f(x) − f(x₀))/(x − x₀)"]:::l1
+    A --> A2["Hệ số góc tiếp tuyến k = f′(x₀)"]:::l1
+    A --> A3["★ y − y₀ = f′(x₀)(x − x₀)"]:::l1
+    A --> A4["v(t) = s′(t)"]:::l1
+
+    B --> B1["★ (u ± v)′, (uv)′, (u/v)′"]:::l2
+    B --> B2["★ y′ₓ = y′ᵤ · u′ₓ"]:::l2
+    B --> B3["(xⁿ)′, (√x)′, (1/x)′"]:::l2
+    B --> B4["Bảng đạo hàm SGK tr.94"]:::l2
+
+    C --> C1["(sin u)′ = u′cos u; (cos u)′ = −u′sin u"]:::l3
+    C --> C2["(tan u)′, (cot u)′"]:::l3
+    C --> C3["(eᵘ)′ = eᵘu′; (aᵘ)′ = aᵘu′ln a"]:::l3
+    C --> C4["(ln u)′ = u′/u; (logₐu)′"]:::l3
+
+    D --> D1["★ y″ = (y′)′"]:::l4
+    D --> D2["★ a(t) = s″(t)"]:::l4
+    D --> D3["Vận tốc 0: vật đổi chiều"]:::l4
+    D --> D4["Tăng tốc khi v, a cùng dấu"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_chuong9_t11.html>
+
+
 
 
 
