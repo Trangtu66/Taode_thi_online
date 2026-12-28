@@ -4783,6 +4783,52 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_cd3bai11_t11.html>
 
+### Toán 11 – Chuyên đề 3, Bài 12. Bản vẽ kĩ thuật *(Tiết 31–33 (chuyên đề))*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>CĐ3 – BÀI 12<br/>Bản vẽ kĩ thuật"]:::root
+    G --> A["① Tiêu chuẩn bản vẽ"]:::n1
+    G --> B["② Nét vẽ – kích thước"]:::n2
+    G --> C["③ Nguyên tắc cơ bản"]:::n3
+    G --> D["④ Đọc và lập bản vẽ"]:::n4
+
+    A --> A1["Khổ giấy A0 – A4"]:::l1
+    A --> A2["★ Khung bản vẽ: trái 20 mm, còn lại 10 mm"]:::l1
+    A --> A3["Khung tên: góc dưới bên phải"]:::l1
+    A --> A4["Tỉ lệ; kích thước ghi là kích thước thực"]:::l1
+
+    B --> B1["Liền đậm: cạnh thấy"]:::l2
+    B --> B2["Đứt mảnh: cạnh khuất"]:::l2
+    B --> B3["Liền mảnh: kích thước, đường dóng"]:::l2
+    B --> B4["Gạch dài chấm mảnh: đường tâm"]:::l2
+
+    C --> C1["★ Phản chuyển: xác định duy nhất hình dạng"]:::l3
+    C --> C2["★ Đầy đủ: đủ mọi kích thước"]:::l3
+    C --> C3["2 – 3 hình chiếu là đủ với vật đơn giản"]:::l3
+
+    D --> D1["Đọc: khung tên → hình biểu diễn → kích thước → yêu cầu kĩ thuật"]:::l4
+    D --> D2["Lập: 6 bước"]:::l4
+    D --> D3["Phân tích khối → chọn hướng chiếu → vẽ"]:::l4
+    D --> D4["Vẽ trục đo → khung tên"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_cd3bai12_t11.html>
+
+
 
 
 ---
