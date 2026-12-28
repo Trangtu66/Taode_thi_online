@@ -13,57 +13,93 @@ Chào các em.
 Bài hai mươi bốn tìm hiểu ba cách đếm quan trọng: hoán vị, chỉnh hợp và tổ hợp, cùng cách nhận ra khi nào dùng công thức nào.
 
 4
-00:00:20.588 --> 00:00:27.549
-Mỗi cách sắp xếp thứ tự cả en phần tử gọi là một hoán vị của en phần tử đó.
+00:00:20.588 --> 00:00:22.570
+Một.
 
 5
-00:00:28.399 --> 00:00:35.981
-Số hoán vị của en phần tử bằng en giai thừa, là tích các số tự nhiên từ một đến en.
+00:00:22.920 --> 00:00:25.178
+Hoán vị.
 
 6
-00:00:36.331 --> 00:00:41.630
-Chẳng hạn, xếp bốn bạn vào bốn ghế có hai mươi bốn cách.
+00:00:25.528 --> 00:00:32.084
+Mỗi cách sắp xếp thứ tự en phần tử là một hoán vị của en phần tử đó.
 
 7
-00:00:43.980 --> 00:00:52.614
-Lấy ca phần tử từ en phần tử rồi xếp theo một thứ tự, mỗi kết quả gọi là một chỉnh hợp chập ca của en.
+00:00:32.934 --> 00:00:41.054
+Số hoán vị: pê en bằng en giai thừa, bằng en nhân en trừ một, nhân tiếp đến hai nhân một.
 
 8
-00:00:53.464 --> 00:01:00.397
-Số chỉnh hợp chập ca của en bằng en giai thừa chia cho giai thừa của en trừ ca.
+00:00:41.404 --> 00:00:48.193
+Ví dụ: xếp bốn bạn vào bốn ghế có bốn giai thừa, bằng hai mươi bốn cách.
 
 9
-00:01:01.247 --> 00:01:10.222
-Chẳng hạn, bầu một lớp trưởng và một lớp phó từ ba mươi bạn có ba mươi nhân hai mươi chín, bằng tám trăm bảy mươi cách.
+00:00:50.543 --> 00:00:52.525
+Hai.
 
 10
-00:01:12.572 --> 00:01:21.325
-Lấy ca phần tử từ en phần tử mà không quan tâm thứ tự, mỗi nhóm như vậy là một tổ hợp chập ca của en.
+00:00:52.875 --> 00:00:55.146
+Chỉnh hợp.
 
 11
-00:01:22.175 --> 00:01:30.367
-Số tổ hợp chập ca của en bằng en giai thừa chia cho tích ca giai thừa và giai thừa của en trừ ca.
+00:00:55.496 --> 00:01:06.210
+Lấy ca phần tử từ en phần tử, với ca từ một đến en, rồi xếp theo thứ tự: mỗi kết quả là một chỉnh hợp chập ca của en.
 
 12
-00:01:31.217 --> 00:01:41.705
-Hai tính chất cần nhớ: chọn ca phần tử cũng như chọn en trừ ca phần tử để bỏ lại; và công thức cộng tạo nên tam giác Pascal.
+00:01:07.060 --> 00:01:20.200
+Số chỉnh hợp chập ca của en, kí hiệu a en ca, bằng en nhân en trừ một, nhân tiếp đến en trừ ca cộng một, bằng en giai thừa chia cho en trừ ca, giai thừa.
 
 13
-00:01:44.055 --> 00:01:48.826
-Câu hỏi then chốt là có quan tâm thứ tự hay không.
+00:01:21.050 --> 00:01:31.733
+Ví dụ: bầu một lớp trưởng, một lớp phó từ ba mươi bạn có a ba mươi hai, bằng ba mươi nhân hai mươi chín, bằng tám trăm bảy mươi cách.
 
 14
-00:01:49.176 --> 00:01:56.464
-Có chức vụ, vị trí khác nhau thì dùng chỉnh hợp; chỉ chọn một nhóm thì dùng tổ hợp.
+00:01:34.083 --> 00:01:36.065
+Ba.
 
 15
-00:01:57.314 --> 00:02:06.301
-Với bài toán có chữ ít nhất, hoặc có cả nam và nữ, ta thường lấy tất cả các cách trừ đi các cách không thỏa mãn.
+00:01:36.415 --> 00:01:38.686
+Tổ hợp.
 
 16
-00:02:08.651 --> 00:02:12.751
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:39.036 --> 00:01:47.964
+Lấy ca phần tử từ en phần tử, không quan tâm thứ tự: mỗi tập con đó là một tổ hợp chập ca của en.
 
 17
-00:02:13.101 --> 00:02:20.474
+00:01:48.814 --> 00:02:00.814
+Số tổ hợp chập ca của en, kí hiệu xê en ca, bằng en giai thừa chia cho ca giai thừa nhân en trừ ca, giai thừa, với ca từ không đến en.
+
+18
+00:02:01.664 --> 00:02:06.373
+Tính chất: xê en ca bằng xê en, en trừ ca.
+
+19
+00:02:06.723 --> 00:02:13.395
+Xê en trừ một, ca trừ một cộng xê en trừ một, ca bằng xê en ca.
+
+20
+00:02:15.745 --> 00:02:19.170
+Ghi nhớ và sai lầm thường gặp.
+
+21
+00:02:19.520 --> 00:02:23.676
+Câu hỏi then chốt: có xếp thứ tự không?
+
+22
+00:02:24.026 --> 00:02:29.554
+Có, như chức vụ, vị trí, chữ số, thì dùng chỉnh hợp.
+
+23
+00:02:29.904 --> 00:02:34.531
+Không, như chọn nhóm, chọn đội, thì dùng tổ hợp.
+
+24
+00:02:35.381 --> 00:02:45.186
+Bài toán có chữ ít nhất, hoặc có cả cái này và cái kia: thường tính phần bù, bằng tất cả trừ các trường hợp không thỏa mãn.
+
+25
+00:02:47.536 --> 00:02:51.636
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+26
+00:02:51.986 --> 00:02:59.359
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
