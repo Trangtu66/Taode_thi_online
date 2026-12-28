@@ -13,69 +13,105 @@ Chào các em.
 Bài mười sáu tìm hiểu hàm số bậc hai, đồ thị là một đường parabol và sự biến thiên của hàm số.
 
 4
-00:00:18.650 --> 00:00:25.936
-Hàm số bậc hai có dạng y bằng a ích bình cộng bê ích cộng xê, với a khác không.
+00:00:18.650 --> 00:00:20.628
+Một.
 
 5
-00:00:26.286 --> 00:00:30.033
-Tập xác định là toàn bộ tập số thực.
+00:00:20.978 --> 00:00:24.141
+Khái niệm hàm số bậc hai.
 
 6
-00:00:30.883 --> 00:00:41.955
-Ví dụ, hàm số y bằng trừ hai ích bình cộng ích trừ một là hàm số bậc hai, với a bằng trừ hai, bê bằng một, xê bằng trừ một.
+00:00:24.491 --> 00:00:34.772
+Hàm số bậc hai có dạng y bằng a ích bình cộng bê ích cộng xê, với a, bê, xê là các số thực và a khác không.
 
 7
-00:00:44.305 --> 00:00:54.344
-Đồ thị hàm số bậc hai là một parabol có đỉnh i, hoành độ là trừ bê chia hai a, tung độ là trừ đen-ta chia bốn a.
+00:00:35.122 --> 00:00:38.547
+Tập xác định đê là tập số thực.
 
 8
-00:00:55.194 --> 00:01:00.112
-Trục đối xứng là đường thẳng ích bằng trừ bê chia hai a.
+00:00:39.397 --> 00:00:49.435
+Ví dụ: y bằng trừ hai ích bình cộng ích trừ một là hàm số bậc hai với a bằng trừ hai, bê bằng một, xê bằng trừ một.
 
 9
-00:01:00.462 --> 00:01:03.856
-Khi a dương, bề lõm hướng lên.
+00:00:51.785 --> 00:00:53.768
+Hai.
 
 10
-00:01:04.206 --> 00:01:07.629
-Khi a âm, bề lõm hướng xuống.
+00:00:54.118 --> 00:00:57.370
+Đồ thị hàm số bậc hai.
 
 11
-00:01:08.479 --> 00:01:19.100
-Để vẽ đồ thị, các em xác định đỉnh, trục đối xứng, giao điểm với trục tung là điểm không xê, và giao điểm với trục hoành nếu có.
+00:00:57.720 --> 00:01:10.422
+Đồ thị hàm số bậc hai là một parabol có đỉnh i với hoành độ trừ bê chia hai a, tung độ trừ đen-ta chia bốn a, trong đó đen-ta bằng bê bình trừ bốn a xê.
 
 12
-00:01:21.450 --> 00:01:30.787
-Khi a dương, hàm số nghịch biến bên trái đỉnh, đồng biến bên phải đỉnh, và có giá trị nhỏ nhất bằng tung độ đỉnh.
+00:01:11.272 --> 00:01:16.189
+Trục đối xứng là đường thẳng ích bằng trừ bê chia hai a.
 
 13
-00:01:31.637 --> 00:01:41.033
-Khi a âm thì ngược lại: đồng biến bên trái đỉnh, nghịch biến bên phải đỉnh, và có giá trị lớn nhất bằng tung độ đỉnh.
+00:01:16.539 --> 00:01:20.654
+Khi a lớn hơn không, bề lõm hướng lên.
 
 14
-00:01:41.883 --> 00:01:50.958
-Hàm số bậc hai mô tả quỹ đạo quả bóng được ném lên, hình dạng cổng parabol, hay giúp tìm lợi nhuận lớn nhất.
+00:01:21.004 --> 00:01:25.094
+Khi a nhỏ hơn không, bề lõm hướng xuống.
 
 15
-00:01:53.308 --> 00:01:56.471
-Hoành độ đỉnh có dấu trừ.
+00:01:25.944 --> 00:01:35.509
+Vẽ đồ thị: xác định đỉnh, trục đối xứng, giao điểm với trục tung là điểm không, xê, và giao điểm với trục hoành nếu có.
 
 16
-00:01:56.821 --> 00:02:02.938
-Muốn tìm tung độ đỉnh, các em thay hoành độ đỉnh vào hàm số cho nhanh.
+00:01:37.859 --> 00:01:39.837
+Ba.
 
 17
-00:02:03.788 --> 00:02:08.352
-Dấu của a quyết định bề lõm và chiều biến thiên.
+00:01:40.187 --> 00:01:42.528
+Sự biến thiên.
 
 18
-00:02:08.702 --> 00:02:13.970
-Đỉnh là điểm thấp nhất khi a dương, cao nhất khi a âm.
+00:01:42.878 --> 00:01:54.196
+Khi a lớn hơn không: hàm số nghịch biến trên khoảng từ âm vô cực đến trừ bê chia hai a, đồng biến trên khoảng từ trừ bê chia hai a đến dương vô cực.
 
 19
-00:02:16.320 --> 00:02:20.420
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:54.546 --> 00:01:59.064
+Giá trị nhỏ nhất là trừ đen-ta chia bốn a.
 
 20
-00:02:20.770 --> 00:02:28.143
+00:01:59.914 --> 00:02:11.333
+Khi a nhỏ hơn không: hàm số đồng biến trên khoảng từ âm vô cực đến trừ bê chia hai a, nghịch biến trên khoảng từ trừ bê chia hai a đến dương vô cực.
+
+21
+00:02:11.683 --> 00:02:16.205
+Giá trị lớn nhất là trừ đen-ta chia bốn a.
+
+22
+00:02:17.055 --> 00:02:23.746
+Ứng dụng: quỹ đạo quả bóng, cổng hình parabol, bài toán lợi nhuận lớn nhất.
+
+23
+00:02:26.096 --> 00:02:29.521
+Ghi nhớ và sai lầm thường gặp.
+
+24
+00:02:29.871 --> 00:02:34.670
+Hoành độ đỉnh ích bằng trừ bê chia hai a có dấu trừ.
+
+25
+00:02:35.020 --> 00:02:41.986
+Tung độ đỉnh tính nhanh bằng cách thay vào: y bằng ép nhỏ của trừ bê chia hai a.
+
+26
+00:02:42.836 --> 00:02:47.401
+Dấu của a quyết định bề lõm và chiều biến thiên.
+
+27
+00:02:47.751 --> 00:02:53.955
+Đỉnh là điểm thấp nhất khi a lớn hơn không, cao nhất khi a nhỏ hơn không.
+
+28
+00:02:56.305 --> 00:03:00.405
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+29
+00:03:00.755 --> 00:03:08.129
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
