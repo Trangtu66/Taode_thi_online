@@ -4828,6 +4828,47 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_cd3bai12_t11.html>
 
+### Toán 11 – Bài tập cuối chuyên đề 3. Một số yếu tố vẽ kĩ thuật *(Tiết 34 (chuyên đề))*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>BÀI TẬP CUỐI<br/>CHUYÊN ĐỀ 3<br/>Vẽ kĩ thuật"]:::root
+    G --> A["① Hình chiếu vuông góc"]:::n1
+    G --> B["② Hình chiếu trục đo"]:::n2
+    G --> C["③ Bản vẽ kĩ thuật"]:::n3
+
+    A --> A1["Đứng – bằng – cạnh"]:::l1
+    A --> A2["Ít tính lập thể, thường một mặt"]:::l1
+    A --> A3["Biết 2 hình chiếu → hình chiếu thứ 3"]:::l1
+    A --> A4["★ AB² = (A₁B₁² + A₂B₂² + A₃B₃²) : 2"]:::l1
+
+    B --> B1["Phép chiếu song song, có tính lập thể"]:::l2
+    B --> B2["Thể hiện nhiều mặt"]:::l2
+    B --> B3["★ Vuông góc đều: 120°, hệ số 1"]:::l2
+    B --> B4["Hệ số biến dạng có thể > 1"]:::l2
+
+    C --> C1["Khổ giấy, khung tên, tỉ lệ, nét, chữ, kích thước"]:::l3
+    C --> C2["★ Phản chuyển – đầy đủ"]:::l3
+    C --> C3["Đọc: khung tên → hình → kích thước → yêu cầu"]:::l3
+    C --> C4["Lập: 6 bước"]:::l3
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_btcccd3_t11.html>
+
+
 
 
 
