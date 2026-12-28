@@ -13,57 +13,93 @@ Chào các em.
 Bài hai mươi ba tìm hiểu đường thẳng vuông góc với mặt phẳng, điều kiện để chứng minh và các tính chất liên quan.
 
 4
-00:00:18.847 --> 00:00:25.643
-Đường thẳng vuông góc với mặt phẳng khi nó vuông góc với mọi đường thẳng nằm trong mặt phẳng đó.
+00:00:18.847 --> 00:00:20.830
+Một.
 
 5
-00:00:26.493 --> 00:00:33.674
-Để chứng minh, chỉ cần đường thẳng vuông góc với hai đường thẳng cắt nhau nằm trong mặt phẳng.
+00:00:21.180 --> 00:00:24.025
+Định nghĩa và điều kiện.
 
 6
-00:00:34.524 --> 00:00:42.074
-Ngược lại, khi đường thẳng đã vuông góc với mặt phẳng, nó vuông góc với mọi đường trong mặt phẳng.
+00:00:24.375 --> 00:00:31.611
+Đường thẳng đê vuông góc với mặt phẳng pê khi đê vuông góc với mọi đường thẳng nằm trong mặt phẳng pê.
 
 7
-00:00:42.424 --> 00:00:47.195
-Đây là cách hay dùng để chứng minh hai đường thẳng vuông góc.
+00:00:32.461 --> 00:00:41.177
+Điều kiện: nếu đê vuông góc với hai đường thẳng cắt nhau nằm trong mặt phẳng pê thì đê vuông góc với mặt phẳng pê.
 
 8
-00:00:49.545 --> 00:00:59.140
-Qua một điểm có duy nhất một mặt phẳng vuông góc với một đường thẳng cho trước, và duy nhất một đường thẳng vuông góc với một mặt phẳng cho trước.
+00:00:42.027 --> 00:00:49.952
+Hệ quả: đê vuông góc với mặt phẳng pê thì đê vuông góc với mọi đường thẳng nằm trong mặt phẳng pê.
 
 9
-00:00:59.990 --> 00:01:06.504
-Mặt phẳng trung trực của một đoạn thẳng đi qua trung điểm và vuông góc với đoạn thẳng.
+00:00:50.302 --> 00:00:54.986
+Hệ quả này dùng để chứng minh hai đường thẳng vuông góc.
 
 10
-00:01:06.854 --> 00:01:10.775
-Mọi điểm trên đó cách đều hai đầu mút.
+00:00:57.336 --> 00:00:59.313
+Hai.
 
 11
-00:01:13.125 --> 00:01:20.207
-Hai đường thẳng song song, mặt phẳng nào vuông góc với đường này thì vuông góc với đường kia.
+00:00:59.663 --> 00:01:01.923
+Tính chất.
 
 12
-00:01:20.557 --> 00:01:26.002
-Hai đường thẳng phân biệt cùng vuông góc với một mặt phẳng thì song song.
+00:01:02.273 --> 00:01:12.057
+Qua một điểm có duy nhất một mặt phẳng vuông góc với một đường thẳng cho trước, và có duy nhất một đường thẳng vuông góc với một mặt phẳng cho trước.
 
 13
-00:01:26.852 --> 00:01:36.074
-Trong thực tế, cột nhà, cột cờ dựng thẳng đứng thì vuông góc với mặt sàn, và các cột thẳng đứng song song với nhau.
+00:01:12.907 --> 00:01:19.379
+Mặt phẳng trung trực của đoạn a bê đi qua trung điểm và vuông góc với a bê.
 
 14
-00:01:38.424 --> 00:01:45.653
-Vuông góc với hai đường thẳng song song trong mặt phẳng thì chưa đủ, phải là hai đường thẳng cắt nhau.
+00:01:19.729 --> 00:01:24.325
+Mọi điểm trên mặt phẳng đó cách đều a và bê.
 
 15
-00:01:46.503 --> 00:01:54.553
-Với hình chóp có cạnh bên vuông góc với đáy, cạnh bên đó vuông góc với mọi cạnh và mọi đường chéo của đáy.
+00:01:26.675 --> 00:01:28.659
+Ba.
 
 16
-00:01:56.903 --> 00:02:01.003
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:29.009 --> 00:01:32.178
+Liên hệ song song, vuông góc.
 
 17
-00:02:01.353 --> 00:02:08.726
+00:01:32.528 --> 00:01:39.775
+Nếu a song song với bê và mặt phẳng pê vuông góc với a thì mặt phẳng pê vuông góc với bê.
+
+18
+00:01:40.125 --> 00:01:46.210
+Hai đường thẳng phân biệt cùng vuông góc với mặt phẳng pê thì song song với nhau.
+
+19
+00:01:47.060 --> 00:01:52.772
+Thực tế: cột nhà, cột cờ dựng thẳng đứng vuông góc với mặt sàn.
+
+20
+00:01:53.122 --> 00:01:56.781
+Các cột thẳng đứng song song với nhau.
+
+21
+00:01:59.131 --> 00:02:02.556
+Ghi nhớ và sai lầm thường gặp.
+
+22
+00:02:02.906 --> 00:02:11.532
+Đường thẳng vuông góc với hai đường thẳng song song trong mặt phẳng pê thì chưa đủ để kết luận đê vuông góc với mặt phẳng pê.
+
+23
+00:02:11.882 --> 00:02:15.307
+Phải là hai đường thẳng cắt nhau.
+
+24
+00:02:16.157 --> 00:02:24.301
+Hình chóp có cạnh bên ét a vuông góc với đáy thì ét a vuông góc với mọi cạnh và mọi đường chéo của đáy.
+
+25
+00:02:26.651 --> 00:02:30.751
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+26
+00:02:31.101 --> 00:02:38.474
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
