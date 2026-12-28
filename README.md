@@ -3979,6 +3979,100 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai30_t11.html>
 
+### Toán 11 – Bài tập cuối Chương VIII. Các quy tắc tính xác suất *(Tiết 91)*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>CHƯƠNG VIII<br/>Các quy tắc<br/>tính xác suất"]:::root
+    G --> A["① Biến cố hợp, giao"]:::n1
+    G --> B["② Biến cố độc lập, xung khắc"]:::n2
+    G --> C["③ Công thức cộng"]:::n3
+    G --> D["④ Công thức nhân"]:::n4
+
+    A --> A1["★ A ∪ B: A hoặc B; AB: cả A và B"]:::l1
+    A --> A2["Ā: biến cố đối"]:::l1
+    A --> A3["Biểu diễn: G = MN̄ ∪ M̄N"]:::l1
+    A --> A4["Đếm hợp: trừ phần chung"]:::l1
+
+    B --> B1["★ Xung khắc: A ∩ B = ∅"]:::l2
+    B --> B2["★ Độc lập: không ảnh hưởng xác suất nhau"]:::l2
+    B --> B3["Xung khắc (P > 0) ⇒ không độc lập"]:::l2
+    B --> B4["P(AB) ≠ P(A)P(B) ⇒ không độc lập"]:::l2
+
+    C --> C1["★ P(A ∪ B) = P(A) + P(B) − P(AB)"]:::l3
+    C --> C2["Xung khắc: P(A) + P(B)"]:::l3
+    C --> C3["P(Ā) = 1 − P(A)"]:::l3
+    C --> C4["“Không … và không …” = 1 − P(A ∪ B)"]:::l3
+
+    D --> D1["★ Độc lập: P(AB) = P(A)·P(B)"]:::l4
+    D --> D2["Sơ đồ hình cây: nhân theo nhánh"]:::l4
+    D --> D3["“Đúng một” = P(AB̄) + P(ĀB)"]:::l4
+    D --> D4["“Ít nhất một” = 1 − P(ĀB̄)"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_chuong8_t11.html>
+
+### Toán 11 – Bài 31. Định nghĩa và ý nghĩa của đạo hàm *(Tiết 92–93)*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>BÀI 31<br/>Định nghĩa và ý nghĩa<br/>của đạo hàm"]:::root
+    G --> A["① Bài toán dẫn đến đạo hàm"]:::n1
+    G --> B["② Đạo hàm tại một điểm"]:::n2
+    G --> C["③ Ý nghĩa hình học"]:::n3
+    G --> D["④ Ý nghĩa vật lí"]:::n4
+
+    A --> A1["Vận tốc tức thời"]:::l1
+    A --> A2["Cường độ tức thời"]:::l1
+    A --> A3["★ lim (f(x) − f(x₀))/(x − x₀)"]:::l1
+    A --> A4["Tốc độ thay đổi tức thời"]:::l1
+
+    B --> B1["★ f′(x₀) = lim (f(x) − f(x₀))/(x − x₀)"]:::l2
+    B --> B2["3 bước: hiệu, tỉ số, giới hạn"]:::l2
+    B --> B3["h = x − x₀: lim (f(x₀ + h) − f(x₀))/h"]:::l2
+    B --> B4["(c)′ = 0; (x)′ = 1; (cx²)′ = 2cx"]:::l2
+
+    C --> C1["★ Hệ số góc tiếp tuyến k = f′(x₀)"]:::l3
+    C --> C2["★ y − y₀ = f′(x₀)(x − x₀)"]:::l3
+    C --> C3["Cát tuyến → tiếp tuyến"]:::l3
+    C --> C4["Cầu vượt, tàu lượn"]:::l3
+
+    D --> D1["★ v(t) = s′(t)"]:::l4
+    D --> D2["Rơi tự do: v = gt"]:::l4
+    D --> D3["Landmark 81: ≈ 95,1 m/s"]:::l4
+    D --> D4["Chi phí biên C′(x)"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai31_t11.html>
+
+
+
 
 
 
