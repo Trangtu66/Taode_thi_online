@@ -13,53 +13,97 @@ Chào các em.
 Bài hai mươi lăm tìm hiểu góc giữa hai mặt phẳng, góc nhị diện, điều kiện hai mặt phẳng vuông góc và một số hình đặc biệt.
 
 4
-00:00:19.753 --> 00:00:26.726
-Góc giữa hai mặt phẳng là góc giữa hai đường thẳng lần lượt vuông góc với hai mặt phẳng đó.
+00:00:19.753 --> 00:00:21.738
+Một.
 
 5
-00:00:27.576 --> 00:00:35.567
-Khi hai mặt phẳng cắt nhau, từ một điểm trên giao tuyến, kẻ trong mỗi mặt một tia vuông góc với giao tuyến.
+00:00:22.088 --> 00:00:25.869
+Góc giữa hai mặt phẳng, góc nhị diện.
 
 6
-00:00:35.917 --> 00:00:40.132
-Góc giữa hai tia đó là góc phẳng nhị diện.
+00:00:26.219 --> 00:00:34.673
+Góc giữa hai mặt phẳng pê và quy là góc giữa hai đường thẳng lần lượt vuông góc với mặt phẳng pê và mặt phẳng quy.
 
 7
-00:00:42.482 --> 00:00:47.225
-Hai mặt phẳng vuông góc khi góc giữa chúng bằng chín mươi độ.
+00:00:35.023 --> 00:00:39.472
+Góc này thuộc đoạn từ không độ đến chín mươi độ.
 
 8
-00:00:47.575 --> 00:00:53.577
-Điều kiện: mặt phẳng này chứa một đường thẳng vuông góc với mặt phẳng kia.
+00:00:40.322 --> 00:00:44.565
+Hai mặt phẳng cắt nhau theo giao tuyến đen-ta.
 
 9
-00:00:54.427 --> 00:01:02.318
-Hai mặt phẳng vuông góc thì đường thẳng nằm trong mặt này mà vuông góc với giao tuyến sẽ vuông góc với mặt kia.
+00:00:44.915 --> 00:00:51.375
+Từ một điểm trên đen-ta, kẻ trong mỗi mặt phẳng một tia vuông góc với đen-ta.
 
 10
-00:01:04.668 --> 00:01:10.726
-Lăng trụ đứng có cạnh bên vuông góc với đáy, các mặt bên là hình chữ nhật.
+00:00:51.725 --> 00:00:55.940
+Góc giữa hai tia đó là góc phẳng nhị diện.
 
 11
-00:01:11.076 --> 00:01:16.140
-Lăng trụ đều là lăng trụ đứng có đáy là đa giác đều.
+00:00:58.290 --> 00:01:00.267
+Hai.
 
 12
-00:01:16.990 --> 00:01:25.390
-Hình chóp đều có đáy là đa giác đều, chân đường cao trùng với tâm của đáy, và các cạnh bên bằng nhau.
+00:01:00.617 --> 00:01:03.368
+Hai mặt phẳng vuông góc.
 
 13
-00:01:27.740 --> 00:01:34.854
-Khi xác định góc phẳng nhị diện, hai tia phải cùng vuông góc với giao tuyến tại cùng một điểm.
+00:01:03.718 --> 00:01:09.620
+Mặt phẳng pê vuông góc với mặt phẳng quy khi góc giữa chúng bằng chín mươi độ.
 
 14
-00:01:35.704 --> 00:01:44.044
-Trong thực tế, tường nhà vuông góc với sàn, còn góc nghiêng của mái nhà hay bờ dốc chính là góc nhị diện.
+00:01:09.970 --> 00:01:15.972
+Điều kiện: mặt phẳng pê chứa một đường thẳng vuông góc với mặt phẳng quy.
 
 15
-00:01:46.394 --> 00:01:50.494
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:16.822 --> 00:01:27.610
+Mặt phẳng pê vuông góc với mặt phẳng quy theo giao tuyến đen-ta: đường thẳng nằm trong mặt phẳng pê và vuông góc với đen-ta thì vuông góc với mặt phẳng quy.
 
 16
-00:01:50.844 --> 00:01:58.217
+00:01:29.960 --> 00:01:31.942
+Ba.
+
+17
+00:01:32.292 --> 00:01:35.718
+Hình lăng trụ đứng, hình chóp đều.
+
+18
+00:01:36.068 --> 00:01:42.010
+Lăng trụ đứng có cạnh bên vuông góc với đáy, mặt bên là hình chữ nhật.
+
+19
+00:01:42.360 --> 00:01:47.425
+Lăng trụ đều là lăng trụ đứng có đáy là đa giác đều.
+
+20
+00:01:47.775 --> 00:01:52.780
+Hình hộp chữ nhật, hình lập phương cũng là lăng trụ đứng.
+
+21
+00:01:53.630 --> 00:02:01.502
+Hình chóp đều có đáy là đa giác đều, chân đường cao là tâm của đáy, các cạnh bên bằng nhau.
+
+22
+00:02:03.852 --> 00:02:07.277
+Ghi nhớ và sai lầm thường gặp.
+
+23
+00:02:07.627 --> 00:02:14.097
+Góc phẳng nhị diện: hai tia phải cùng vuông góc với giao tuyến tại cùng một điểm.
+
+24
+00:02:14.947 --> 00:02:18.651
+Thực tế: tường nhà vuông góc với sàn.
+
+25
+00:02:19.001 --> 00:02:24.153
+Góc nghiêng của mái nhà, của bờ dốc là góc nhị diện.
+
+26
+00:02:26.503 --> 00:02:30.603
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+27
+00:02:30.953 --> 00:02:38.327
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
