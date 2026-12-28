@@ -3795,6 +3795,53 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai27_t11.html>
 
+### Toán 11 – Bài tập cuối Chương VII. Quan hệ vuông góc trong không gian *(Tiết 79)*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>CHƯƠNG VII<br/>Quan hệ vuông góc<br/>trong không gian"]:::root
+    G --> A["① Hai đường thẳng vuông góc"]:::n1
+    G --> B["② Đường thẳng ⊥ mặt phẳng"]:::n2
+    G --> C["③ Hai mặt phẳng vuông góc"]:::n3
+    G --> D["④ Khoảng cách, thể tích"]:::n4
+
+    A --> A1["★ Góc giữa a, b: qua O kẻ a′ ∥ a, b′ ∥ b"]:::l1
+    A --> A2["a ⊥ b ⇔ góc bằng 90°"]:::l1
+    A --> A3["Dùng định lí Pythagore, cos"]:::l1
+    A --> A4["Ứng dụng: góc trong hình hộp"]:::l1
+
+    B --> B1["★ a ⊥ hai đường cắt nhau của (P) ⇒ a ⊥ (P)"]:::l2
+    B --> B2["Định lí ba đường vuông góc"]:::l2
+    B --> B3["Góc a với (P): góc a với hình chiếu"]:::l2
+    B --> B4["Phép chiếu vuông góc"]:::l2
+
+    C --> C1["★ (P) chứa a ⊥ (Q) ⇒ (P) ⊥ (Q)"]:::l3
+    C --> C2["Góc nhị diện, góc phẳng nhị diện"]:::l3
+    C --> C3["Lăng trụ đứng, chóp đều, chóp cụt đều"]:::l3
+    C --> C4["b ⊂ (P), b ⊥ giao tuyến ⇒ b ⊥ (Q)"]:::l3
+
+    D --> D1["★ d(M, (P)) = MH, H hình chiếu"]:::l4
+    D --> D2["Đường vuông góc chung chéo nhau"]:::l4
+    D --> D3["★ V chóp = (1/3)Sh; lăng trụ = Sh"]:::l4
+    D --> D4["Chóp cụt đều: (1/3)(S + S′ + √SS′)h"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_chuong7_t11.html>
+
+
 
 ### Toán 11 – Chuyên đề 1, Bài 5. Phép dời hình *(Tiết 9 (chuyên đề))*
 
