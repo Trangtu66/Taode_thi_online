@@ -13,45 +13,89 @@ Chào các em.
 Bài mười lăm tìm hiểu vectơ chỉ phương, phương trình tham số và phương trình chính tắc của đường thẳng, cùng vị trí tương đối của hai đường thẳng.
 
 4
-00:00:20.567 --> 00:00:29.816
-Vectơ u khác vectơ không, có giá song song hoặc trùng với đường thẳng đê, gọi là một vectơ chỉ phương của đường thẳng.
+00:00:20.567 --> 00:00:22.550
+Một.
 
 5
-00:00:30.666 --> 00:00:43.028
-Đường thẳng qua một điểm, có vectơ chỉ phương cho trước, có phương trình tham số: mỗi tọa độ bằng tọa độ của điểm cộng tê nhân tọa độ tương ứng của vectơ chỉ phương.
+00:00:22.900 --> 00:00:26.620
+Vectơ chỉ phương, phương trình tham số.
 
 6
-00:00:45.378 --> 00:00:52.639
-Khi ba tọa độ của vectơ chỉ phương đều khác không, ta có phương trình chính tắc của đường thẳng.
+00:00:26.970 --> 00:00:36.220
+Vectơ u khác vectơ không, có giá song song hoặc trùng với đường thẳng đê, là một vectơ chỉ phương của đường thẳng đê.
 
 7
-00:00:53.489 --> 00:01:00.215
-Đường thẳng đi qua hai điểm a và bê nhận vectơ a bê làm vectơ chỉ phương.
+00:00:37.070 --> 00:00:46.303
+Đường thẳng qua điểm em không có tọa độ ích không, i không, dét không, có vectơ chỉ phương u bằng a, bê, xê.
 
 8
-00:01:02.565 --> 00:01:12.049
-Nếu hai vectơ chỉ phương cùng phương, hai đường thẳng song song hoặc trùng nhau, tùy theo điểm của đường này có thuộc đường kia hay không.
+00:00:46.653 --> 00:00:57.717
+Phương trình tham số là: ích bằng ích không cộng a tê, i bằng i không cộng bê tê, dét bằng dét không cộng xê tê, với tê thuộc tập số thực.
 
 9
-00:01:12.899 --> 00:01:21.590
-Nếu hai vectơ chỉ phương không cùng phương, ta xét tích có hướng của chúng nhân vô hướng với vectơ nối hai điểm.
+00:01:00.067 --> 00:01:02.044
+Hai.
 
 10
-00:01:21.940 --> 00:01:27.414
-Bằng không thì hai đường thẳng cắt nhau, khác không thì chéo nhau.
+00:01:02.394 --> 00:01:04.795
+Phương trình chính tắc.
 
 11
-00:01:29.764 --> 00:01:39.335
-Đọc phương trình chính tắc, điểm đi qua có tọa độ đổi dấu so với số trên tử, còn vectơ chỉ phương là các số ở mẫu.
+00:01:05.145 --> 00:01:16.237
+Khi a bê xê khác không, ta có phương trình chính tắc: ích trừ ích không chia a, bằng i trừ i không chia bê, bằng dét trừ dét không chia xê.
 
 12
-00:01:40.185 --> 00:01:46.568
-Hai đường thẳng không song song trong không gian chưa chắc cắt nhau, có thể chéo nhau.
+00:01:17.087 --> 00:01:23.543
+Đường thẳng qua hai điểm a và bê nhận vectơ a bê làm vectơ chỉ phương.
 
 13
-00:01:48.918 --> 00:01:53.018
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:25.893 --> 00:01:27.871
+Ba.
 
 14
-00:01:53.368 --> 00:02:00.741
+00:01:28.221 --> 00:01:32.055
+Vị trí tương đối của hai đường thẳng.
+
+15
+00:01:32.405 --> 00:01:38.113
+Đường thẳng đê một qua điểm em một, có vectơ chỉ phương u một.
+
+16
+00:01:38.463 --> 00:01:44.405
+Đường thẳng đê hai qua điểm em hai, có vectơ chỉ phương u hai.
+
+17
+00:01:44.755 --> 00:01:55.001
+Nếu u một và u hai cùng phương thì hai đường thẳng song song, khi em một không thuộc đê hai, hoặc trùng nhau, khi em một thuộc đê hai.
+
+18
+00:01:55.851 --> 00:02:07.764
+Nếu u một và u hai không cùng phương: hai đường thẳng cắt nhau khi tích có hướng của u một và u hai, nhân vô hướng với vectơ em một em hai, bằng không.
+
+19
+00:02:08.114 --> 00:02:11.511
+Chéo nhau khi tích đó khác không.
+
+20
+00:02:13.861 --> 00:02:17.286
+Ghi nhớ và sai lầm thường gặp.
+
+21
+00:02:17.636 --> 00:02:26.913
+Phương trình ích trừ một chia hai, bằng i cộng một chia trừ một, bằng dét chia ba, đi qua điểm một, trừ một, không.
+
+22
+00:02:27.263 --> 00:02:34.872
+Điểm đi qua có tọa độ đổi dấu số trên tử, còn vectơ chỉ phương là bộ số ở mẫu.
+
+23
+00:02:35.722 --> 00:02:43.215
+Hai vectơ chỉ phương không cùng phương thì hai đường thẳng chưa chắc cắt nhau, có thể chéo nhau.
+
+24
+00:02:45.565 --> 00:02:49.665
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+25
+00:02:50.015 --> 00:02:57.388
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
