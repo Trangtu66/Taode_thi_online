@@ -19,9 +19,8 @@
         }
     </script>
     <!-- KaTeX hiển thị công thức Toán học -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
-    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js" onload="renderAllMath();"></script>
+    <script src="katex_nap.js?v=20261228"></script>
+    <script>document.addEventListener('katex-san-sang', function () { if (typeof renderAllMath === 'function') renderAllMath(); });</script>
     <!-- Thư viện đọc file Word (.docx) kèm Hình ảnh & XML -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>

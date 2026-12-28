@@ -7,9 +7,7 @@
 <!-- Thi đấu theo nhịp độ (18/11/2026): GV chọn đề trong kho, cả lớp quét QR vào sàn,
      GV chiếu từng câu và chuyển câu theo nhịp của mình; cuối trận có thống kê, xếp hạng, vinh danh.
      Cùng một trang: máy chiếu GV (không tham số) và điện thoại HS (?pin=…). Đồng bộ qua MQTT như Đấu trường. -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
-<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+<script src="katex_nap.js?v=20261228"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/lz-string/1.5.0/lz-string.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script src="https://unpkg.com/mqtt@5.3.4/dist/mqtt.min.js"></script>
@@ -373,7 +371,7 @@ function math(el) {
     delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }, { left: '\\(', right: '\\)', display: false }],
     throwOnError: false
   });
-  if (window.renderMathInElement) run(); else window.addEventListener('load', run, { once: true });
+  if (window.renderMathInElement) run(); else document.addEventListener('katex-san-sang', () => math(document.body), { once: true });
 }
 function show(ids, on) { ids.forEach(i => $(i).classList.toggle('hidden', i !== on)); }
 
