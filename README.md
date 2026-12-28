@@ -1957,6 +1957,53 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_chuong9_t10.html>
 
+### Toán 10 – HĐTN. Một số nội dung cho hoạt động trải nghiệm hình học *(Tiết 103–104)*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>HĐTN<br/>Trải nghiệm hình học"]:::root
+    G --> A["① Kiểm tra kết quả hình học"]:::n1
+    G --> B["② Đo đạc thực tế"]:::n2
+    G --> C["③ Gấp giấy – conic"]:::n3
+    G --> D["④ Phòng máy GeoGebra"]:::n4
+
+    A --> A1["Đo cạnh, góc, bán kính"]:::l1
+    A --> A2["★ a/sin A = 2R"]:::l1
+    A --> A3["★ a² = b² + c² − 2bc·cos A"]:::l1
+    A --> A4["★ a·hₐ = 2√(p(p−a)(p−b)(p−c))"]:::l1
+
+    B --> B1["Cọc tiêu, thước dây, thước đo góc"]:::l2
+    B --> B2["Khoảng cách khó đến: định lí sin"]:::l2
+    B --> B3["Hai vị trí A, B: định lí côsin"]:::l2
+    B --> B4["Ghi số đo trung thực"]:::l2
+
+    C --> C1["Gấp giấy tìm trục đối xứng"]:::l3
+    C --> C2["Chọn hệ trục, đo toạ độ điểm"]:::l3
+    C --> C3["★ Elip: c² = a² − b²"]:::l3
+    C --> C4["★ Parabol: y² = 2px"]:::l3
+
+    D --> D1["Đường tròn (A; R), điểm B"]:::l4
+    D --> D2["M: giao AC và trung trực BC"]:::l4
+    D --> D3["B trong: elip"]:::l4
+    D --> D4["B ngoài: nhánh hypebol"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_hinhhoc_t10.html>
+
+
 ---
 
 ### Toán 10 – Ôn tập kiểm tra giữa kì I *(Tiết 23)*
