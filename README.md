@@ -3841,6 +3841,53 @@ graph TD
 
 > **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_chuong7_t11.html>
 
+### Toán 11 – Bài 28. Biến cố hợp, biến cố giao, biến cố độc lập *(Tiết 83–85)*
+
+```mermaid
+%%{init: {"theme": "base", "htmlLabels": true, "flowchart": {"htmlLabels": true, "padding": 10, "curve": "basis"}, "themeVariables": {"fontSize": "15px"}}}%%
+graph TD
+    G["🎯<br/>BÀI 28<br/>Biến cố hợp, giao,<br/>độc lập"]:::root
+    G --> A["① Biến cố hợp"]:::n1
+    G --> B["② Biến cố giao"]:::n2
+    G --> C["③ Biến cố độc lập"]:::n3
+    G --> D["④ Vận dụng"]:::n4
+
+    A --> A1["★ A ∪ B: “A hoặc B xảy ra”"]:::l1
+    A --> A2["Tập con A ∪ B của Ω"]:::l1
+    A --> A3["Ví dụ: số lẻ hoặc số nguyên tố"]:::l1
+    A --> A4["Đếm: không đếm trùng phần chung"]:::l1
+
+    B --> B1["★ AB: “Cả A và B đều xảy ra”"]:::l2
+    B --> B2["Tập con A ∩ B của Ω"]:::l2
+    B --> B3["Ví dụ: chia hết cho 4 và cho 6"]:::l2
+    B --> B4["Biến cố đối: Ā = Ω \ A"]:::l2
+
+    C --> C1["★ A xảy ra hay không không ảnh hưởng xác suất của B"]:::l3
+    C --> C2["A, B độc lập ⇒ A và B̄; Ā và B; Ā và B̄ độc lập"]:::l3
+    C --> C3["Có hoàn lại: độc lập"]:::l3
+    C --> C4["Không hoàn lại: không độc lập"]:::l3
+
+    D --> D1["Khảo sát: ti vi, máy vi tính"]:::l4
+    D --> D2["G = MN̄ ∪ M̄N; H = M̄N̄"]:::l4
+    D --> D3["Khảo sát luật giao thông trong lớp"]:::l4
+    D --> D4["Hộ trồng cà phê, hồ tiêu"]:::l4
+
+    classDef root fill:#002060,color:#FFFFFF,stroke:#000B1E,stroke-width:2px,font-weight:bold
+    classDef n1 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n2 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n3 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef n4 fill:#FFF2CC,color:#000000,stroke:#BF8F00,stroke-width:3px,font-weight:bold
+    classDef n5 fill:#E2EFDA,color:#000000,stroke:#375623,stroke-width:3px,font-weight:bold
+    classDef l1 fill:#EDF5E8,color:#000000,stroke:#548235
+    classDef l2 fill:#FFF8E1,color:#000000,stroke:#BF8F00
+    classDef l3 fill:#E3EEF9,color:#000000,stroke:#2F5597
+    classDef l4 fill:#F3E8F7,color:#000000,stroke:#7030A0
+    classDef l5 fill:#FDE9E1,color:#000000,stroke:#C55A11
+```
+
+> **Bài củng cố:** <https://trangtu66.github.io/Taode_thi_online/cc_bai28_t11.html>
+
+
 
 
 ### Toán 11 – Chuyên đề 1, Bài 5. Phép dời hình *(Tiết 9 (chuyên đề))*
