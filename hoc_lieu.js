@@ -7508,6 +7508,20 @@ window.HOC_LIEU = [
 "tenMon": "Toán",
 "loai": "khbd",
 "khoi": 11,
+"ten": "Bài 28. Biến cố hợp, biến cố giao, biến cố độc lập",
+"file": "KHBD_TOAN11_Bai28_BienCoHopGiaoDocLap_T83-85.docx",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_Bai28_BienCoHopGiaoDocLap_T83-85.docx",
+"kb": 896,
+"ngay": "2026-12-28",
+"nhom": "toan|11|bai|28",
+"bai": "Bài 28. Biến cố hợp, biến cố giao, biến cố độc lập",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
 "ten": "Bài 2. Công thức lượng giác",
 "file": "KHBD_TOAN11_Bai2_CongThucLuongGiac_T4-5.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_Bai2_CongThucLuongGiac_T4-5.docx",
@@ -8215,6 +8229,20 @@ window.HOC_LIEU = [
 "ngay": "2026-12-28",
 "nhom": "toan|11|bai|27",
 "bai": "Bài 27. Thể tích",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
+"ten": "Sơ đồ tư duy – Bài 28. Biến cố hợp, biến cố giao, biến cố độc lập",
+"file": "SoDoTuDuy_TOAN11_Bai28_BienCoHopGiaoDocLap_T83-85.png",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_Bai28_BienCoHopGiaoDocLap_T83-85.png",
+"kb": 376,
+"ngay": "2026-12-28",
+"nhom": "toan|11|bai|28",
+"bai": "Bài 28. Biến cố hợp, biến cố giao, biến cố độc lập",
 "nhan": ""
 },
 {

@@ -659,6 +659,7 @@ window.DANH_SACH_BAI = [
   { khoi: 11, nhom: "Toán 11", ten: "LMS Chương VII. Quan hệ vuông góc trong không gian – Bài kiểm tra", ma: "LMS Chương VII. Quan hệ vuông góc trong không gian – Toán 11 – Bài khảo sát cuối chương", link: "lms_c7_t11_kt.html" },
   { khoi: 11, nhom: "Toán 11", ten: "Bài 27. Thể tích", ma: "Củng cố – Bài 27. Thể tích (Toán 11)", link: "cc_bai27_t11.html" },
   { khoi: 11, nhom: "Toán 11", ten: "Bài tập cuối Chương VII", ma: "Củng cố – Bài tập cuối Chương VII. Quan hệ vuông góc trong không gian (Toán 11)", link: "cc_chuong7_t11.html" },
+  { khoi: 11, nhom: "Toán 11", ten: "Bài 28. Biến cố hợp, biến cố giao, biến cố độc lập", ma: "Củng cố – Bài 28. Biến cố hợp, biến cố giao, biến cố độc lập (Toán 11)", link: "cc_bai28_t11.html" },
   { khoi: 12, nhom: "Toán 12", ten: "Bài 1. Tính đơn điệu và cực trị của hàm số", ma: "Củng cố – Bài 1. Tính đơn điệu và cực trị của hàm số (Toán 12)", link: "cc_bai1_t12.html" },
   { khoi: 12, nhom: "Toán 12", ten: "Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số", ma: "Củng cố – Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số (Toán 12)", link: "cc_bai2_t12.html" },
   { khoi: 12, nhom: "Toán 12", ten: "Bài 3. Đường tiệm cận của đồ thị hàm số", ma: "Củng cố – Bài 3. Đường tiệm cận của đồ thị hàm số (Toán 12)", link: "cc_bai3_t12.html" },
