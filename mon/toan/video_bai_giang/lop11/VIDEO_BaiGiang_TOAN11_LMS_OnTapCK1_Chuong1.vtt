@@ -17,101 +17,165 @@ Chương một gồm bốn bài về góc lượng giác, công thức lượng 
 Chúng ta cùng ôn lại nhé.
 
 5
-00:00:21.993 --> 00:00:26.092
-180° bằng pi ra-đi-an.
+00:00:21.993 --> 00:00:23.976
+Một.
 
 6
-00:00:26.442 --> 00:00:33.877
-Các góc lượng giác cùng tia đầu, tia cuối có số đo hơn kém nhau một số nguyên lần hai pi.
+00:00:24.326 --> 00:00:27.880
+Góc lượng giác, giá trị lượng giác.
 
 7
-00:00:34.727 --> 00:00:41.722
-Trên đường tròn lượng giác, hoành độ của điểm biểu diễn là cô sin, tung độ là sin.
+00:00:28.230 --> 00:00:32.330
+180° bằng pi ra-đi-an.
 
 8
-00:00:42.072 --> 00:00:47.311
-Tang bằng sin chia cô sin, cô tang bằng cô sin chia sin.
+00:00:32.680 --> 00:00:37.189
+1° bằng pi phần một trăm tám mươi ra-đi-an.
 
 9
-00:00:48.161 --> 00:00:52.932
-Hệ thức cơ bản là sin bình cộng cô sin bình bằng một.
+00:00:37.539 --> 00:00:45.676
+Số đo góc lượng giác ô u, ô vê có dạng an-pha cộng ca hai pi, với ca là số nguyên.
 
 10
-00:00:53.282 --> 00:00:59.455
-Dấu của các giá trị lượng giác phụ thuộc vào góc phần tư chứa điểm biểu diễn.
+00:00:46.526 --> 00:00:54.061
+Điểm em trên đường tròn lượng giác ứng với góc an-pha có tọa độ cô sin an-pha, sin an-pha.
 
 11
-00:01:01.805 --> 00:01:08.069
-Công thức cộng: cô sin của tổng bằng cô sin nhân cô sin trừ sin nhân sin.
+00:00:54.411 --> 00:00:58.514
+Tang an-pha bằng sin an-pha chia cô sin an-pha.
 
 12
-00:01:08.419 --> 00:01:13.336
-Sin của tổng bằng sin nhân cô sin cộng cô sin nhân sin.
+00:00:58.864 --> 00:01:03.257
+Cô tang an-pha bằng cô sin an-pha chia sin an-pha.
 
 13
-00:01:14.186 --> 00:01:19.867
-Công thức nhân đôi: sin hai a bằng hai sin a cô sin a.
+00:01:04.107 --> 00:01:08.613
+Sin bình an-pha cộng cô sin bình an-pha bằng một.
 
 14
-00:01:20.217 --> 00:01:26.508
-Cô sin hai a có ba cách viết, các em chọn cách phù hợp với dữ kiện.
+00:01:08.963 --> 00:01:14.103
+Một cộng tang bình an-pha bằng một phần cô sin bình an-pha.
 
 15
-00:01:27.358 --> 00:01:35.087
-Ngoài ra còn các công thức biến đổi tích thành tổng và tổng thành tích, rất hay dùng khi rút gọn biểu thức.
+00:01:14.453 --> 00:01:20.014
+Dấu của giá trị lượng giác phụ thuộc góc phần tư chứa điểm biểu diễn.
 
 16
-00:01:37.437 --> 00:01:46.680
-Hàm sin và hàm cô sin xác định trên tập số thực, nhận giá trị từ âm một đến một và tuần hoàn với chu kì hai pi.
+00:01:22.364 --> 00:01:24.346
+Hai.
 
 17
-00:01:47.030 --> 00:01:51.812
-Hàm sin là hàm lẻ, hàm cô sin là hàm chẵn.
+00:01:24.696 --> 00:01:27.156
+Công thức lượng giác.
 
 18
-00:01:52.662 --> 00:01:57.608
-Hàm tang xác định khi ích khác pi phần hai cộng ca pi.
+00:01:27.506 --> 00:01:36.053
+Công thức cộng: cô sin của a cộng hoặc trừ bê bằng cô sin a cô sin bê, trừ hoặc cộng sin a sin bê.
 
 19
-00:01:57.958 --> 00:02:02.086
-Hàm cô tang xác định khi ích khác ca pi.
+00:01:36.403 --> 00:01:43.663
+Sin của a cộng hoặc trừ bê bằng sin a cô sin bê, cộng hoặc trừ cô sin a sin bê.
 
 20
-00:02:02.436 --> 00:02:06.504
-Hai hàm này tuần hoàn với chu kì pi.
+00:01:44.513 --> 00:01:50.193
+Công thức nhân đôi: sin hai a bằng hai sin a cô sin a.
 
 21
-00:02:08.854 --> 00:02:17.870
-Phương trình sin ích bằng sin an-pha có hai họ nghiệm: an-pha cộng ca hai pi, và pi trừ an-pha cộng ca hai pi.
+00:01:50.543 --> 00:01:59.908
+Cô sin hai a bằng cô sin bình a trừ sin bình a, bằng hai cô sin bình a trừ một, bằng một trừ hai sin bình a.
 
 22
-00:02:18.220 --> 00:02:25.014
-Phương trình sin ích bằng em chỉ có nghiệm khi giá trị tuyệt đối của em không vượt quá một.
+00:02:00.758 --> 00:02:05.148
+Công thức biến đổi tích thành tổng, tổng thành tích.
 
 23
-00:02:25.864 --> 00:02:31.163
-Phương trình cô sin có nghiệm cộng trừ an-pha cộng ca hai pi.
+00:02:05.498 --> 00:02:15.001
+Ví dụ: cô sin a cộng cô sin bê bằng hai cô sin của a cộng bê chia hai, nhân cô sin của a trừ bê chia hai.
 
 24
-00:02:31.513 --> 00:02:36.518
-Phương trình tang và cô tang có nghiệm an-pha cộng ca pi.
+00:02:17.351 --> 00:02:19.334
+Ba.
 
 25
-00:02:38.868 --> 00:02:44.048
-Đừng viết lẫn độ và ra-đi-an trong cùng một công thức nghiệm.
+00:02:19.684 --> 00:02:22.291
+Hàm số lượng giác.
 
 26
-00:02:44.898 --> 00:02:52.291
-Phương trình cô sin cho nghiệm cộng trừ an-pha, còn phương trình sin cho an-pha và pi trừ an-pha.
+00:02:22.641 --> 00:02:34.181
+Hàm số y bằng sin ích và y bằng cô sin ích có tập xác định là tập số thực, tập giá trị là đoạn từ trừ một đến một, tuần hoàn với chu kì hai pi.
 
 27
-00:02:52.641 --> 00:02:56.360
-Các em hay nhầm hai trường hợp này.
+00:02:34.531 --> 00:02:40.005
+Sin ích là hàm số lẻ, cô sin ích là hàm số chẵn.
 
 28
-00:02:58.710 --> 00:03:02.810
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:02:40.855 --> 00:02:47.093
+Hàm số y bằng tang ích xác định khi ích khác pi phần hai cộng ca pi.
 
 29
-00:03:03.160 --> 00:03:10.432
+00:02:47.443 --> 00:02:52.595
+Hàm số y bằng cô tang ích xác định khi ích khác ca pi.
+
+30
+00:02:52.945 --> 00:02:57.248
+Cả hai hàm số tuần hoàn với chu kì pi.
+
+31
+00:02:59.598 --> 00:03:01.580
+Bốn.
+
+32
+00:03:01.930 --> 00:03:05.061
+Phương trình lượng giác cơ bản.
+
+33
+00:03:05.411 --> 00:03:14.690
+Sin ích bằng sin an-pha khi và chỉ khi ích bằng an-pha cộng ca hai pi, hoặc ích bằng pi trừ an-pha cộng ca hai pi.
+
+34
+00:03:15.040 --> 00:03:22.610
+Phương trình sin ích bằng em có nghiệm khi và chỉ khi giá trị tuyệt đối của em nhỏ hơn hoặc bằng một.
+
+35
+00:03:23.460 --> 00:03:30.810
+Cô sin ích bằng cô sin an-pha khi và chỉ khi ích bằng cộng trừ an-pha cộng ca hai pi.
+
+36
+00:03:31.160 --> 00:03:37.311
+Tang ích bằng tang an-pha khi và chỉ khi ích bằng an-pha cộng ca pi.
+
+37
+00:03:37.661 --> 00:03:44.248
+Cô tang ích bằng cô tang an-pha khi và chỉ khi ích bằng an-pha cộng ca pi.
+
+38
+00:03:46.598 --> 00:03:50.023
+Ghi nhớ và sai lầm thường gặp.
+
+39
+00:03:50.373 --> 00:03:55.263
+Không dùng lẫn độ và ra-đi-an trong một công thức nghiệm.
+
+40
+00:03:55.613 --> 00:04:03.282
+Viết ích bằng ba mươi độ cộng ca ba trăm sáu mươi độ, hoặc ích bằng pi phần sáu cộng ca hai pi.
+
+41
+00:04:04.132 --> 00:04:09.312
+Cô sin ích bằng cô sin an-pha cho nghiệm cộng trừ an-pha.
+
+42
+00:04:09.662 --> 00:04:14.743
+Còn sin ích bằng sin an-pha cho an-pha và pi trừ an-pha.
+
+43
+00:04:15.093 --> 00:04:18.812
+Các em hay nhầm hai trường hợp này.
+
+44
+00:04:21.162 --> 00:04:25.262
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+45
+00:04:25.612 --> 00:04:32.884
 Bây giờ các em làm năm câu trắc nghiệm của chương ngay bên dưới video để tự kiểm tra nhé.
