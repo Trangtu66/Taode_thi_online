@@ -17,117 +17,185 @@ Chương một gồm năm bài, xoay quanh việc dùng đạo hàm để nghiê
 Chúng ta cùng nhìn lại những kiến thức trọng tâm.
 
 5
-00:00:22.679 --> 00:00:28.006
-Đạo hàm dương trên một khoảng thì hàm số đồng biến trên khoảng đó.
+00:00:22.679 --> 00:00:24.663
+Một.
 
 6
-00:00:28.356 --> 00:00:32.103
-Đạo hàm âm thì hàm số nghịch biến.
+00:00:25.013 --> 00:00:28.176
+Tính đơn điệu của hàm số.
 
 7
-00:00:32.953 --> 00:00:38.165
-Định lí vẫn đúng nếu đạo hàm bằng không tại hữu hạn điểm.
+00:00:28.526 --> 00:00:33.618
+Hàm số y bằng ép nhỏ ích có đạo hàm trên khoảng ca.
 
 8
-00:00:38.515 --> 00:00:43.258
-Chẳng hạn hàm ích mũ ba vẫn đồng biến trên tập số thực.
+00:00:33.968 --> 00:00:41.004
+Nếu ép nhỏ phẩy ích lớn hơn không với mọi ích thuộc ca thì hàm số đồng biến trên ca.
 
 9
-00:00:44.108 --> 00:00:54.997
-Muốn xét tính đơn điệu, các em tìm tập xác định, tính đạo hàm, tìm các điểm làm đạo hàm bằng không hoặc không xác định, rồi lập bảng biến thiên.
+00:00:41.354 --> 00:00:48.335
+Nếu ép nhỏ phẩy ích nhỏ hơn không với mọi ích thuộc ca thì hàm số nghịch biến trên ca.
 
 10
-00:00:57.347 --> 00:01:04.194
-Khi đi qua một điểm, đạo hàm đổi dấu từ dương sang âm thì đó là điểm cực đại.
+00:00:49.185 --> 00:00:55.496
+Định lí vẫn đúng khi ép nhỏ phẩy ích bằng không tại hữu hạn điểm của ca.
 
 11
-00:01:04.544 --> 00:01:09.462
-Đổi dấu từ âm sang dương thì đó là điểm cực tiểu.
+00:00:55.846 --> 00:01:05.651
+Ví dụ: y bằng ích mũ ba có y phẩy bằng ba ích bình, lớn hơn hoặc bằng không, nên hàm số đồng biến trên tập số thực.
 
 12
-00:01:10.312 --> 00:01:13.709
-Các em phân biệt ba khái niệm.
+00:01:06.501 --> 00:01:10.951
+Các bước xét tính đơn điệu: tìm tập xác định.
 
 13
-00:01:14.059 --> 00:01:20.264
-Điểm cực trị của hàm số là hoành độ, giá trị cực trị là tung độ.
+00:01:11.301 --> 00:01:18.148
+Tính ép nhỏ phẩy ích, tìm các điểm tại đó ép nhỏ phẩy ích bằng không hoặc không xác định.
 
 14
-00:01:20.614 --> 00:01:25.794
-Còn điểm cực trị của đồ thị là một điểm có hai tọa độ.
+00:01:18.498 --> 00:01:21.023
+Lập bảng biến thiên.
 
 15
-00:01:28.144 --> 00:01:37.421
-Trên một đoạn, các em tìm các điểm tới hạn nằm bên trong đoạn, rồi tính giá trị tại các điểm đó và tại hai đầu mút.
+00:01:21.373 --> 00:01:23.642
+Kết luận.
 
 16
-00:01:37.771 --> 00:01:42.335
-So sánh để chọn số lớn nhất và số nhỏ nhất.
+00:01:25.992 --> 00:01:27.974
+Hai.
 
 17
-00:01:43.185 --> 00:01:48.191
-Trên một khoảng, các em lập bảng biến thiên để kết luận.
+00:01:28.324 --> 00:01:31.253
+Cực trị của hàm số.
 
 18
-00:01:48.541 --> 00:01:54.014
-Lưu ý trên khoảng có thể không có giá trị lớn nhất hoặc nhỏ nhất.
+00:01:31.603 --> 00:01:39.449
+Khi đi qua ích không, nếu ép nhỏ phẩy ích đổi dấu từ dương sang âm thì ích không là điểm cực đại.
 
 19
-00:01:56.364 --> 00:02:03.815
-Đường thẳng y bằng y không là tiệm cận ngang khi giới hạn của hàm số tại vô cực bằng y không.
+00:01:39.799 --> 00:01:45.185
+Nếu đổi dấu từ âm sang dương thì ích không là điểm cực tiểu.
 
 20
-00:02:04.165 --> 00:02:10.935
-Đường thẳng ích bằng ích không là tiệm cận đứng khi giới hạn một bên tại ích không là vô cực.
+00:01:46.035 --> 00:01:50.691
+Phân biệt: điểm cực trị của hàm số là ích không.
 
 21
-00:02:11.785 --> 00:02:19.181
-Đường thẳng y bằng a ích cộng bê, với a khác không, là tiệm cận xiên của đồ thị.
+00:01:51.041 --> 00:01:55.284
+Giá trị cực trị là ép nhỏ của ích không.
 
 22
-00:02:19.531 --> 00:02:26.475
-Điều kiện là hiệu giữa hàm số và a ích cộng bê dần tới không khi ích ra vô cực.
+00:01:55.634 --> 00:02:02.529
+Điểm cực trị của đồ thị là điểm em có tọa độ ích không và ép nhỏ của ích không.
 
 23
-00:02:27.325 --> 00:02:36.781
-Với hàm phân thức bậc nhất trên bậc nhất, tiệm cận đứng là ích bằng trừ đê phần xê, tiệm cận ngang là y bằng a phần xê.
+00:02:04.879 --> 00:02:06.861
+Ba.
 
 24
-00:02:39.131 --> 00:02:46.550
-Sơ đồ khảo sát gồm ba bước: tìm tập xác định, xét sự biến thiên, rồi vẽ đồ thị.
+00:02:07.211 --> 00:02:11.062
+Giá trị lớn nhất, giá trị nhỏ nhất.
 
 25
-00:02:47.400 --> 00:02:53.771
-Đồ thị hàm bậc ba có tâm đối xứng là điểm có đạo hàm cấp hai bằng không.
+00:02:11.412 --> 00:02:20.918
+Trên đoạn từ a đến bê: tìm các điểm ích i thuộc khoảng từ a đến bê mà ép nhỏ phẩy của ích i bằng không hoặc không xác định.
 
 26
-00:02:54.121 --> 00:03:01.009
-Đồ thị hàm phân thức bậc nhất trên bậc nhất có tâm đối xứng là giao điểm hai tiệm cận.
+00:02:21.268 --> 00:02:27.325
+Tính ép nhỏ của a, ép nhỏ của bê và ép nhỏ của ích i.
 
 27
-00:03:01.859 --> 00:03:10.876
-Với bài toán thực tiễn, các em chọn ẩn, đặt điều kiện, lập hàm số rồi tìm giá trị lớn nhất hoặc nhỏ nhất.
+00:02:27.675 --> 00:02:36.456
+Số lớn nhất là giá trị lớn nhất của hàm số trên đoạn, số nhỏ nhất là giá trị nhỏ nhất của hàm số trên đoạn.
 
 28
-00:03:11.226 --> 00:03:18.045
-Đạo hàm cho biết tốc độ thay đổi, ví dụ vận tốc là đạo hàm của quãng đường.
+00:02:37.306 --> 00:02:42.132
+Trên một khoảng: lập bảng biến thiên rồi đọc kết quả.
 
 29
-00:03:20.395 --> 00:03:24.495
-Đạo hàm bằng không chưa chắc là cực trị.
+00:02:42.482 --> 00:02:48.444
+Trên khoảng có thể không tồn tại giá trị lớn nhất hoặc giá trị nhỏ nhất.
 
 30
-00:03:24.845 --> 00:03:29.001
-Phải kiểm tra đạo hàm có đổi dấu hay không.
+00:02:50.794 --> 00:02:52.777
+Bốn.
 
 31
-00:03:29.851 --> 00:03:38.191
-Khi tìm giá trị lớn nhất, nhỏ nhất trên đoạn, đừng quên hai đầu mút, và bỏ các điểm nằm ngoài đoạn.
+00:02:53.127 --> 00:02:57.021
+Đường tiệm cận của đồ thị hàm số.
 
 32
-00:03:40.541 --> 00:03:44.641
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:02:57.371 --> 00:03:08.929
+Đường thẳng y bằng y không là tiệm cận ngang nếu giới hạn của ép nhỏ ích khi ích dần tới dương vô cực bằng y không, hoặc khi ích dần tới âm vô cực bằng y không.
 
 33
-00:03:44.991 --> 00:03:52.264
+00:03:09.279 --> 00:03:17.935
+Đường thẳng ích bằng ích không là tiệm cận đứng nếu ít nhất một giới hạn một bên tại ích không bằng dương vô cực hoặc âm vô cực.
+
+34
+00:03:18.785 --> 00:03:31.168
+Đường thẳng y bằng a ích cộng bê, với a khác không, là tiệm cận xiên nếu giới hạn của ép nhỏ ích trừ a ích cộng bê, khi ích dần tới vô cực, bằng không.
+
+35
+00:03:32.018 --> 00:03:45.425
+Hàm số y bằng a ích cộng bê chia cho xê ích cộng đê, với xê khác không và a đê trừ bê xê khác không, có tiệm cận đứng ích bằng trừ đê phần xê, tiệm cận ngang y bằng a phần xê.
+
+36
+00:03:47.775 --> 00:03:49.757
+Năm.
+
+37
+00:03:50.107 --> 00:03:54.559
+Khảo sát và vẽ đồ thị, ứng dụng thực tiễn.
+
+38
+00:03:54.909 --> 00:03:58.842
+Sơ đồ khảo sát: tìm tập xác định.
+
+39
+00:03:59.192 --> 00:04:06.144
+Xét sự biến thiên, gồm đạo hàm, cực trị, giới hạn, tiệm cận và bảng biến thiên.
+
+40
+00:04:06.494 --> 00:04:09.304
+Cuối cùng vẽ đồ thị.
+
+41
+00:04:10.154 --> 00:04:18.276
+Đồ thị hàm số bậc ba nhận điểm có hoành độ là nghiệm của phương trình y hai phẩy bằng không làm tâm đối xứng.
+
+42
+00:04:18.626 --> 00:04:26.847
+Đồ thị hàm số y bằng a ích cộng bê chia cho xê ích cộng đê nhận giao điểm hai tiệm cận làm tâm đối xứng.
+
+43
+00:04:27.697 --> 00:04:36.988
+Bài toán thực tiễn: chọn ẩn, đặt điều kiện, lập hàm số cần tối ưu rồi tìm giá trị lớn nhất, giá trị nhỏ nhất.
+
+44
+00:04:37.338 --> 00:04:45.826
+Đạo hàm là tốc độ thay đổi: vận tốc vê tê bằng ét phẩy tê, gia tốc a tê bằng vê phẩy tê.
+
+45
+00:04:48.176 --> 00:04:51.601
+Ghi nhớ và sai lầm thường gặp.
+
+46
+00:04:51.951 --> 00:04:58.020
+Ép nhỏ phẩy của ích không bằng không thì ích không chưa chắc là điểm cực trị.
+
+47
+00:04:58.370 --> 00:05:06.420
+Ví dụ y bằng ích mũ ba có y phẩy tại không bằng không, nhưng đạo hàm không đổi dấu khi đi qua không.
+
+48
+00:05:07.270 --> 00:05:16.373
+Tìm giá trị lớn nhất, giá trị nhỏ nhất trên đoạn phải tính cả hai đầu mút, và chỉ lấy các điểm tới hạn nằm trong đoạn.
+
+49
+00:05:18.723 --> 00:05:22.823
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+50
+00:05:23.173 --> 00:05:30.445
 Bây giờ các em làm năm câu trắc nghiệm của chương ngay bên dưới video để tự kiểm tra nhé.
