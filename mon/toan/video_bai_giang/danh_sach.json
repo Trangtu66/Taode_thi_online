@@ -192,18 +192,6 @@
   "ngay": "26/12/2026"
  },
  {
-  "khoi": 12,
-  "phan": "LMS_C4_Bai13",
-  "ten": "CHƯƠNG IV. NGUYÊN HÀM VÀ TÍCH PHÂN – TOÁN 12 – TÓM TẮT LÝ THUYẾT BÀI 13. ỨNG DỤNG HÌNH HỌC CỦA TÍCH PHÂN",
-  "file": "VIDEO_BaiGiang_TOAN12_LMS_C4_Bai13.mp4",
-  "url": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN12_LMS_C4_Bai13.mp4",
-  "srt": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN12_LMS_C4_Bai13.srt",
-  "srt_vtt": "mon/toan/video_bai_giang/lop12/VIDEO_BaiGiang_TOAN12_LMS_C4_Bai13.vtt",
-  "pptx": "",
-  "phut": 2,
-  "ngay": "26/12/2026"
- },
- {
   "khoi": 10,
   "phan": "LMS_OnTapCK1_Chuong1",
   "ten": "ÔN TẬP CUỐI KÌ I – TOÁN 10 – TÓM TẮT LÝ THUYẾT CHƯƠNG I. MỆNH ĐỀ VÀ TẬP HỢP",
@@ -583,6 +571,18 @@
   "url": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN10_LMS_C7_Bai19.mp4",
   "srt": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN10_LMS_C7_Bai19.srt",
   "srt_vtt": "mon/toan/video_bai_giang/lop10/VIDEO_BaiGiang_TOAN10_LMS_C7_Bai19.vtt",
+  "pptx": "",
+  "phut": 3,
+  "ngay": "28/12/2026"
+ },
+ {
+  "khoi": 12,
+  "phan": "LMS_C4_Bai13",
+  "ten": "CHƯƠNG IV. NGUYÊN HÀM VÀ TÍCH PHÂN – TOÁN 12 – TÓM TẮT LÝ THUYẾT BÀI 13. ỨNG DỤNG HÌNH HỌC CỦA TÍCH PHÂN",
+  "file": "VIDEO_BaiGiang_TOAN12_LMS_C4_Bai13.mp4",
+  "url": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN12_LMS_C4_Bai13.mp4",
+  "srt": "https://github.com/Trangtu66/Taode_thi_online/releases/download/video-bai-giang/VIDEO_BaiGiang_TOAN12_LMS_C4_Bai13.srt",
+  "srt_vtt": "mon/toan/video_bai_giang/lop12/VIDEO_BaiGiang_TOAN12_LMS_C4_Bai13.vtt",
   "pptx": "",
   "phut": 3,
   "ngay": "28/12/2026"
