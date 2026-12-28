@@ -7998,6 +7998,20 @@ window.HOC_LIEU = [
 "tenMon": "Toán",
 "loai": "khbd",
 "khoi": 11,
+"ten": "HDTN Hinh Hoc (tiết 104-105)",
+"file": "KHBD_TOAN11_HDTN_HinhHoc_T104-105.docx",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_HDTN_HinhHoc_T104-105.docx",
+"kb": 850,
+"ngay": "2026-12-28",
+"nhom": "toan|11|hdtn|HinhHoc",
+"bai": "HDTN Hinh Hoc (tiết 104-105)",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
 "ten": "Hoạt động trải nghiệm: Lực căng mặt ngoài của nước",
 "file": "KHBD_TOAN11_HDTN_LucCangMatNgoai_T54.docx",
 "url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_HDTN_LucCangMatNgoai_T54.docx",
@@ -8831,6 +8845,20 @@ window.HOC_LIEU = [
 "ngay": "2026-12-22",
 "nhom": "toan|11|cd|9",
 "bai": "Chuyên đề – Bài 9. Đường đi Euler và đường đi Hamilton",
+"nhan": ""
+},
+{
+"mon": "toan",
+"tenMon": "Toán",
+"loai": "khbd",
+"khoi": 11,
+"ten": "Sơ đồ tư duy – HDTN Hinh Hoc (tiết 104-105)",
+"file": "SoDoTuDuy_TOAN11_HDTN_HinhHoc_T104-105.png",
+"url": "https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_HDTN_HinhHoc_T104-105.png",
+"kb": 353,
+"ngay": "2026-12-28",
+"nhom": "toan|11|hdtn|HinhHoc",
+"bai": "HDTN Hinh Hoc (tiết 104-105)",
 "nhan": ""
 },
 {
