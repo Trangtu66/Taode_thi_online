@@ -13,105 +13,169 @@ Chào các em.
 Chương bốn gồm năm bài về vectơ: khái niệm, tổng và hiệu, tích của vectơ với một số, vectơ trong mặt phẳng tọa độ và tích vô hướng.
 
 4
-00:00:21.353 --> 00:00:28.078
-Vectơ AB có điểm đầu A, điểm cuối B, độ dài bằng đoạn AB.
+00:00:21.353 --> 00:00:23.335
+Một.
 
 5
-00:00:28.428 --> 00:00:32.381
-Vectơ-không có điểm đầu trùng điểm cuối.
+00:00:23.685 --> 00:00:26.526
+Các khái niệm mở đầu.
 
 6
-00:00:33.231 --> 00:00:38.498
-Hai vectơ cùng phương khi giá của chúng song song hoặc trùng nhau.
+00:00:26.876 --> 00:00:31.735
+Vectơ AB có điểm đầu a, điểm cuối bê.
 
 7
-00:00:38.848 --> 00:00:43.357
-Hai vectơ cùng phương thì cùng hướng hoặc ngược hướng.
+00:00:32.085 --> 00:00:36.415
+Độ dài vectơ AB bằng đoạn AB.
 
 8
-00:00:44.207 --> 00:00:49.534
-Hai vectơ bằng nhau khi chúng cùng hướng và có cùng độ dài.
+00:00:36.765 --> 00:00:40.718
+Vectơ-không có điểm đầu trùng điểm cuối.
 
 9
-00:00:51.884 --> 00:00:58.497
-Quy tắc ba điểm: vectơ AB cộng vectơ BC bằng vectơ AC.
+00:00:41.568 --> 00:00:46.836
+Hai vectơ cùng phương khi giá của chúng song song hoặc trùng nhau.
 
 10
-00:00:58.847 --> 00:01:06.544
-Với hình bình hành ABCD, vectơ AB cộng vectơ AD bằng vectơ AC.
+00:00:47.186 --> 00:00:51.694
+Hai vectơ cùng phương thì cùng hướng hoặc ngược hướng.
 
 11
-00:01:06.894 --> 00:01:13.392
-Quy tắc hiệu: vectơ OB trừ vectơ OA bằng vectơ AB.
+00:00:52.544 --> 00:00:58.808
+Vectơ a bằng vectơ bê khi hai vectơ cùng hướng và cùng độ dài.
 
 12
-00:01:14.242 --> 00:01:21.270
-Nếu I là trung điểm AB thì vectơ IA cộng vectơ IB bằng vectơ-không.
+00:01:01.158 --> 00:01:03.140
+Hai.
 
 13
-00:01:21.620 --> 00:01:28.807
-Nếu G là trọng tâm tam giác thì tổng ba vectơ từ G đến ba đỉnh bằng vectơ-không.
+00:01:03.490 --> 00:01:07.970
+Tổng, hiệu và tích của vectơ với một số.
 
 14
-00:01:29.657 --> 00:01:37.527
-Tích của số k với vectơ a cùng hướng với vectơ a khi k dương, ngược hướng khi k âm.
+00:01:08.320 --> 00:01:14.933
+Quy tắc ba điểm: vectơ AB cộng vectơ BC bằng vectơ AC.
 
 15
-00:01:37.877 --> 00:01:42.910
-Ba điểm thẳng hàng khi hai vectơ tạo bởi chúng cùng phương.
+00:01:15.283 --> 00:01:22.690
+Hình bình hành ABCD: vectơ AB cộng vectơ AD bằng vectơ AC.
 
 16
-00:01:45.260 --> 00:01:51.315
-Tọa độ vectơ AB bằng tọa độ điểm cuối trừ tọa độ điểm đầu.
+00:01:23.040 --> 00:01:29.129
+Hiệu: vectơ OB trừ vectơ OA bằng vectơ AB.
 
 17
-00:01:51.665 --> 00:01:57.254
-Độ dài vectơ bằng căn bậc hai của tổng bình phương hai tọa độ.
+00:01:29.979 --> 00:01:41.071
+Điểm i là trung điểm AB: vectơ IA cộng vectơ IB bằng vectơ-không, vectơ MA cộng vectơ MB bằng hai vectơ MI.
 
 18
-00:01:58.104 --> 00:02:05.428
-Cộng, trừ vectơ thì cộng, trừ từng tọa độ; nhân với một số thì nhân từng tọa độ.
+00:01:41.421 --> 00:01:50.626
+G là trọng tâm tam giác ABC: vectơ GA cộng vectơ GB cộng vectơ GC bằng vectơ-không.
 
 19
-00:02:05.778 --> 00:02:14.118
-Tọa độ trung điểm là trung bình cộng tọa độ hai đầu mút; tọa độ trọng tâm là trung bình cộng tọa độ ba đỉnh.
+00:01:51.476 --> 00:02:05.145
+Vectơ ca nhân vectơ a cùng hướng với vectơ a nếu ca lớn hơn không, ngược hướng nếu ca nhỏ hơn không, và có độ dài bằng giá trị tuyệt đối của ca nhân độ dài vectơ a.
 
 20
-00:02:16.468 --> 00:02:22.680
-Tích vô hướng của hai vectơ bằng tích hai độ dài nhân côsin góc giữa chúng.
+00:02:05.495 --> 00:02:13.970
+Vectơ bê cùng phương với vectơ a khác vectơ không khi và chỉ khi vectơ bê bằng ca nhân vectơ a.
 
 21
-00:02:23.030 --> 00:02:28.242
-Hai vectơ vuông góc khi và chỉ khi tích vô hướng bằng không.
+00:02:14.320 --> 00:02:22.573
+Ba điểm a, bê, xê thẳng hàng khi và chỉ khi vectơ AB bằng ca nhân vectơ AC.
 
 22
-00:02:29.092 --> 00:02:35.705
-Theo tọa độ, tích vô hướng bằng hoành độ nhân hoành độ cộng tung độ nhân tung độ.
+00:02:24.923 --> 00:02:26.906
+Ba.
 
 23
-00:02:36.055 --> 00:02:40.504
-Từ đó tính được côsin góc giữa hai vectơ.
+00:02:27.256 --> 00:02:30.594
+Vectơ trong mặt phẳng tọa độ.
 
 24
-00:02:42.854 --> 00:02:50.436
-Chú ý vectơ AB trừ vectơ AC bằng vectơ CB, không phải vectơ BC.
+00:02:30.944 --> 00:02:39.598
+Vectơ u có tọa độ ích, y khi và chỉ khi vectơ u bằng ích lần vectơ i cộng y lần vectơ j.
 
 25
-00:02:50.786 --> 00:02:55.383
-Tọa độ vectơ luôn lấy điểm cuối trừ điểm đầu.
+00:02:39.948 --> 00:02:44.894
+Độ dài vectơ u bằng căn của ích bình cộng y bình.
 
 26
-00:02:56.233 --> 00:02:59.979
-Tọa độ trọng tâm nhớ chia cho ba.
+00:02:45.244 --> 00:02:57.070
+Với a có tọa độ ích a, y a và bê có tọa độ ích bê, y bê, vectơ AB có tọa độ ích bê trừ ích a, y bê trừ y a.
 
 27
-00:03:00.329 --> 00:03:05.422
-Tích vô hướng là một số, không phải là một vectơ.
+00:02:57.920 --> 00:03:06.188
+Vectơ u cộng hoặc trừ vectơ vê có tọa độ ích cộng hoặc trừ ích phẩy, y cộng hoặc trừ y phẩy.
 
 28
-00:03:07.772 --> 00:03:11.872
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:03:06.538 --> 00:03:12.012
+Vectơ ca nhân vectơ u có tọa độ ca ích, ca y.
 
 29
-00:03:12.222 --> 00:03:19.494
+00:03:12.362 --> 00:03:19.241
+Trung điểm i có tọa độ ích a cộng ích bê chia hai, y a cộng y bê chia hai.
+
+30
+00:03:19.591 --> 00:03:28.122
+Trọng tâm G có tọa độ ích a cộng ích bê cộng ích xê chia ba, y a cộng y bê cộng y xê chia ba.
+
+31
+00:03:30.472 --> 00:03:32.456
+Bốn.
+
+32
+00:03:32.806 --> 00:03:36.203
+Tích vô hướng của hai vectơ.
+
+33
+00:03:36.553 --> 00:03:45.614
+Tích vô hướng vectơ a nhân vectơ bê bằng độ dài vectơ a nhân độ dài vectơ bê nhân cô sin góc giữa hai vectơ.
+
+34
+00:03:45.964 --> 00:03:52.335
+Vectơ a vuông góc với vectơ bê khi và chỉ khi tích vô hướng bằng không.
+
+35
+00:03:52.685 --> 00:03:58.782
+Bình phương vô hướng của vectơ a bằng bình phương độ dài vectơ a.
+
+36
+00:03:59.632 --> 00:04:06.571
+Biểu thức tọa độ: vectơ a bằng ích, y, vectơ bê bằng ích phẩy, y phẩy.
+
+37
+00:04:06.921 --> 00:04:11.310
+Tích vô hướng bằng ích ích phẩy cộng y y phẩy.
+
+38
+00:04:11.660 --> 00:04:21.827
+Cô sin góc giữa hai vectơ bằng ích ích phẩy cộng y y phẩy, chia cho căn của ích bình cộng y bình nhân căn của ích phẩy bình cộng y phẩy bình.
+
+39
+00:04:24.177 --> 00:04:27.602
+Ghi nhớ và sai lầm thường gặp.
+
+40
+00:04:27.952 --> 00:04:34.946
+Vectơ AB trừ vectơ AC bằng vectơ CB, không phải vectơ BC.
+
+41
+00:04:35.296 --> 00:04:40.536
+Tọa độ vectơ AB là tọa độ điểm cuối trừ điểm đầu.
+
+42
+00:04:41.386 --> 00:04:44.839
+Tọa độ trọng tâm phải chia ba.
+
+43
+00:04:45.189 --> 00:04:49.668
+Tích vô hướng là một số, không phải vectơ.
+
+44
+00:04:52.018 --> 00:04:56.118
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+45
+00:04:56.468 --> 00:05:03.740
 Bây giờ các em làm năm câu trắc nghiệm của chương ngay bên dưới video để tự kiểm tra nhé.
