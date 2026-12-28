@@ -13,49 +13,89 @@ Chào các em.
 Bài hai mươi tư tìm hiểu phép chiếu vuông góc, định lí ba đường vuông góc và cách xác định góc giữa đường thẳng và mặt phẳng.
 
 4
-00:00:19.728 --> 00:00:27.137
-Hình chiếu vuông góc của một điểm lên mặt phẳng là chân đường vuông góc hạ từ điểm đó xuống mặt phẳng.
+00:00:19.728 --> 00:00:21.710
+Một.
 
 5
-00:00:27.987 --> 00:00:38.469
-Định lí ba đường vuông góc: một đường thẳng nằm trong mặt phẳng vuông góc với một đường thẳng khi và chỉ khi nó vuông góc với hình chiếu của đường thẳng đó.
+00:00:22.060 --> 00:00:24.576
+Phép chiếu vuông góc.
 
 6
-00:00:40.819 --> 00:00:48.685
-Góc giữa đường thẳng và mặt phẳng là góc giữa đường thẳng đó và hình chiếu vuông góc của nó trên mặt phẳng.
+00:00:24.926 --> 00:00:34.534
+Hình chiếu vuông góc của điểm em lên mặt phẳng pê là giao điểm hát của mặt phẳng pê với đường thẳng qua em và vuông góc với mặt phẳng pê.
 
 7
-00:00:49.535 --> 00:00:58.637
-Quy ước: đường thẳng vuông góc với mặt phẳng thì góc bằng chín mươi độ; song song hoặc nằm trong mặt phẳng thì góc bằng không độ.
+00:00:35.384 --> 00:00:44.427
+Định lí ba đường vuông góc: đường thẳng a nằm trong mặt phẳng pê, bê phẩy là hình chiếu của đường thẳng bê lên mặt phẳng pê.
 
 8
-00:01:00.987 --> 00:01:08.891
-Tìm giao điểm của đường thẳng với mặt phẳng, lấy một điểm trên đường thẳng và hạ đường vuông góc xuống mặt phẳng.
+00:00:44.777 --> 00:00:50.974
+Khi đó a vuông góc với bê khi và chỉ khi a vuông góc với bê phẩy.
 
 9
-00:01:09.241 --> 00:01:13.777
-Góc cần tìm nằm trong tam giác vuông vừa tạo ra.
+00:00:53.324 --> 00:00:55.301
+Hai.
 
 10
-00:01:14.627 --> 00:01:22.356
-Với hình chóp có cạnh bên vuông góc với đáy, góc giữa một cạnh bên khác và đáy nằm ở đỉnh thuộc đáy.
+00:00:55.651 --> 00:00:59.104
+Góc giữa đường thẳng và mặt phẳng.
 
 11
-00:01:22.706 --> 00:01:28.474
-Thực tế, đó là góc nghiêng của dây néo cột hay thang dựa tường.
+00:00:59.454 --> 00:01:09.736
+Đường thẳng đê không vuông góc với mặt phẳng pê: góc giữa đê và mặt phẳng pê là góc giữa đê và hình chiếu đê phẩy của nó trên mặt phẳng pê.
 
 12
-00:01:30.824 --> 00:01:39.196
-Góc giữa đường thẳng và mặt phẳng là góc với hình chiếu của nó, không phải với một đường thẳng bất kì trong mặt phẳng.
+00:01:10.586 --> 00:01:16.234
+Quy ước: đê vuông góc với mặt phẳng pê thì góc bằng chín mươi độ.
 
 13
-00:01:40.046 --> 00:01:46.631
-Đỉnh của góc là giao điểm của đường thẳng với mặt phẳng, không phải chân đường vuông góc.
+00:01:16.584 --> 00:01:22.975
+Đê song song với mặt phẳng pê hoặc nằm trong mặt phẳng pê thì góc bằng không độ.
 
 14
-00:01:48.981 --> 00:01:53.081
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:25.325 --> 00:01:27.308
+Ba.
 
 15
-00:01:53.431 --> 00:02:00.804
+00:01:27.658 --> 00:01:29.929
+Cách xác định.
+
+16
+00:01:30.279 --> 00:01:34.554
+Tìm giao điểm a của đê với mặt phẳng pê.
+
+17
+00:01:34.904 --> 00:01:40.493
+Lấy điểm ét thuộc đê, hạ ét hát vuông góc với mặt phẳng pê.
+
+18
+00:01:40.843 --> 00:01:48.103
+Góc cần tìm là góc ét a hát, và tang của góc ét a hát bằng ét hát chia a hát.
+
+19
+00:01:48.953 --> 00:01:57.559
+Hình chóp có ét a vuông góc với mặt phẳng a bê xê đê: góc giữa ét xê và mặt đáy là góc ét xê a.
+
+20
+00:01:57.909 --> 00:02:02.600
+Thực tế: góc nghiêng của dây néo, của thang dựa tường.
+
+21
+00:02:04.950 --> 00:02:08.375
+Ghi nhớ và sai lầm thường gặp.
+
+22
+00:02:08.725 --> 00:02:16.831
+Góc giữa đường thẳng và mặt phẳng là góc với hình chiếu, không phải góc với một đường thẳng bất kì trong mặt phẳng.
+
+23
+00:02:17.681 --> 00:02:24.267
+Đỉnh của góc là giao điểm của đường thẳng với mặt phẳng, không phải chân đường vuông góc.
+
+24
+00:02:26.617 --> 00:02:30.717
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+25
+00:02:31.067 --> 00:02:38.440
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
