@@ -13,41 +13,89 @@ Chào các em.
 Bài hai mươi sáu tìm hiểu các loại khoảng cách trong không gian và cách tính.
 
 4
-00:00:16.696 --> 00:00:23.764
-Khoảng cách từ một điểm đến đường thẳng hay mặt phẳng là độ dài đoạn vuông góc hạ từ điểm đó.
+00:00:16.696 --> 00:00:18.680
+Một.
 
 5
-00:00:24.614 --> 00:00:31.404
-Đoạn vuông góc là đoạn ngắn nhất trong các đoạn nối điểm đó với các điểm của mặt phẳng.
+00:00:19.030 --> 00:00:21.840
+Khoảng cách từ một điểm.
 
 6
-00:00:33.754 --> 00:00:44.321
-Khoảng cách giữa đường thẳng và mặt phẳng song song, hay giữa hai mặt phẳng song song, bằng khoảng cách từ một điểm bất kì của đối tượng này đến đối tượng kia.
+00:00:22.190 --> 00:00:30.006
+Khoảng cách từ điểm em đến đường thẳng đen-ta bằng em hát, với hát là hình chiếu của em trên đen-ta.
 
 7
-00:00:45.171 --> 00:00:51.900
-Chiều cao của căn phòng chính là khoảng cách giữa hai mặt phẳng song song là sàn và trần.
+00:00:30.356 --> 00:00:38.025
+Khoảng cách từ điểm em đến mặt phẳng pê bằng em hát, với hát là hình chiếu của em trên mặt phẳng pê.
 
 8
-00:00:54.250 --> 00:01:03.003
-Khoảng cách giữa hai đường thẳng chéo nhau là độ dài đoạn vuông góc chung, đoạn này cắt và vuông góc với cả hai đường thẳng.
+00:00:38.875 --> 00:00:48.760
+Em hát là đoạn ngắn nhất nối em với một điểm của mặt phẳng pê: em hát nhỏ hơn hoặc bằng em en với mọi điểm en thuộc mặt phẳng pê.
 
 9
-00:01:03.853 --> 00:01:11.441
-Cách thường dùng là chuyển về khoảng cách từ đường thẳng này đến mặt phẳng chứa đường kia và song song với nó.
+00:00:51.110 --> 00:00:53.092
+Hai.
 
 10
-00:01:13.791 --> 00:01:19.058
-Khoảng cách luôn đo theo đoạn vuông góc, đoạn xiên luôn dài hơn.
+00:00:53.442 --> 00:00:57.161
+Khoảng cách giữa các đối tượng song song.
 
 11
-00:01:19.908 --> 00:01:30.231
-Với hình lập phương cạnh a, khoảng cách giữa hai mặt đối diện bằng a, khoảng cách từ một đỉnh đến đường chéo mặt không chứa nó bằng nửa đường chéo.
+00:00:57.511 --> 00:01:07.251
+Đường thẳng a song song với mặt phẳng pê: khoảng cách giữa a và mặt phẳng pê bằng khoảng cách từ điểm em bất kì trên a đến mặt phẳng pê.
 
 12
-00:01:32.581 --> 00:01:36.681
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:07.601 --> 00:01:16.886
+Mặt phẳng pê song song với mặt phẳng quy: khoảng cách giữa hai mặt phẳng bằng khoảng cách từ điểm em thuộc mặt phẳng pê đến mặt phẳng quy.
 
 13
-00:01:37.031 --> 00:01:44.405
+00:01:17.736 --> 00:01:25.052
+Thực tế: chiều cao căn phòng là khoảng cách giữa sàn và trần, là hai mặt phẳng song song.
+
+14
+00:01:27.402 --> 00:01:29.384
+Ba.
+
+15
+00:01:29.734 --> 00:01:33.393
+Khoảng cách giữa hai đường thẳng chéo nhau.
+
+16
+00:01:33.743 --> 00:01:40.301
+Đường vuông góc chung cắt cả hai đường thẳng a, bê và vuông góc với cả hai.
+
+17
+00:01:40.651 --> 00:01:45.628
+Khoảng cách giữa a và bê là độ dài đoạn vuông góc chung.
+
+18
+00:01:46.478 --> 00:01:56.617
+Cách thường dùng: khoảng cách giữa a và bê bằng khoảng cách giữa a và mặt phẳng pê, với mặt phẳng pê chứa bê và song song với a.
+
+19
+00:01:58.967 --> 00:02:02.392
+Ghi nhớ và sai lầm thường gặp.
+
+20
+00:02:02.742 --> 00:02:06.226
+Khoảng cách luôn đo theo đoạn vuông góc.
+
+21
+00:02:06.576 --> 00:02:09.454
+Đoạn xiên luôn dài hơn.
+
+22
+00:02:10.304 --> 00:02:15.953
+Hình lập phương cạnh a: khoảng cách giữa hai mặt đối diện bằng a.
+
+23
+00:02:16.303 --> 00:02:22.243
+Khoảng cách từ đỉnh a đến đường chéo bê đê bằng a căn hai chia hai.
+
+24
+00:02:24.593 --> 00:02:28.693
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+25
+00:02:29.043 --> 00:02:36.416
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
