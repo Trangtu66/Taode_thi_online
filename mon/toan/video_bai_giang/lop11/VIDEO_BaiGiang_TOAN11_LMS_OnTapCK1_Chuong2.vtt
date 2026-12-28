@@ -17,61 +17,105 @@ Chương hai gồm ba bài: dãy số, cấp số cộng và cấp số nhân.
 Chúng ta cùng nhìn lại các công thức quan trọng.
 
 5
-00:00:20.150 --> 00:00:25.477
-Dãy số là một hàm số xác định trên tập các số nguyên dương.
+00:00:20.150 --> 00:00:22.133
+Một.
 
 6
-00:00:25.827 --> 00:00:33.643
-Ta có thể cho dãy số bằng công thức số hạng tổng quát, bằng hệ thức truy hồi hoặc bằng cách mô tả.
+00:00:22.483 --> 00:00:24.688
+Dãy số.
 
 7
-00:00:34.493 --> 00:00:42.718
-Dãy số tăng khi mỗi số hạng lớn hơn số hạng đứng trước, giảm khi mỗi số hạng nhỏ hơn số hạng đứng trước.
+00:00:25.038 --> 00:00:30.365
+Dãy số u en là hàm số xác định trên tập số nguyên dương.
 
 8
-00:00:43.068 --> 00:00:48.133
-Dãy bị chặn khi mọi số hạng nằm giữa hai số cố định.
+00:00:30.715 --> 00:00:38.384
+Dãy số được cho bằng công thức số hạng tổng quát, bằng hệ thức truy hồi, hoặc bằng cách mô tả.
 
 9
-00:00:50.483 --> 00:00:56.484
-Cấp số cộng: mỗi số hạng bằng số hạng trước cộng với công sai đê.
+00:00:39.234 --> 00:00:48.221
+Dãy số tăng nếu u en cộng một lớn hơn u en, giảm nếu u en cộng một nhỏ hơn u en, với mọi en.
 
 10
-00:00:56.834 --> 00:01:01.840
-Số hạng tổng quát là u một cộng en trừ một nhân đê.
+00:00:48.571 --> 00:00:56.669
+Dãy số bị chặn nếu có em nhỏ hơn hoặc bằng u en nhỏ hơn hoặc bằng em lớn, với mọi en.
 
 11
-00:01:02.690 --> 00:01:10.087
-Tổng en số hạng đầu bằng en nhân tổng số hạng đầu và số hạng cuối, rồi chia hai.
+00:00:59.019 --> 00:01:01.002
+Hai.
 
 12
-00:01:12.437 --> 00:01:18.494
-Cấp số nhân: mỗi số hạng bằng số hạng trước nhân với công bội quy.
+00:01:01.352 --> 00:01:03.576
+Cấp số cộng.
 
 13
-00:01:18.844 --> 00:01:23.790
-Số hạng tổng quát là u một nhân quy mũ en trừ một.
+00:01:03.926 --> 00:01:10.678
+Cấp số cộng: u en cộng một bằng u en cộng đê, với đê là công sai.
 
 14
-00:01:24.640 --> 00:01:33.727
-Tổng en số hạng đầu của cấp số nhân với công bội khác một bằng u một nhân một trừ quy mũ en, chia cho một trừ quy.
+00:01:11.028 --> 00:01:16.442
+Số hạng tổng quát u en bằng u một cộng en trừ một nhân đê.
 
 15
-00:01:36.077 --> 00:01:42.368
-Cấp số cộng là cộng thêm công sai, cấp số nhân là nhân với công bội.
+00:01:16.792 --> 00:01:25.514
+Số hạng u ca bằng u ca trừ một cộng u ca cộng một, tất cả chia hai, với ca lớn hơn hoặc bằng hai.
 
 16
-00:01:42.718 --> 00:01:47.049
-Số hạng thứ en dùng en trừ một bước nhảy.
+00:01:26.364 --> 00:01:33.152
+Tổng en số hạng đầu: ét en bằng en nhân u một cộng u en, chia hai.
 
 17
-00:01:47.899 --> 00:01:53.051
-Công thức tổng của cấp số nhân chỉ dùng khi công bội khác một.
+00:01:33.502 --> 00:01:40.322
+Hoặc ét en bằng en nhân hai u một cộng en trừ một nhân đê, tất cả chia hai.
 
 18
-00:01:55.401 --> 00:01:59.501
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:42.672 --> 00:01:44.654
+Ba.
 
 19
-00:01:59.851 --> 00:02:07.123
+00:01:45.004 --> 00:01:47.273
+Cấp số nhân.
+
+20
+00:01:47.623 --> 00:01:54.361
+Cấp số nhân: u en cộng một bằng u en nhân quy, với quy là công bội.
+
+21
+00:01:54.711 --> 00:02:00.038
+Số hạng tổng quát u en bằng u một nhân quy mũ en trừ một.
+
+22
+00:02:00.388 --> 00:02:07.704
+Bình phương u ca bằng u ca trừ một nhân u ca cộng một, với ca lớn hơn hoặc bằng hai.
+
+23
+00:02:08.554 --> 00:02:17.454
+Tổng en số hạng đầu: ét en bằng u một nhân một trừ quy mũ en, chia cho một trừ quy, với quy khác một.
+
+24
+00:02:17.804 --> 00:02:22.134
+Nếu quy bằng một thì ét en bằng en u một.
+
+25
+00:02:24.484 --> 00:02:27.909
+Ghi nhớ và sai lầm thường gặp.
+
+26
+00:02:28.259 --> 00:02:33.995
+Cấp số cộng là cộng thêm đê, cấp số nhân là nhân với quy.
+
+27
+00:02:34.345 --> 00:02:39.497
+Số hạng thứ en dùng en trừ một, chứ không phải en.
+
+28
+00:02:40.347 --> 00:02:48.485
+Công thức ét en bằng u một nhân một trừ quy mũ en, chia cho một trừ quy, chỉ dùng khi quy khác một.
+
+29
+00:02:50.835 --> 00:02:54.935
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+30
+00:02:55.285 --> 00:03:02.557
 Bây giờ các em làm năm câu trắc nghiệm của chương ngay bên dưới video để tự kiểm tra nhé.
