@@ -13,77 +13,137 @@ Chào các em.
 Chương ba gồm giá trị lượng giác của góc từ 0° đến 180°, và các hệ thức lượng trong tam giác.
 
 4
-00:00:18.665 --> 00:00:25.739
-Lấy điểm M trên nửa đường tròn đơn vị sao cho góc xOM bằng α.
+00:00:18.665 --> 00:00:20.643
+Một.
 
 5
-00:00:26.089 --> 00:00:35.779
-Tung độ của M là sin, hoành độ là côsin; tang bằng tung độ chia hoành độ, côtang bằng hoành độ chia tung độ.
+00:00:20.993 --> 00:00:26.379
+Giá trị lượng giác của góc từ 0° đến 180°.
 
 6
-00:00:36.629 --> 00:00:43.398
-Hai góc bù nhau có sin bằng nhau, còn côsin, tang và côtang đối nhau.
+00:00:26.729 --> 00:00:34.748
+Điểm M có tọa độ ích không, y không trên nửa đường tròn đơn vị, góc xOM bằng an-pha.
 
 7
-00:00:44.248 --> 00:00:49.635
-Sin của góc từ 0° đến 180° luôn không âm.
+00:00:35.098 --> 00:00:39.818
+Sin an-pha bằng y không, cô sin an-pha bằng ích không.
 
 8
-00:00:49.985 --> 00:00:54.712
-Với góc tù, côsin, tang và côtang đều âm.
+00:00:40.168 --> 00:00:45.895
+Tang an-pha bằng y không chia ích không, với an-pha khác chín mươi độ.
 
 9
-00:00:55.062 --> 00:01:00.155
-Các em cần thuộc bảng giá trị lượng giác của các góc đặc biệt.
+00:00:46.245 --> 00:00:53.795
+Cô tang an-pha bằng ích không chia y không, với an-pha khác không độ và một trăm tám mươi độ.
 
 10
-00:01:02.505 --> 00:01:11.798
-Định lí côsin: bình phương một cạnh bằng tổng bình phương hai cạnh kia trừ đi hai lần tích của chúng nhân côsin góc xen giữa.
+00:00:54.645 --> 00:01:01.066
+Hai góc bù nhau: sin của một trăm tám mươi độ trừ an-pha bằng sin an-pha.
 
 11
-00:01:12.148 --> 00:01:16.891
-Từ đó tính được côsin của một góc khi biết ba cạnh.
+00:01:01.416 --> 00:01:07.671
+Cô sin của một trăm tám mươi độ trừ an-pha bằng trừ cô sin an-pha.
 
 12
-00:01:17.741 --> 00:01:26.472
-Định lí sin: tỉ số giữa mỗi cạnh và sin góc đối diện đều bằng hai lần bán kính đường tròn ngoại tiếp tam giác.
+00:01:08.021 --> 00:01:13.522
+Tang của một trăm tám mươi độ trừ an-pha bằng trừ tang an-pha.
 
 13
-00:01:27.322 --> 00:01:34.054
-Biết hai cạnh và góc xen giữa, hoặc biết ba cạnh, ta dùng định lí côsin.
+00:01:13.872 --> 00:01:20.156
+Cô tang của một trăm tám mươi độ trừ an-pha bằng trừ cô tang an-pha.
 
 14
-00:01:34.404 --> 00:01:41.311
-Biết một cạnh và hai góc, ta dùng định lí sin cùng tổng ba góc bằng 180°.
+00:01:21.006 --> 00:01:28.223
+Sin an-pha lớn hơn hoặc bằng không với mọi an-pha từ không độ đến một trăm tám mươi độ.
 
 15
-00:01:43.661 --> 00:01:49.076
-Diện tích tam giác bằng một nửa tích hai cạnh nhân sin góc xen giữa.
+00:01:28.573 --> 00:01:32.650
+Góc tù có cô sin, tang, cô tang âm.
 
 16
-00:01:49.926 --> 00:01:59.177
-Diện tích còn bằng tích ba cạnh chia bốn lần bán kính đường tròn ngoại tiếp, hoặc bằng nửa chu vi nhân bán kính đường tròn nội tiếp.
+00:01:33.000 --> 00:01:39.995
+Đặc biệt: sin ba mươi độ bằng một phần hai, cô sin sáu mươi độ bằng một phần hai.
 
 17
-00:02:00.027 --> 00:02:10.330
-Khi biết ba cạnh, ta dùng công thức Hê-rông: diện tích bằng căn bậc hai của nửa chu vi nhân với hiệu của nửa chu vi và từng cạnh.
+00:01:40.345 --> 00:01:49.943
+Sin sáu mươi độ bằng căn ba chia hai, cô sin một trăm hai mươi độ bằng trừ một phần hai, tang một trăm ba mươi lăm độ bằng trừ một.
 
 18
-00:02:12.680 --> 00:02:16.340
-Nhớ định lí côsin mang dấu trừ.
+00:01:52.293 --> 00:01:54.276
+Hai.
 
 19
-00:02:16.690 --> 00:02:22.163
-Khi góc tù, côsin âm nên cạnh đối diện là cạnh lớn nhất.
+00:01:54.626 --> 00:01:58.087
+Định lí côsin, định lí sin.
 
 20
-00:02:23.013 --> 00:02:30.193
-Hai lỗi hay gặp là quên khai căn khi tính cạnh, và quên nhân một phần hai khi tính diện tích.
+00:01:58.437 --> 00:02:05.169
+Định lí cô sin: a bình bằng bê bình cộng xê bình trừ hai bê xê cô sin a.
 
 21
-00:02:32.543 --> 00:02:36.643
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:02:05.519 --> 00:02:12.835
+Hệ quả: cô sin a bằng bê bình cộng xê bình trừ a bình, chia cho hai bê xê.
 
 22
-00:02:36.993 --> 00:02:44.265
+00:02:13.685 --> 00:02:24.940
+Định lí sin: a chia sin a bằng bê chia sin bê, bằng xê chia sin xê, bằng hai e rờ, với e rờ là bán kính đường tròn ngoại tiếp.
+
+23
+00:02:25.790 --> 00:02:33.483
+Giải tam giác: biết hai cạnh và góc xen giữa, hoặc biết ba cạnh, thì dùng định lí cô sin.
+
+24
+00:02:33.833 --> 00:02:41.349
+Biết một cạnh và hai góc thì dùng định lí sin và a cộng bê cộng xê bằng 180°.
+
+25
+00:02:43.699 --> 00:02:45.680
+Ba.
+
+26
+00:02:46.030 --> 00:02:49.309
+Công thức tính diện tích tam giác.
+
+27
+00:02:49.659 --> 00:02:58.702
+Diện tích ét bằng một phần hai bê xê sin a, bằng một phần hai xê a sin bê, bằng một phần hai a bê sin xê.
+
+28
+00:02:59.552 --> 00:03:05.653
+Ét bằng a bê xê chia bốn e rờ, bằng pê nhân e rờ nhỏ.
+
+29
+00:03:06.003 --> 00:03:14.490
+Trong đó pê bằng a cộng bê cộng xê chia hai là nửa chu vi, e rờ nhỏ là bán kính đường tròn nội tiếp.
+
+30
+00:03:15.340 --> 00:03:22.980
+Công thức Hê-rông: ét bằng căn của pê nhân pê trừ a, nhân pê trừ bê, nhân pê trừ xê.
+
+31
+00:03:25.330 --> 00:03:28.755
+Ghi nhớ và sai lầm thường gặp.
+
+32
+00:03:29.105 --> 00:03:36.540
+Định lí cô sin có dấu trừ: a bình bằng bê bình cộng xê bình trừ hai bê xê cô sin a.
+
+33
+00:03:36.890 --> 00:03:44.131
+Với góc tù, cô sin a nhỏ hơn không nên a bình lớn hơn bê bình cộng xê bình.
+
+34
+00:03:44.981 --> 00:03:48.406
+Tính xong a bình nhớ khai căn.
+
+35
+00:03:48.756 --> 00:03:52.475
+Tính diện tích nhớ nhân một phần hai.
+
+36
+00:03:54.825 --> 00:03:58.925
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+37
+00:03:59.275 --> 00:04:06.547
 Bây giờ các em làm năm câu trắc nghiệm của chương ngay bên dưới video để tự kiểm tra nhé.
