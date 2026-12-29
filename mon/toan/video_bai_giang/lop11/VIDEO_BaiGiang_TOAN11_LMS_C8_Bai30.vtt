@@ -1,0 +1,85 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.859
+Chào các em.
+
+2
+00:00:03.209 --> 00:00:07.727
+Đây là video tóm tắt lý thuyết bài ba mươi.
+
+3
+00:00:08.077 --> 00:00:16.332
+Bài ba mươi nêu công thức nhân xác suất cho hai biến cố độc lập và cách vận dụng để tính xác suất trong thực tế.
+
+4
+00:00:18.682 --> 00:00:20.665
+Một.
+
+5
+00:00:21.015 --> 00:00:24.761
+Công thức nhân cho hai biến cố độc lập.
+
+6
+00:00:25.111 --> 00:00:31.905
+Nếu a và bê độc lập thì pê của a bê bằng pê của a nhân pê của bê.
+
+7
+00:00:32.755 --> 00:00:39.720
+Nếu pê của a bê khác pê của a nhân pê của bê thì a và bê không độc lập.
+
+8
+00:00:40.570 --> 00:00:45.428
+Ví dụ: gieo một đồng xu và một con xúc xắc.
+
+9
+00:00:45.778 --> 00:00:53.860
+Xác suất đồng xu sấp và xúc xắc ra mặt sáu bằng một phần hai nhân một phần sáu, bằng một phần mười hai.
+
+10
+00:00:56.210 --> 00:00:58.188
+Hai.
+
+11
+00:00:58.538 --> 00:01:01.690
+Vận dụng, sơ đồ hình cây.
+
+12
+00:01:02.040 --> 00:01:08.423
+Hai xạ thủ bắn độc lập, xác suất trúng là không phẩy tám và không phẩy bảy.
+
+13
+00:01:08.773 --> 00:01:16.001
+Xác suất cả hai cùng trúng bằng không phẩy tám nhân không phẩy bảy, bằng không phẩy năm mươi sáu.
+
+14
+00:01:16.851 --> 00:01:24.779
+Xác suất có ít nhất một người trúng bằng một trừ không phẩy hai nhân không phẩy ba, bằng không phẩy chín mươi tư.
+
+15
+00:01:25.129 --> 00:01:29.197
+Ta dùng biến cố đối và công thức nhân.
+
+16
+00:01:30.047 --> 00:01:37.041
+Với sơ đồ hình cây, xác suất của một nhánh đi bằng tích các xác suất ghi trên nhánh đó.
+
+17
+00:01:39.391 --> 00:01:42.816
+Ghi nhớ và sai lầm thường gặp.
+
+18
+00:01:43.166 --> 00:01:50.659
+Công thức nhân pê của a bê bằng pê của a nhân pê của bê chỉ dùng cho hai biến cố độc lập.
+
+19
+00:01:51.509 --> 00:02:00.499
+Ghi nhớ: cộng khi gặp chữ hoặc, với các biến cố xung khắc; nhân khi gặp chữ và, với các biến cố độc lập.
+
+20
+00:02:02.849 --> 00:02:06.949
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+21
+00:02:07.299 --> 00:02:14.673
+Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
