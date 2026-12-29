@@ -17,65 +17,109 @@ Chương ba gồm hai bài về các số đặc trưng đo mức độ phân t�
 Chúng ta cùng ôn lại công thức và ý nghĩa của chúng.
 
 5
-00:00:22.307 --> 00:00:30.175
-Khoảng biến thiên của mẫu số liệu ghép nhóm bằng đầu mút phải của nhóm cuối trừ đầu mút trái của nhóm đầu.
+00:00:22.307 --> 00:00:24.284
+Một.
 
 6
-00:00:31.025 --> 00:00:38.609
-Khoảng biến thiên dễ tính, nhưng bị ảnh hưởng mạnh bởi các giá trị ở hai đầu của mẫu số liệu.
+00:00:24.634 --> 00:00:26.833
+Khoảng biến thiên.
 
 7
-00:00:40.959 --> 00:00:49.545
-Để tính tứ phân vị thứ nhất, các em tìm nhóm đầu tiên có tần số tích lũy lớn hơn hoặc bằng en phần tư.
+00:00:27.183 --> 00:00:38.131
+Mẫu số liệu ghép nhóm có các nhóm từ a một đến a hai, từ a hai đến a ba, và cứ thế đến nhóm từ a ca đến a ca cộng một.
 
 8
-00:00:49.895 --> 00:00:54.372
-Sau đó áp dụng công thức nội suy trong nhóm đó.
+00:00:38.481 --> 00:00:47.556
+Khoảng biến thiên e rờ bằng a ca cộng một trừ a một, tức là đầu mút phải của nhóm cuối trừ đầu mút trái của nhóm đầu.
 
 9
-00:00:55.222 --> 00:01:00.287
-Tứ phân vị thứ ba tính tương tự với ba en phần tư.
+00:00:48.406 --> 00:00:56.603
+Khoảng biến thiên e rờ đơn giản, dễ tính, nhưng chịu ảnh hưởng mạnh của các giá trị ở hai đầu mẫu.
 
 10
-00:01:00.637 --> 00:01:07.865
-Khoảng tứ phân vị bằng Q₃ − Q₁, đo độ phân tán của nửa giữa mẫu số liệu.
+00:00:58.953 --> 00:01:00.937
+Hai.
 
 11
-00:01:10.215 --> 00:01:16.217
-Với mẫu ghép nhóm, ta dùng giá trị đại diện là trung điểm mỗi nhóm.
+00:01:01.287 --> 00:01:03.822
+Khoảng tứ phân vị.
 
 12
-00:01:16.567 --> 00:01:22.525
-Phương sai bằng trung bình cộng các bình phương độ lệch so với số trung bình.
+00:01:04.172 --> 00:01:13.144
+Nhóm từ a pê đến a pê cộng một chứa quy một là nhóm đầu tiên có tần số tích lũy lớn hơn hoặc bằng en phần tư.
 
 13
-00:01:23.375 --> 00:01:28.821
-Phương sai cũng bằng trung bình các bình phương trừ bình phương số trung bình.
+00:01:13.494 --> 00:01:21.854
+Khi đó quy một bằng a pê cộng với: en phần tư trừ xê, chia cho em pê, rồi nhân với hát.
 
 14
-00:01:29.171 --> 00:01:35.729
-Độ lệch chuẩn là căn bậc hai của phương sai, có cùng đơn vị với số liệu.
+00:01:22.204 --> 00:01:33.502
+Trong đó xê bằng em một cộng đến em pê trừ một, là tổng tần số các nhóm đứng trước, còn hát bằng a pê cộng một trừ a pê, là độ dài nhóm.
 
 15
-00:01:36.579 --> 00:01:41.671
-Các số đặc trưng này càng lớn thì số liệu càng phân tán.
+00:01:34.352 --> 00:01:38.887
+Quy ba tính tương tự, với ba en phần tư.
 
 16
-00:01:42.021 --> 00:01:47.201
-Khoảng tứ phân vị ít bị ảnh hưởng bởi các giá trị bất thường.
+00:01:39.237 --> 00:01:47.169
+Khoảng tứ phân vị đen ta quy bằng quy ba trừ quy một, đo độ phân tán của nửa giữa mẫu số liệu.
 
 17
-00:01:49.551 --> 00:01:57.470
-Phương sai trong sách giáo khoa chia cho en và tính bằng giá trị đại diện, không dùng đầu mút của nhóm.
+00:01:49.519 --> 00:01:51.501
+Ba.
 
 18
-00:01:58.320 --> 00:02:08.421
-Khi tìm tứ phân vị, các em dựa vào tần số tích lũy, và nhớ chỉ cộng tần số của các nhóm đứng trước nhóm chứa tứ phân vị.
+00:01:51.851 --> 00:01:55.070
+Phương sai và độ lệch chuẩn.
 
 19
-00:02:10.771 --> 00:02:14.871
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:55.420 --> 00:02:00.218
+Dùng giá trị đại diện ích i là trung điểm của nhóm.
 
 20
-00:02:15.221 --> 00:02:22.494
+00:02:00.568 --> 00:02:07.900
+Số trung bình ích ngang bằng em một ích một cộng đến em ca ích ca, tất cả chia cho en.
+
+21
+00:02:08.250 --> 00:02:18.846
+Phương sai ét bình bằng em một nhân bình phương của ích một trừ ích ngang, cộng đến em ca nhân bình phương của ích ca trừ ích ngang, tất cả chia cho en.
+
+22
+00:02:19.696 --> 00:02:29.413
+Công thức tương đương: ét bình bằng em một ích một bình cộng đến em ca ích ca bình, tất cả chia cho en, rồi trừ ích ngang bình.
+
+23
+00:02:29.763 --> 00:02:35.821
+Độ lệch chuẩn ét bằng căn của ét bình, cùng đơn vị với số liệu.
+
+24
+00:02:36.671 --> 00:02:44.009
+Khoảng biến thiên, khoảng tứ phân vị và độ lệch chuẩn càng lớn thì số liệu càng phân tán.
+
+25
+00:02:44.359 --> 00:02:49.336
+Khoảng tứ phân vị ít bị ảnh hưởng bởi giá trị bất thường.
+
+26
+00:02:51.686 --> 00:02:55.111
+Ghi nhớ và sai lầm thường gặp.
+
+27
+00:02:55.461 --> 00:03:03.980
+Phương sai mẫu ghép nhóm trong sách giáo khoa chia cho en, tính với giá trị đại diện của nhóm, không dùng đầu mút.
+
+28
+00:03:04.830 --> 00:03:09.965
+Tìm nhóm chứa quy một, quy ba bằng tần số tích lũy.
+
+29
+00:03:10.315 --> 00:03:16.572
+Nhớ cộng dồn đúng em một cộng đến em pê trừ một của các nhóm đứng trước.
+
+30
+00:03:18.922 --> 00:03:23.022
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+31
+00:03:23.372 --> 00:03:30.645
 Bây giờ các em làm năm câu trắc nghiệm của chương ngay bên dưới video để tự kiểm tra nhé.

@@ -13,57 +13,93 @@ Chào các em.
 Bài hai mươi bảy nêu công thức tính thể tích khối chóp, khối lăng trụ, khối chóp cụt đều và ứng dụng trong thực tế.
 
 4
-00:00:19.415 --> 00:00:24.567
-Thể tích khối chóp bằng một phần ba diện tích đáy nhân chiều cao.
+00:00:19.415 --> 00:00:21.399
+Một.
 
 5
-00:00:24.917 --> 00:00:29.045
-Chiều cao là khoảng cách từ đỉnh đến mặt đáy.
+00:00:21.749 --> 00:00:24.177
+Thể tích khối chóp.
 
 6
-00:00:29.895 --> 00:00:36.031
-Hình chóp có cạnh bên vuông góc với đáy thì chiều cao chính là cạnh bên đó.
+00:00:24.527 --> 00:00:35.182
+Thể tích khối chóp: vê bằng một phần ba ét nhân hát, trong đó ét là diện tích đáy, hát là chiều cao, tức khoảng cách từ đỉnh đến mặt đáy.
 
 7
-00:00:36.381 --> 00:00:40.978
-Hình chóp đều thì chân đường cao là tâm của đáy.
+00:00:36.032 --> 00:00:43.044
+Ví dụ: hình chóp có ét a vuông góc với đáy thì chiều cao hát bằng ét a.
 
 8
-00:00:43.328 --> 00:00:48.126
-Thể tích khối lăng trụ bằng diện tích đáy nhân chiều cao.
+00:00:43.394 --> 00:00:47.990
+Hình chóp đều thì chân đường cao là tâm của đáy.
 
 9
-00:00:48.476 --> 00:00:55.237
-Hình hộp chữ nhật có thể tích bằng tích ba kích thước, hình lập phương bằng cạnh mũ ba.
+00:00:50.340 --> 00:00:52.318
+Hai.
 
 10
-00:00:56.086 --> 00:01:00.916
-Với lăng trụ đứng, chiều cao bằng độ dài cạnh bên.
+00:00:52.668 --> 00:00:55.478
+Thể tích khối lăng trụ.
 
 11
-00:01:03.266 --> 00:01:11.606
-Thể tích khối chóp cụt đều bằng chiều cao chia ba, nhân với tổng diện tích hai đáy cộng căn bậc hai tích của chúng.
+00:00:55.828 --> 00:01:00.365
+Thể tích khối lăng trụ: vê bằng ét nhân hát.
 
 12
-00:01:12.456 --> 00:01:20.796
-Trong thực tế, chậu cây hay thùng đựng thường có dạng chóp cụt, còn bể nước, viên gạch có dạng lăng trụ.
+00:01:00.715 --> 00:01:04.902
+Hình hộp chữ nhật có vê bằng a bê xê.
 
 13
-00:01:23.146 --> 00:01:28.445
-Khối chóp có hệ số một phần ba, khối lăng trụ thì không.
+00:01:05.252 --> 00:01:09.233
+Hình lập phương có vê bằng a mũ ba.
 
 14
-00:01:28.795 --> 00:01:35.031
-Cùng đáy và chiều cao, thể tích khối chóp bằng một phần ba khối lăng trụ.
+00:01:10.083 --> 00:01:14.912
+Với lăng trụ đứng, chiều cao bằng độ dài cạnh bên.
 
 15
-00:01:35.881 --> 00:01:43.197
-Nhớ đổi đơn vị: một lít bằng một đề xi mét khối, bằng một nghìn xăng ti mét khối.
+00:01:17.262 --> 00:01:19.239
+Ba.
 
 16
-00:01:45.547 --> 00:01:49.647
-Các em vừa xem xong phần tóm tắt lý thuyết.
+00:01:19.589 --> 00:01:22.693
+Thể tích khối chóp cụt đều.
 
 17
-00:01:49.997 --> 00:01:57.370
+00:01:23.043 --> 00:01:32.042
+Thể tích khối chóp cụt đều: vê bằng hát chia ba, nhân với ét cộng căn của ét nhân ét phẩy, cộng ét phẩy.
+
+18
+00:01:32.392 --> 00:01:38.334
+Trong đó ét và ét phẩy là diện tích hai đáy, hát là chiều cao.
+
+19
+00:01:39.184 --> 00:01:44.137
+Thực tế: chậu cây, xô, thùng đựng có dạng chóp cụt.
+
+20
+00:01:44.487 --> 00:01:48.296
+Bể nước, viên gạch có dạng lăng trụ.
+
+21
+00:01:50.646 --> 00:01:54.071
+Ghi nhớ và sai lầm thường gặp.
+
+22
+00:01:54.421 --> 00:01:59.808
+Khối chóp có hệ số một phần ba, khối lăng trụ không có.
+
+23
+00:02:00.158 --> 00:02:07.186
+Cùng đáy, cùng chiều cao thì thể tích khối chóp bằng một phần ba thể tích khối lăng trụ.
+
+24
+00:02:08.036 --> 00:02:15.117
+Đổi đơn vị: một lít bằng một đề-xi-mét khối, bằng một nghìn xăng-ti-mét khối.
+
+25
+00:02:17.467 --> 00:02:21.567
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+26
+00:02:21.917 --> 00:02:29.291
 Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
