@@ -1,0 +1,85 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.863
+Chào các em.
+
+2
+00:00:03.213 --> 00:00:07.956
+Đây là video tóm tắt lý thuyết bài hai mươi chín.
+
+3
+00:00:08.306 --> 00:00:15.821
+Bài hai mươi chín nêu công thức cộng xác suất cho hai biến cố xung khắc và cho hai biến cố bất kì.
+
+4
+00:00:18.171 --> 00:00:20.153
+Một.
+
+5
+00:00:20.503 --> 00:00:24.338
+Công thức cộng cho hai biến cố xung khắc.
+
+6
+00:00:24.688 --> 00:00:31.684
+Nếu a và bê xung khắc thì pê của a hợp bê bằng pê của a cộng pê của bê.
+
+7
+00:00:32.534 --> 00:00:37.765
+Hệ quả: pê của a gạch bằng một trừ pê của a.
+
+8
+00:00:38.615 --> 00:00:46.256
+Ví dụ: gieo hai con xúc xắc, biến cố tổng bằng bảy và biến cố tổng bằng tám xung khắc.
+
+9
+00:00:46.606 --> 00:00:55.169
+Xác suất tổng bằng bảy hoặc tám là sáu phần ba mươi sáu cộng năm phần ba mươi sáu, bằng mười một phần ba mươi sáu.
+
+10
+00:00:57.519 --> 00:00:59.503
+Hai.
+
+11
+00:00:59.853 --> 00:01:03.774
+Công thức cộng cho hai biến cố bất kì.
+
+12
+00:01:04.124 --> 00:01:12.484
+Với hai biến cố bất kì: pê của a hợp bê bằng pê của a cộng pê của bê trừ pê của a bê.
+
+13
+00:01:13.334 --> 00:01:19.257
+Ta trừ pê của a bê vì phần chung a bê đã được tính hai lần.
+
+14
+00:01:20.107 --> 00:01:29.971
+Ví dụ: lớp có bốn mươi học sinh, hai mươi lăm em thích bóng đá, hai mươi em thích cầu lông, mười hai em thích cả hai.
+
+15
+00:01:30.321 --> 00:01:40.258
+Xác suất chọn được em thích ít nhất một môn bằng hai mươi lăm cộng hai mươi trừ mười hai, chia bốn mươi, bằng ba mươi ba phần bốn mươi.
+
+16
+00:01:42.608 --> 00:01:46.033
+Ghi nhớ và sai lầm thường gặp.
+
+17
+00:01:46.383 --> 00:01:53.986
+Chỉ dùng công thức pê của a hợp bê bằng pê của a cộng pê của bê khi a và bê xung khắc.
+
+18
+00:01:54.336 --> 00:01:58.486
+Nếu không, phải trừ đi pê của a bê.
+
+19
+00:01:59.336 --> 00:02:07.065
+Bài toán có ít nhất một thường tính nhanh qua biến cố đối: pê của a bằng một trừ pê của a gạch.
+
+20
+00:02:09.415 --> 00:02:13.515
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+21
+00:02:13.865 --> 00:02:21.238
+Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
