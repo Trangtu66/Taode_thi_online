@@ -563,6 +563,20 @@ window.DE_LUYEN_TAP = [
  },
  {
   "khu": "dinhky",
+  "khoi": 12,
+  "ten": "Kiểm tra cuối học kì I (Chương I, II, III)",
+  "tieu_de": "Kiểm tra cuối kì I – Toán 12 (theo ma trận Sở)",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "ck1t12_kt_ms.html",
+  "word": "mon/toan/trac_nghiem/lop12/ck1t12_kt_ms.docx"
+ },
+ {
+  "khu": "dinhky",
   "khoi": 10,
   "ten": "Ôn luyện kiểm tra cuối học kì I (Chương I – V)",
   "tieu_de": "Ôn luyện cuối kì I – Đề số 1 – Toán 10",
