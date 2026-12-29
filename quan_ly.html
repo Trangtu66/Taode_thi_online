@@ -460,13 +460,17 @@ function chonDong(rows, cach){
   let h = 0; out.forEach((r,i)=>{ if(i===0 || r.score!==out[i-1].score || r.timeUsed!==out[i-1].timeUsed) h = i+1; r.hang = h; });
   return out;
 }
+/* Số lần học sinh rời trang làm bài (lam_bai gửi kèm mã thiết bị "…|R<n>", chỉ có khi GV đăng nhập) – GV 29/12/2026 */
+const soRoi = r => { const m = /\|R(\d+)/.exec(String(r.client || "")); return m ? +m[1] : 0; };
+const nhanRoi = r => soRoi(r) ? ` <span class="err" style="font-size:12.5px;font-weight:700" title="Số lần rời khỏi trang làm bài">⚠ rời trang ${soRoi(r)} lần</span>` : "";
 function thongKe(list){
   const sc = list.map(r=>r.score), tb = sc.reduce((a,b)=>a+b,0)/sc.length;
   return `<div class="stats">${[
     [list.length, $("chon-cach").value==="tatca" ? "lượt nộp" : "học sinh đã nộp"], [tb.toFixed(2), "điểm trung bình"],
     [Math.max(...sc).toFixed(2), "cao nhất"], [Math.min(...sc).toFixed(2), "thấp nhất"],
     [Math.round(sc.filter(x=>x>=5).length*100/sc.length) + "%", "đạt từ 5 điểm"],
-    [list.filter(nhanh).length, `nộp quá nhanh (dưới ${nguongNhanh()} giây)`, "canh"]
+    [list.filter(nhanh).length, `nộp quá nhanh (dưới ${nguongNhanh()} giây)`, "canh"],
+    ...(list.some(r=>soRoi(r)) ? [[list.filter(r=>soRoi(r)).length, "học sinh rời trang khi làm bài", "canh"]] : [])
   ].map(([b,s,c])=>`<div class="stat${c && b ? " " + c : ""}"><b>${b}</b><span>${s}</span></div>`).join("")}</div>`;
 }
 /* ---------- các màn hình ---------- */
@@ -488,7 +492,7 @@ function ve(){
   if(VIEW==="xephang"){
     const md = ["1","2","3"];
     box.innerHTML = thongKe(LIST) + `<div class="tbl"><table class="rank-big"><thead><tr><th class="num">Hạng</th><th>Họ tên</th><th class="num">Lớp</th><th class="num">Điểm</th><th class="num hide">Thời gian làm</th></tr></thead><tbody>` +
-      LIST.map(r=>`<tr class="${r.hang<=3?'top'+r.hang:''}"><td class="num">${r.hang<=3?md[r.hang-1]:r.hang}</td><td>${esc(r.name)}</td><td class="num">${esc(r.lop)}</td><td class="num score">${r.score.toFixed(2)}</td><td class="num hide">${tgNhanh(r)}</td></tr>`).join("") + `</tbody></table></div>
+      LIST.map(r=>`<tr class="${r.hang<=3?'top'+r.hang:''}"><td class="num">${r.hang<=3?md[r.hang-1]:r.hang}</td><td>${esc(r.name)}${nhanRoi(r)}</td><td class="num">${esc(r.lop)}</td><td class="num score">${r.score.toFixed(2)}</td><td class="num hide">${tgNhanh(r)}</td></tr>`).join("") + `</tbody></table></div>
       <div class="msg" style="font-size:12.5px;margin-top:8px">Điểm cao hơn xếp trên; bằng điểm thì ai làm nhanh hơn xếp trên. Tự cập nhật mỗi 20 giây.</div>`;
   } else if(VIEW==="chitiet"){
     const bands = [["< 3.5",0,3.5],["3.5 – < 5",3.5,5],["5 – < 6.5",5,6.5],["6.5 – < 8",6.5,8],["≥ 8",8,11]];
@@ -496,7 +500,7 @@ function ve(){
     box.innerHTML = thongKe(LIST) + `<div class="pho">${bands.map((b,i)=>`<div><i style="height:${Math.round(cnt[i]/mx*85)+2}px"></i><b>${cnt[i]}</b><br>${b[0]}</div>`).join("")}</div>
       <p class="msg" style="font-size:13px">${MA ? "Bấm vào tên một học sinh để xem đáp án từng câu." : "Đáp án từng câu chỉ hiện khi giáo viên đăng nhập."}</p>
       <div class="tbl"><table><thead><tr><th class="num">Hạng</th><th>Họ tên</th><th class="num">Lớp</th><th class="num">Điểm</th><th class="num">Thời gian</th><th class="num">Nộp lúc</th><th class="num">Lần làm</th><th>Điểm từng phần</th></tr></thead><tbody>` +
-      LIST.map((r,i)=>`<tr class="hs" data-i="${i}"><td class="num"><b>${r.hang}</b></td><td>${esc(r.name)}${r.auto?' <span class="msg">(hết giờ)</span>':''}</td><td class="num">${esc(r.lop)}</td><td class="num"><b>${r.score.toFixed(2)}</b></td><td class="num">${tgNhanh(r)}</td><td class="num">${ngay(r.t)}</td><td class="num">${r.lan}/${r.soLan}</td><td>${esc(r.parts)}</td></tr>`).join("") + `</tbody></table></div>`;
+      LIST.map((r,i)=>`<tr class="hs" data-i="${i}"><td class="num"><b>${r.hang}</b></td><td>${esc(r.name)}${r.auto?' <span class="msg">(tự nộp)</span>':''}${nhanRoi(r)}</td><td class="num">${esc(r.lop)}</td><td class="num"><b>${r.score.toFixed(2)}</b></td><td class="num">${tgNhanh(r)}</td><td class="num">${ngay(r.t)}</td><td class="num">${r.lan}/${r.soLan}</td><td>${esc(r.parts)}</td></tr>`).join("") + `</tbody></table></div>`;
     document.querySelectorAll("tr.hs").forEach(tr=> tr.onclick = ()=>{
       const nx = tr.nextElementSibling;
       if(nx && nx.classList.contains("ct")){ nx.remove(); return; }

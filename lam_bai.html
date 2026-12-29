@@ -1101,6 +1101,7 @@ function initStudentFlow(examObj){
     briefHtml += `<tr><td>${escHtml(part.title||"")}</td><td>${desc}</td></tr>`;
   });
   briefHtml += `<tr><td>Thời gian làm bài</td><td>${EXAM.meta.timeMinutes} phút</td></tr>`;
+  if(+EXAM.meta.chongRoiTrang > 0) briefHtml += `<tr><td>Rời trang</td><td>không được mở ứng dụng, trang khác; rời trang ${EXAM.meta.chongRoiTrang} lần bài tự nộp</td></tr>`;
   if(+EXAM.meta.nopSomPhut > 0) briefHtml += `<tr><td>Nộp bài</td><td>sau ít nhất ${EXAM.meta.nopSomPhut} phút làm bài</td></tr>`;
   briefHtml += `<tr><td>Thang điểm</td><td>10 điểm (tự động quy đổi theo tỉ lệ điểm từng phần)</td></tr>`;
   document.getElementById("landing-brief").innerHTML = briefHtml;
@@ -1227,6 +1228,7 @@ function startExam(tam){
   if(!(tam && apThuTu(EXAM, tam.thuTu))){ tam = null; shuffleMcqOptions(EXAM); }
   _ans = sealAnswers(EXAM); // gọi SAU shuffle để đáp án khớp với thứ tự phương án đã đảo
   examStartTs = tam ? tam.ts : Date.now();
+  if(tam) napRoiTrang(); else { roiTrang = 0; try{ sessionStorage.removeItem(khoaRoi()); }catch(e){} }   // tải lại trang không xoá được số lần rời trang
   studentAnswers = tam ? tam.tl : EXAM.parts.map(part=>{
     if(part.type==="mcq") return part.questions.map(()=>null);
     if(part.type==="tf") return part.questions.map(()=>[null,null,null,null]);
@@ -1759,7 +1761,39 @@ function hienKetQuaDaLuu(bl, cheDo){
   window.scrollTo({top:0, behavior:"smooth"});
 }
 function maBai(){ return (EXAM.meta.quizId || EXAM.meta.title || "de-kiem-tra").trim(); }
+/* Chống rời trang (GV 29/12/2026: HS mở Zalo, ứng dụng AI… trong giờ kiểm tra). Bật bằng meta.chongRoiTrang = số lần tối đa (vd 3).
+   Mỗi lần trang bị ẩn khi đang làm bài (chuyển ứng dụng, thẻ khác, tắt màn hình, tải lại) đếm 1 lần; lần 1, 2 cảnh báo đỏ;
+   lần thứ meta.chongRoiTrang bài TỰ NỘP. Số lần gửi kèm mã thiết bị ("…|R2") để trang Quản lý hiện cho GV (không phải sửa Code.gs). */
+let roiTrang = 0, _roiLuc = 0;
+const khoaRoi = ()=> "tdt_roi_" + khoaTam();
+function dangLamBai(){ const s = document.getElementById("screen-quiz"); return s && !s.classList.contains("hidden"); }
+function napRoiTrang(){ try{ roiTrang = +sessionStorage.getItem(khoaRoi()) || 0; }catch(e){ roiTrang = 0; } }
+function hienCanhBaoRoi(){
+  const max = +EXAM.meta.chongRoiTrang; let el = document.getElementById("canh-bao-roi");
+  if(!el){ el = document.createElement("div"); el.id = "canh-bao-roi";
+    el.style.cssText = "position:fixed;inset:0;z-index:9999;background:rgba(127,29,29,.92);color:#fff;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center";
+    document.body.appendChild(el); }
+  el.innerHTML = `<div style="max-width:520px"><div style="font-size:46px">⚠️</div><h2 style="margin:8px 0;font-size:24px">Em vừa rời khỏi trang làm bài (lần ${roiTrang}/${max})</h2>
+    <p style="font-size:17px;line-height:1.6">Trong giờ kiểm tra không được mở ứng dụng hay trang khác. Rời trang lần thứ ${max}, bài sẽ <b>tự động nộp</b>. Giáo viên nhìn thấy số lần em rời trang.</p>
+    <button type="button" class="btn-primary" style="margin-top:10px;font-size:17px;padding:12px 26px" onclick="this.closest('#canh-bao-roi').remove()">Em đã hiểu, làm bài tiếp</button></div>`;
+}
+document.addEventListener("visibilitychange", ()=>{
+  const max = +(typeof EXAM !== "undefined" && EXAM && EXAM.meta && EXAM.meta.chongRoiTrang) || 0;
+  if(!max || !dangLamBai()) return;
+  if(document.hidden){
+    if(Date.now() - _roiLuc < 1500) return;              // một lần chuyển ứng dụng có thể phát nhiều sự kiện
+    _roiLuc = Date.now(); roiTrang++;
+    try{ sessionStorage.setItem(khoaRoi(), String(roiTrang)); }catch(e){}
+  } else if(roiTrang > 0){
+    if(roiTrang >= max){ const c = document.getElementById("canh-bao-roi"); if(c) c.remove(); submitExam(true); }
+    else hienCanhBaoRoi();
+  }
+});
 function maThietBi(){
+  const id = maThietBiGoc();
+  return roiTrang > 0 ? (id + "|R" + roiTrang) : id;
+}
+function maThietBiGoc(){
   try{
     let id = localStorage.getItem("tdt_client");
     if(!id){ id = Math.random().toString(36).slice(2,12); localStorage.setItem("tdt_client", id); }
