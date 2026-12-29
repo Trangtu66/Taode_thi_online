@@ -1,0 +1,109 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.871
+Chào các em.
+
+2
+00:00:03.221 --> 00:00:07.964
+Đây là video tóm tắt lý thuyết bài hai mươi tám.
+
+3
+00:00:08.314 --> 00:00:16.599
+Bài hai mươi tám tìm hiểu biến cố hợp, biến cố giao, hai biến cố xung khắc và hai biến cố độc lập.
+
+4
+00:00:18.949 --> 00:00:20.931
+Một.
+
+5
+00:00:21.281 --> 00:00:24.822
+Biến cố hợp và biến cố giao.
+
+6
+00:00:25.172 --> 00:00:32.253
+Biến cố hợp, kí hiệu a hợp bê, xảy ra khi a xảy ra hoặc bê xảy ra.
+
+7
+00:00:33.103 --> 00:00:41.769
+Biến cố giao, kí hiệu a giao bê, viết gọn là a bê, xảy ra khi cả a và bê cùng xảy ra.
+
+8
+00:00:42.619 --> 00:00:46.165
+Ví dụ: gieo một con xúc xắc.
+
+9
+00:00:46.515 --> 00:00:50.317
+Biến cố a gồm hai, bốn, sáu.
+
+10
+00:00:50.667 --> 00:00:54.445
+Biến cố bê gồm bốn, năm, sáu.
+
+11
+00:00:54.795 --> 00:01:01.648
+Khi đó a hợp bê gồm hai, bốn, năm, sáu; còn a bê gồm bốn và sáu.
+
+12
+00:01:03.998 --> 00:01:05.975
+Hai.
+
+13
+00:01:06.325 --> 00:01:08.841
+Biến cố xung khắc.
+
+14
+00:01:09.191 --> 00:01:17.794
+Hai biến cố a và bê xung khắc nếu a giao bê bằng tập rỗng, tức là a và bê không đồng thời xảy ra.
+
+15
+00:01:18.644 --> 00:01:23.327
+Biến cố a và biến cố đối a gạch luôn xung khắc.
+
+16
+00:01:25.677 --> 00:01:27.655
+Ba.
+
+17
+00:01:28.005 --> 00:01:30.465
+Biến cố độc lập.
+
+18
+00:01:30.815 --> 00:01:40.728
+Hai biến cố a và bê độc lập nếu việc xảy ra hay không xảy ra của biến cố này không ảnh hưởng tới xác suất xảy ra của biến cố kia.
+
+19
+00:01:41.578 --> 00:01:50.124
+Nếu a và bê độc lập thì các cặp a và bê gạch, a gạch và bê, a gạch và bê gạch cũng độc lập.
+
+20
+00:01:50.974 --> 00:01:58.175
+Ví dụ: gieo một đồng xu và một con xúc xắc; hoặc lấy bi có hoàn lại hai lần.
+
+21
+00:01:58.525 --> 00:02:02.534
+Kết quả lần này không ảnh hưởng lần kia.
+
+22
+00:02:04.884 --> 00:02:08.309
+Ghi nhớ và sai lầm thường gặp.
+
+23
+00:02:08.659 --> 00:02:13.108
+Xung khắc và độc lập là hai khái niệm khác nhau.
+
+24
+00:02:13.458 --> 00:02:18.289
+Hai biến cố xung khắc có xác suất dương thì không độc lập.
+
+25
+00:02:19.139 --> 00:02:26.046
+Lấy không hoàn lại thì lần sau phụ thuộc lần trước, nên các biến cố thường không độc lập.
+
+26
+00:02:28.396 --> 00:02:32.496
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+27
+00:02:32.846 --> 00:02:40.219
+Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
