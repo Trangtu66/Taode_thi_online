@@ -1,0 +1,129 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.859
+Chào các em.
+
+2
+00:00:03.209 --> 00:00:07.921
+Đây là video tóm tắt lý thuyết bài ba mươi mốt.
+
+3
+00:00:08.271 --> 00:00:17.199
+Bài ba mươi mốt tìm hiểu định nghĩa đạo hàm của hàm số tại một điểm, ý nghĩa hình học và ý nghĩa vật lí của đạo hàm.
+
+4
+00:00:19.549 --> 00:00:21.530
+Một.
+
+5
+00:00:21.880 --> 00:00:25.686
+Đạo hàm của hàm số tại một điểm.
+
+6
+00:00:26.036 --> 00:00:31.625
+Cho hàm số i bằng ép ích xác định trên khoảng a bê chứa ích không.
+
+7
+00:00:31.975 --> 00:00:37.743
+Xét tỉ số ép ích trừ ép ích không, chia cho ích trừ ích không.
+
+8
+00:00:38.093 --> 00:00:47.281
+Nếu giới hạn của tỉ số này khi ích dần tới ích không tồn tại và hữu hạn, thì đó là đạo hàm của ép tại ích không.
+
+9
+00:00:47.631 --> 00:00:50.937
+Kí hiệu là ép phẩy ích không.
+
+10
+00:00:51.787 --> 00:01:00.040
+Đặt đen ta ích bằng ích trừ ích không, đen ta i bằng ép của ích không cộng đen ta ích, trừ ép ích không.
+
+11
+00:01:00.390 --> 00:01:07.886
+Khi đó ép phẩy ích không bằng giới hạn của đen ta i chia đen ta ích khi đen ta ích dần tới không.
+
+12
+00:01:08.736 --> 00:01:19.010
+Ví dụ: với ép ích bằng ích bình phương, tỉ số ích bình phương trừ ích không bình phương, chia ích trừ ích không, bằng ích cộng ích không.
+
+13
+00:01:19.360 --> 00:01:23.956
+Giới hạn khi ích dần tới ích không bằng hai ích không.
+
+14
+00:01:24.806 --> 00:01:33.659
+Hàm số có đạo hàm tại mọi điểm của khoảng a bê thì có đạo hàm trên khoảng đó, kí hiệu i phẩy hay ép phẩy ích.
+
+15
+00:01:36.009 --> 00:01:37.991
+Hai.
+
+16
+00:01:38.341 --> 00:01:41.647
+Ý nghĩa hình học của đạo hàm.
+
+17
+00:01:41.997 --> 00:01:51.824
+Ép phẩy ích không là hệ số góc của tiếp tuyến của đồ thị hàm số i bằng ép ích tại điểm em không có tọa độ ích không và ép ích không.
+
+18
+00:01:52.674 --> 00:02:00.899
+Phương trình tiếp tuyến tại em không là: i bằng ép phẩy ích không nhân với ích trừ ích không, cộng ép ích không.
+
+19
+00:02:01.749 --> 00:02:13.524
+Ví dụ: tiếp tuyến của parabol i bằng ích bình phương tại điểm có hoành độ một là i bằng hai nhân ích trừ một, cộng một, tức là i bằng hai ích trừ một.
+
+20
+00:02:15.874 --> 00:02:17.857
+Ba.
+
+21
+00:02:18.207 --> 00:02:21.295
+Ý nghĩa vật lí, số e.
+
+22
+00:02:21.645 --> 00:02:26.388
+Một chuyển động thẳng có phương trình ét bằng ét của tê.
+
+23
+00:02:26.738 --> 00:02:32.037
+Vận tốc tức thời tại thời điểm tê không bằng ét phẩy tê không.
+
+24
+00:02:32.887 --> 00:02:41.467
+Điện lượng quy bằng quy của tê truyền qua dây dẫn thì cường độ dòng điện tức thời tại tê không bằng quy phẩy tê không.
+
+25
+00:02:42.317 --> 00:02:50.248
+Số e là giới hạn của một cộng một phần en, tất cả mũ en, khi en dần tới dương vô cực.
+
+26
+00:02:50.598 --> 00:02:54.786
+Số e xấp xỉ hai phẩy bảy trăm mười tám.
+
+27
+00:02:55.136 --> 00:03:02.102
+Số e dùng trong công thức lãi kép liên tục: a bằng pê nhân e mũ e rờ tê.
+
+28
+00:03:04.452 --> 00:03:07.877
+Ghi nhớ và sai lầm thường gặp.
+
+29
+00:03:08.227 --> 00:03:16.659
+Nhớ hai bước viết tiếp tuyến: tính ép ích không và ép phẩy ích không, rồi thay vào công thức phương trình tiếp tuyến.
+
+30
+00:03:17.509 --> 00:03:25.003
+Vận tốc tức thời là đạo hàm của quãng đường theo thời gian, không phải quãng đường chia cho thời gian.
+
+31
+00:03:27.353 --> 00:03:31.453
+Các em vừa xem xong phần tóm tắt lý thuyết.
+
+32
+00:03:31.803 --> 00:03:39.177
+Bây giờ các em làm năm câu trắc nghiệm của bài ngay bên dưới video để tự kiểm tra nhé.
