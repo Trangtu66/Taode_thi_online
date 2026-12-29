@@ -1003,6 +1003,10 @@ window.DANH_SACH_BAI = [
   { khoi: 12, nhom: "Toán 12", ten: "LMS Chương VI. Xác suất có điều kiện – Bài 19", ma: "LMS Chương VI. Xác suất có điều kiện – Toán 12 – Bài 19. Công thức xác suất toàn phần và công thức Bayes", link: "lms_c6_t12_c2.html" },
   { khoi: 12, nhom: "Toán 12", ten: "LMS Chương VI. Xác suất có điều kiện – Bài kiểm tra", ma: "LMS Chương VI. Xác suất có điều kiện – Toán 12 – Bài khảo sát cuối chương", link: "lms_c6_t12_kt.html" },
   { khoi: 12, nhom: "Toán 12 · Kiểm tra định kỳ", ten: "Kiểm tra cuối học kì I (Chương I, II, III)", ma: "Kiểm tra cuối kì I – Toán 12 (theo ma trận Sở)", link: "ck1t12_kt_ms.html" },
+  { khoi: 12, nhom: "Toán 12 · Kiểm tra định kỳ", ten: "Kiểm tra cuối học kì I (4 mã đề)", ma: "Kiểm tra cuối kì I – Toán 12 – Mã đề 0101", link: "ck1t12_kt_0101.html" },
+  { khoi: 12, nhom: "Toán 12 · Kiểm tra định kỳ", ten: "Kiểm tra cuối học kì I (4 mã đề)", ma: "Kiểm tra cuối kì I – Toán 12 – Mã đề 0102", link: "ck1t12_kt_0102.html" },
+  { khoi: 12, nhom: "Toán 12 · Kiểm tra định kỳ", ten: "Kiểm tra cuối học kì I (4 mã đề)", ma: "Kiểm tra cuối kì I – Toán 12 – Mã đề 0103", link: "ck1t12_kt_0103.html" },
+  { khoi: 12, nhom: "Toán 12 · Kiểm tra định kỳ", ten: "Kiểm tra cuối học kì I (4 mã đề)", ma: "Kiểm tra cuối kì I – Toán 12 – Mã đề 0104", link: "ck1t12_kt_0104.html" },
   { khoi: 12, nhom: "Địa lí 12 · Củng cố", ten: "Bài 19 (TH). Vẽ và phân tích biểu đồ công nghiệp", ma: "Củng cố – Địa lí 12 · Bài 19 (TH): Vẽ và phân tích biểu đồ công nghiệp", link: "dia_cc_bai19_k12.html" }
   // Mỗi khi có bài củng cố mới, thêm một dòng { khoi: ..., nhom: ..., ten: ..., ma: ..., link: ... } (nhớ dấu phẩy ở dòng trước).
 ];

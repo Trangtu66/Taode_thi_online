@@ -577,6 +577,62 @@ window.DE_LUYEN_TAP = [
  },
  {
   "khu": "dinhky",
+  "khoi": 12,
+  "ten": "Kiểm tra cuối học kì I (4 mã đề)",
+  "tieu_de": "Kiểm tra cuối kì I – Toán 12 – Mã đề 0101",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "ck1t12_kt_0101.html",
+  "word": "mon/toan/trac_nghiem/lop12/ck1t12_kt_0101.docx"
+ },
+ {
+  "khu": "dinhky",
+  "khoi": 12,
+  "ten": "Kiểm tra cuối học kì I (4 mã đề)",
+  "tieu_de": "Kiểm tra cuối kì I – Toán 12 – Mã đề 0102",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "ck1t12_kt_0102.html",
+  "word": "mon/toan/trac_nghiem/lop12/ck1t12_kt_0102.docx"
+ },
+ {
+  "khu": "dinhky",
+  "khoi": 12,
+  "ten": "Kiểm tra cuối học kì I (4 mã đề)",
+  "tieu_de": "Kiểm tra cuối kì I – Toán 12 – Mã đề 0103",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "ck1t12_kt_0103.html",
+  "word": "mon/toan/trac_nghiem/lop12/ck1t12_kt_0103.docx"
+ },
+ {
+  "khu": "dinhky",
+  "khoi": 12,
+  "ten": "Kiểm tra cuối học kì I (4 mã đề)",
+  "tieu_de": "Kiểm tra cuối kì I – Toán 12 – Mã đề 0104",
+  "phut": 90,
+  "cau": [
+   12,
+   4,
+   6
+  ],
+  "link": "ck1t12_kt_0104.html",
+  "word": "mon/toan/trac_nghiem/lop12/ck1t12_kt_0104.docx"
+ },
+ {
+  "khu": "dinhky",
   "khoi": 10,
   "ten": "Ôn luyện kiểm tra cuối học kì I (Chương I – V)",
   "tieu_de": "Ôn luyện cuối kì I – Đề số 1 – Toán 10",
