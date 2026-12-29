@@ -245,6 +245,32 @@ window.LMS_KHOA = [
  },
  {
   "khoi": 11,
+  "loai": "chuong",
+  "ten": "Chương IX. Đạo hàm",
+  "don_vi": "bài",
+  "trang": "lms_c9_t11.html",
+  "chuong": [
+   {
+    "la": "31",
+    "ten": "Định nghĩa và ý nghĩa của đạo hàm",
+    "ma": "LMS Chương IX. Đạo hàm – Toán 11 – Bài 31. Định nghĩa và ý nghĩa của đạo hàm"
+   },
+   {
+    "la": "32",
+    "ten": "Các quy tắc tính đạo hàm",
+    "ma": "LMS Chương IX. Đạo hàm – Toán 11 – Bài 32. Các quy tắc tính đạo hàm"
+   },
+   {
+    "la": "33",
+    "ten": "Đạo hàm cấp hai",
+    "ma": "LMS Chương IX. Đạo hàm – Toán 11 – Bài 33. Đạo hàm cấp hai"
+   }
+  ],
+  "kt": "LMS Chương IX. Đạo hàm – Toán 11 – Bài khảo sát cuối chương",
+  "dat": 5
+ },
+ {
+  "khoi": 11,
   "loai": "cuoiky",
   "ten": "Ôn tập cuối kì I",
   "don_vi": "chương",
