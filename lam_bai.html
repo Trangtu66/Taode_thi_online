@@ -1101,6 +1101,7 @@ function initStudentFlow(examObj){
     briefHtml += `<tr><td>${escHtml(part.title||"")}</td><td>${desc}</td></tr>`;
   });
   briefHtml += `<tr><td>Thời gian làm bài</td><td>${EXAM.meta.timeMinutes} phút</td></tr>`;
+  if(+EXAM.meta.nopSomPhut > 0) briefHtml += `<tr><td>Nộp bài</td><td>sau ít nhất ${EXAM.meta.nopSomPhut} phút làm bài</td></tr>`;
   briefHtml += `<tr><td>Thang điểm</td><td>10 điểm (tự động quy đổi theo tỉ lệ điểm từng phần)</td></tr>`;
   document.getElementById("landing-brief").innerHTML = briefHtml;
 
@@ -1312,10 +1313,10 @@ function buildJumpNav(){
 }
 
 function startTimer(){
-  updateTimerDisplay();
+  updateTimerDisplay(); capNhatNutNop();
   timerInt = setInterval(()=>{
     timeLeft--;
-    updateTimerDisplay();
+    updateTimerDisplay(); capNhatNutNop();
     if(timeLeft<=0){ clearInterval(timerInt); submitExam(true); }
   }, 1000);
 }
@@ -1462,7 +1463,21 @@ function renderQuizBody(){
   updateProgress();
 }
 
+/* Nộp bài sớm nhất sau meta.nopSomPhut phút (GV 29/12/2026: đề kiểm tra tại lớp chỉ cho nộp khi đã qua nửa thời gian).
+   Nút Nộp bài khoá, hiện thời gian còn phải chờ; hết giờ làm bài vẫn tự nộp như thường. Máy chủ cũng nhận thời gian làm (tg) để GV đối chiếu. */
+function conChoNop(){
+  const p = +(EXAM && EXAM.meta && EXAM.meta.nopSomPhut) || 0;
+  return p > 0 ? Math.max(0, Math.ceil(p*60 - (Date.now()-examStartTs)/1000)) : 0;
+}
+function capNhatNutNop(){
+  const b = document.getElementById("submit-btn"); if(!b) return;
+  const c = conChoNop();
+  b.disabled = c > 0;
+  b.textContent = c > 0 ? `Nộp bài (mở sau ${Math.floor(c/60)}:${String(c%60).padStart(2,"0")})` : "Nộp bài";
+  b.title = c > 0 ? `Đề này chỉ cho nộp sau ${EXAM.meta.nopSomPhut} phút làm bài` : "";
+}
 document.getElementById("submit-btn").addEventListener("click", ()=>{
+  if(conChoNop() > 0){ capNhatNutNop(); return; }
   let done=0, total=0;
   EXAM.parts.forEach((part,pi)=>{
     part.questions.forEach((q,qi)=>{
@@ -1566,6 +1581,7 @@ function tinhDiem(){
 }
 
 function submitExam(auto){
+  if(!auto && conChoNop() > 0){ capNhatNutNop(); return; }   // chưa đủ thời gian tối thiểu
   clearInterval(timerInt);
   TAM_THU_TU = null; xoaTam();
 
