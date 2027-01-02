@@ -755,7 +755,7 @@ const GV = {
   },
   durOf(q) {
     if (this.tSel === '0') return 0;
-    if (this.tSel === 'auto') return (giayTheoMucDo(q.level, q.text) || (q.type === 'mcq' ? 40 : 60)) * 1000;   // câu chưa ghi mức độ: 4 lựa chọn 40s, Đ/S và TLN 60s
+    if (this.tSel === 'auto') return (q.type === 'mcq' ? giayTheoMucDo(q.level, q.text) || 40 : Math.max(giayTheoMucDo(q.level, q.text) || 0, 60)) * 1000;   // Đ/S, TLN có ghi mức độ: không ít hơn 60s (02/01/2027)   // câu chưa ghi mức độ: 4 lựa chọn 40s, Đ/S và TLN 60s
     return +this.tSel * 1000;
   },
   next() {

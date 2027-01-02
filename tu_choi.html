@@ -448,7 +448,7 @@ function chiaMuc(ds){   // [câu Biết, câu Hiểu, câu Vận dụng] – nul
   for (const c of ds){ const k = mucCua(c.mucDo, c.nd); if (!k) return null; m[k - 1].push(c); }
   return m.every(x => x.length) ? m : null;
 }
-const giayCau = c => giayTheoMucDo(c.mucDo, c.nd) || NHIP[c.type];
+const giayCau = c => c.type === 'mcq' ? giayTheoMucDo(c.mucDo, c.nd) || NHIP.mcq : Math.max(giayTheoMucDo(c.mucDo, c.nd) || 0, NHIP[c.type]);   // Đ/S, trả lời ngắn có ghi mức độ: không ít hơn 60 giây (02/01/2027)
 const DIEM_LAN = [1, .5, .25];   // điểm theo lần trả lời đúng (lần 1, 2, 3); từ lần 4: 0
 const CHO_SAI = { bell:2000, tug:2000, race:5000, nhip:2000, bom:2000, farm:2000, rpg:2000, thoat:3000, may:2000, khoe:2000, mua:2000 };
 const CHAY_MS = 6000;   // Đua xe: mỗi câu đúng xe chạy 6 giây tới chướng ngại kế tiếp, chạy tới nơi mới mở câu sau

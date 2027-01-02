@@ -264,8 +264,10 @@ const TEN_MUC = ['Nhận biết', 'Thông hiểu', 'Vận dụng'], QUA_MUC = 5;
 const la3Muc = () => !!(DE && ((DE.meta && (DE.meta.de3Muc || DE.meta.duaXe3Muc)) || /(Đề|Đua xe) 3 mức/.test(DE_TEN)));
 const co3Muc = () => { if (!la3Muc()) return false; const m = CAU.map(c => mucCua(c.mucDo, c.nd)); return !m.includes(null) && [1, 2, 3].every(k => m.includes(k)); };
 const mucCau = i => !V || !V.muc3 ? -1 : (k => k < 0 ? 2 : k)(V.muc3.findIndex(e => i < e));
-const giayCau = c => ((/^\s*(?:Câu\s*\d+\s*[.:]?\s*)?\(\s*Vận dụng cao\s*\)/i.test(String(c.nd || '').replace(/<[^>]*>/g, '')) || /vận\s*dụng\s*cao|\bVDC\b/i.test(c.mucDo || '')) ? 40 : 0)
+const giayCau0 = c => ((/^\s*(?:Câu\s*\d+\s*[.:]?\s*)?\(\s*Vận dụng cao\s*\)/i.test(String(c.nd || '').replace(/<[^>]*>/g, '')) || /vận\s*dụng\s*cao|\bVDC\b/i.test(c.mucDo || '')) ? 40 : 0)
   || [null, 15, 20, 30][mucCua(c.mucDo, c.nd) || 0] || NHIP[c.type];
+// Câu Đúng/Sai, trả lời ngắn có ghi mức độ (Đề 3 mức từ đề cuối kì – 02/01/2027): không ít hơn 60 giây
+const giayCau = c => c.type === 'mcq' ? giayCau0(c) : Math.max(giayCau0(c), NHIP[c.type]);
 const HE_SO_THOAT = 1.5, PHAT_BAO_DONG = 20, HP_DOI = 5;   // Thoát hiểm: tổng giờ = 1,5 × thời lượng chuẩn (cả lớp cần thời gian bàn); báo động trừ 20 giây
 
 // ======================= CHUẨN BỊ =======================
