@@ -530,7 +530,7 @@ const GV = {
         if (o.length >= 2 && c >= 0) out.push({ ...base, opts: o.map(x => x.t), correct: c });
       } else if (type === 'tf') {
         const s = (q.statements || []).slice(0, 4);
-        if (s.length) out.push({ ...base, sts: s.map(x => x.text), correct: s.map(x => x.correct === true || x.correct === 'true'),
+        if (s.length) out.push({ ...base, chamBo: !!p.chamBo, sts: s.map(x => x.text), correct: s.map(x => x.correct === true || x.correct === 'true'),
           expl: s.map((x, i) => x.expl ? `${'abcd'[i]}) ${x.expl}` : '').filter(Boolean).join('\n') || q.expl || '' });
       } else if (q.answer !== undefined && q.answer !== null && String(q.answer).trim() !== '') {
         out.push({ ...base, correct: String(q.answer).trim() });
@@ -861,7 +861,8 @@ const GV = {
     if (q.type === 'tf') {
       if (!Array.isArray(a)) return 0;
       const k = q.correct.filter((c, i) => a[i] === c).length;
-      return q.correct.length === 4 ? [0, 0.1, 0.25, 0.5, 1][k] : k / q.correct.length;   // thang điểm Đ/S của đề TN THPT
+      // Đ/S (02/01/2027): đề có chamBo (ôn thi TN THPT, củng cố) chấm theo bậc của Bộ; đề khác chấm từng ý (0,25 điểm/ý – quy định của tổ)
+      return q.chamBo && q.correct.length === 4 ? [0, 0.1, 0.25, 0.5, 1][k] : k / q.correct.length;
     }
     return this.shortOk(a, q.correct) ? 1 : 0;
   },

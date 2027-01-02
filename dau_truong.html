@@ -5219,7 +5219,9 @@
                     q.statements.forEach((st, idx) => {
                         if (ans[idx] === st.ans) match++;
                     });
-                    if (match === 1) totalScore += 0.1;
+                    // Đ/S (02/01/2027): đề có chamBo (ôn thi TN THPT, củng cố) chấm theo bậc của Bộ; đề khác chấm từng ý 0,25 điểm/ý (quy định của tổ)
+                    if (!q.chamBo) totalScore += match * 0.25;
+                    else if (match === 1) totalScore += 0.1;
                     else if (match === 2) totalScore += 0.25;
                     else if (match === 3) totalScore += 0.5;
                     else if (match === 4) totalScore += 1.0;
@@ -5389,7 +5391,7 @@
                             const sts = (q.statements || []).slice(0, 4);
                             if (!sts.length) return;
                             out.push({
-                                ...base,
+                                ...base, chamBo: !!part.chamBo,
                                 statements: sts.map((st, i) => ({ label: `${'abcd'[i]}) ${rich(st.text)}`, ans: st.correct === true || st.correct === 'true' })),
                                 expl: sts.map((st, i) => st.expl ? `${'abcd'[i]}) ${rich(st.expl)}` : '').filter(Boolean).join('<br>') || rich(q.expl)
                             });
